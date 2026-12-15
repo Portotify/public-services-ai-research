@@ -4,6 +4,8 @@
 
 Tek bir bilgisayarda üç süreç aynı anda çalıştı: Bilge-embedding-1B, küçük bir uygulama ve değiştirilmemiş bir Portotify backend'i. Kişi, sipariş ve ödeme sentetiktir, para hareketi olmadı. Bu Portotify'ın gösterimidir; TÜBİTAK ürünü değildir ve araştırma ölçümlerinin parçası değildir.
 
+**Model hatalı sonuçlar üretebilir. Bu çalışma araştırma amaçlıdır; uzman görüşünün veya resmî kamu hizmetlerinin yerine geçmez.**
+
 | Dosya | İçeriği |
 |---|---|
 | `example-excerpt.json` | Dördüncü durumun iki kaydından seçilmiş alanlar, okumak için; imzalı değildir, doğrulanmaz |

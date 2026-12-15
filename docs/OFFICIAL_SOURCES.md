@@ -71,3 +71,13 @@
 | Social security / Sosyal güvenlik | SSRC-09 | 2022 Sayılı Kanun Engelli/Yaşlı Aylığı, Evde Bakım Yardımı, 3294 Sosyal Yardımlar | https://www.turkiye.gov.tr | opens / açılıyor |
 | Social security / Sosyal güvenlik | SSRC-10 | Sosyal Yardımlar ile SGK Ölüm Aylığı Arasındaki Gelir Testi Etkileşimi | https://www.mevzuat.gov.tr | opens / açılıyor |
 | Social security / Sosyal güvenlik | SSRC-10 | Sosyal Yardımlar ile SGK Ölüm Aylığı Arasındaki Gelir Testi Etkileşimi | https://www.aile.gov.tr | opens / açılıyor |
+
+**Recheck / Yeniden kontrol, 15 December / Aralık 2026, 00:45 UTC.** The table above is kept as first recorded. / Yukarıdaki tablo ilk kaydedildiği gibi korunmuştur.
+
+| Page / Sayfa | Result / Sonuç |
+|---|---|
+| https://ebelediyev2.muratpasa-bld.gov.tr/ | opens again / yeniden açılıyor |
+| https://www.muratpasa-bld.gov.tr/ | opens again / yeniden açılıyor |
+| https://www.turkiye.gov.tr/yok-yuksekogretim-kurulu | still not found (redirects to 404) / hâlâ bulunamadı (404'e yönleniyor) |
+
+This only checks that the page opens; its content was not compared again. / Bu yalnız sayfanın açıldığını gösterir; içerik yeniden karşılaştırılmadı.

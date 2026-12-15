@@ -8,6 +8,8 @@ Which public service does a request in everyday Turkish belong to? And when a mo
 
 **[Built with Bilge](https://bilge.gov.tr/license).** The model is Bilge-embedding-1B, developed by TÜBİTAK BİLGEM. This is independent work by Portotify. It has no partnership with, approval from or support from TÜBİTAK or TÜBİTAK BİLGEM, and the results are not their views.
 
+**The model may produce incorrect results. This study is intended for research purposes and does not replace professional advice or official public services.**
+
 ![From the request to the action](figures/2-flow.en.png)
 
 **Research report (PDF):** [English](report/report.en.pdf) | [Türkçe](report/report.tr.pdf)
@@ -194,4 +196,6 @@ Use of this research does not imply endorsement, affiliation or partnership with
 | Research code and the stand-alone verifier (`code/`, `demonstration/verifier/`, `demonstration/verify_evidence.py`) | Apache License 2.0, [LICENSE](LICENSE) |
 | Our synthetic datasets, results, reports, figures, screenshots and documents | CC BY 4.0, [LICENSE-DATA.md](LICENSE-DATA.md) |
 | Bilge-embedding-1B and its outputs, names and pages of third parties | Their own licences and terms, [NOTICE](NOTICE) |
-| Portotify itself (Core and other proprietary components) | Not in this repository; its licence is unchanged | To cite this work use [CITATION.cff](CITATION.cff).
+| Portotify itself (Core and other proprietary components) | Not in this repository; its licence is unchanged |
+
+To cite this work use [CITATION.cff](CITATION.cff).

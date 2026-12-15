@@ -8,6 +8,8 @@ Günlük Türkçe ile yazılmış bir talep hangi kamu hizmetine aittir? Model t
 
 **[Built with Bilge](https://bilge.gov.tr/license) (Bilge ile geliştirilmiştir).** Model, TÜBİTAK BİLGEM tarafından geliştirilen Bilge-embedding-1B'dir. Bu, Portotify'ın bağımsız çalışmasıdır. TÜBİTAK veya TÜBİTAK BİLGEM ile ortaklığı, onayı veya desteği yoktur; sonuçlar onların görüşü değildir.
 
+**Model hatalı sonuçlar üretebilir. Bu çalışma araştırma amaçlıdır; uzman görüşünün veya resmî kamu hizmetlerinin yerine geçmez.**
+
 ![Talepten işleme akış](figures/2-flow.tr.png)
 
 **Araştırma raporu (PDF):** [Türkçe](report/report.tr.pdf) | [English](report/report.en.pdf)
@@ -194,4 +196,6 @@ Bu araştırmanın kullanılması, Portotify veya TÜBİTAK tarafından onay, ba
 | Araştırma kodu ve bağımsız doğrulayıcı (`code/`, `demonstration/verifier/`, `demonstration/verify_evidence.py`) | Apache License 2.0, [LICENSE](LICENSE) |
 | Ürettiğimiz sentetik veri setleri, sonuçlar, raporlar, görseller, ekran görüntüleri ve belgeler | CC BY 4.0, [LICENSE-DATA.md](LICENSE-DATA.md) |
 | Bilge-embedding-1B ve çıktıları, üçüncü tarafların adları ve sayfaları | Kendi lisans ve şartları, [NOTICE](NOTICE) |
-| Portotify'ın kendisi (Core ve diğer kapalı bileşenler) | Bu depoda değildir; lisansı değişmez | Atıf için: [CITATION.cff](CITATION.cff).
+| Portotify'ın kendisi (Core ve diğer kapalı bileşenler) | Bu depoda değildir; lisansı değişmez |
+
+Atıf için: [CITATION.cff](CITATION.cff).

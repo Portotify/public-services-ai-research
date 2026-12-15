@@ -42,6 +42,9 @@ h1{font-size:40px;line-height:1.15;letter-spacing:-.01em} .sub{font-size:21px;co
 svg{position:absolute;inset:0}"""
 
 
+CREDIT = "© 2026 Mehmet Ayaz · Portotify · CC BY 4.0 · github.com/Portotify/public-services-ai-research"
+
+
 def page(body, t):
     return f'<!DOCTYPE html><html lang="{("tr", "en")[t]}"><meta charset="utf-8"><style>{CSS}</style><body>{body}</body></html>'
 
@@ -81,7 +84,7 @@ def results(t):
     sub = ("İlk sırada doğru hizmet (Top-1). Türkçe kamu hizmeti talepleri, üç yöntem, aynı vakalar.", "Correct service ranked first (Top-1). Turkish public service requests, three methods, same cases.")[t]
     g = [(("Hangi alanda aranacağı modele söylenmeden, 50 normal talep", "Without telling the model which domain to search, 50 normal requests"), None), (("50 hizmet birlikte", "50 services together"), "combined.{}.top1"),
          (("Alanlar ayrı ayrı, her birinde 10 hizmet ve 40 normal talep (farklı vakalar)", "Domains measured separately, 10 services and 40 normal requests each (different cases)"), None)]
-    return page(f"<h1>{title}</h1><p class=sub>{sub}</p>{legend(t)}{bars(g + [(n, d + '.{}.top1') for d, n in DOMAINS.items()], t)}<p class=foot>{ATTR[t]}</p>", t)
+    return page(f"<h1>{title}</h1><p class=sub>{sub}</p>{legend(t)}{bars(g + [(n, d + '.{}.top1') for d, n in DOMAINS.items()], t)}<p class=foot>{ATTR[t]}<br>{CREDIT}</p>", t)
 
 
 def improvement(t):
@@ -96,7 +99,7 @@ def improvement(t):
          (("Sağlık: geri çevrilen normal talep", "Health: normal requests turned away"), "health.{}.a.false_rejection"),
          (("Belediye: kabul edilen belirsiz veya kapsam dışı talep", "Municipality: unclear or out-of-scope requests accepted"), "municipal.{}.a.false_acceptance")]
     extra = (" Geri çevirme ve kabul, temkinli eşikle (ayar A) ölçüldü. 70 talebin 20'si birden fazla hizmet gerektirir.", " Turned away and accepted: cautious threshold (setting A). 20 of the 70 requests need more than one service.")[t]
-    return page(f"<h1>{title}</h1><p class=sub>{sub}</p>{legend(t)}{bars(g, t)}<p class=foot>{ATTR[t]}{extra}</p>", t)
+    return page(f"<h1>{title}</h1><p class=sub>{sub}</p>{legend(t)}{bars(g, t)}<p class=foot>{ATTR[t]}{extra}<br>{CREDIT}</p>", t)
 
 
 def flow(t):
@@ -126,7 +129,7 @@ def flow(t):
     foot = ("Yerel gösterim: sentetik veri, para hareketi yok. Portotify'ın gösterimidir, TÜBİTAK ürünü veya ortaklığı değildir. Model: Bilge-embedding-1B, TÜBİTAK BİLGEM. Built with Bilge. İmzalı kayıt, önerinin hangi modelden geldiğini kanıtlamaz.",
             "Local demonstration: synthetic data, no money moves. A Portotify demonstration, not a TÜBİTAK product or partnership. Model: Bilge-embedding-1B, TÜBİTAK BİLGEM. Built with Bilge. The signed record does not prove which model made the proposal.")[t]
     svg = '<svg width="1600" height="900"><defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4b5965"/></marker></defs>' + "".join(a) + "</svg>"
-    return page(f"<h1>{title}</h1><p class=sub>{sub}</p>{svg}{''.join(b)}<p class=foot>{foot}</p>", t)
+    return page(f"<h1>{title}</h1><p class=sub>{sub}</p>{svg}{''.join(b)}<p class=foot>{foot}<br>{CREDIT}</p>", t)
 
 
 def signature(t):
@@ -167,7 +170,7 @@ def signature(t):
     sub = ("Yerel gösterimin dördüncü durumu. Saatler imzalı kayıtlardan okundu; çubuklar ölçekli değildir.", "Situation 4 of the local demonstration. Times are read from the signed records; the bars are not to scale.")[t]
     foot = ("Yerel araştırma anahtarıyla imzalandı; Portotify'ın production imzası değildir. Sentetik veri, para hareketi yok. Portotify'ın gösterimidir, TÜBİTAK ürünü veya ortaklığı değildir. Model: Bilge-embedding-1B, TÜBİTAK BİLGEM. Built with Bilge.",
             "Signed with a local research key, not a Portotify production signature. Synthetic data, no money moved. A Portotify demonstration, not a TÜBİTAK product or partnership. Model: Bilge-embedding-1B, TÜBİTAK BİLGEM. Built with Bilge.")[t]
-    return page(f"<h1>{title}</h1><p class=sub>{sub}</p>{svg}{body}<p class=foot>{foot}</p>", t)
+    return page(f"<h1>{title}</h1><p class=sub>{sub}</p>{svg}{body}<p class=foot>{foot}<br>{CREDIT}</p>", t)
 
 
 OUT.mkdir(exist_ok=True)

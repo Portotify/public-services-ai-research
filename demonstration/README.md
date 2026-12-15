@@ -4,6 +4,8 @@ English | [Türkçe](README.tr.md)
 
 Three processes ran at the same time on one computer: Bilge-embedding-1B, a small application, and an unmodified Portotify backend. People, orders and payments are synthetic and no money moved. This is a Portotify demonstration, not a TÜBİTAK product, and not part of the research measurements.
 
+**The model may produce incorrect results. This study is intended for research purposes and does not replace professional advice or official public services.**
+
 | File | Content |
 |---|---|
 | `example-excerpt.json` | Selected fields of the two records of situation 4, for reading; not signed, it does not verify |
