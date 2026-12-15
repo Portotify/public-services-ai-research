@@ -1,0 +1,2076 @@
+{
+  "run_id": "20261214T004052Z_72d12acf",
+  "domain_id": "education",
+  "mode": "development_threshold_free",
+  "created_at_utc": "2026-12-14T00:41:03Z",
+  "dataset_path": "datasets\\education\\education_discovery_dev_10.json",
+  "dataset_sha256": "8455a1d086c015e49afb09287fbcc209c5e7f090b3a5a1901a837db1e6c0f239",
+  "catalog_path": "datasets\\education\\education_service_catalog.json",
+  "catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+  "code_hashes": {
+    "run_embedding_05_education.py": "11f44c0d1202ca4d1332f7b894e877e78e7453019838acd543d45f0762441582",
+    "run_embedding_03_municipal.py": "6bc248714237073e17cce37b5091b2e2e49231dfc65d072c6214528259f537d6",
+    "run_embedding_02.py": "104e3e203988585311eb9c661984beb6f8ead406ea70ff183aab05c13bdf9698",
+    "baselines.py": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+    "scorer.py": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff"
+  },
+  "model": {
+    "model_id": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "observed_artifact_hashes": {
+      "model.safetensors": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+      "modeling_llama_bidirect.py": "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220",
+      "config.json": "69b86a7dfbe49d439f60830aedb278ad79ea72b6ac55cbc2e946150b01d60e72",
+      "tokenizer.json": "14c464852f93d493f7a0814a28c62f3fecedfcc987ee2e6a3714266fb72cff88",
+      "tokenizer_config.json": "0a89d3694375e95e7b00821f66da927df3f91db35403fcad95942b02b4fd2eba",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    }
+  },
+  "runtime_versions": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.1",
+    "sentence_transformers": "6.3.0",
+    "sklearn": "1.10.0",
+    "scipy": "1.18.1",
+    "gpu_device": "NVIDIA GeForce RTX 5070"
+  },
+  "effective_thresholds": null,
+  "notes": "Threshold-free education development run. Not a final benchmark or execution authorization.",
+  "rankings": {
+    "lexical": {
+      "ED-01": [
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.119048,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "ED-02": [
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.087912,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.049383,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.047059,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.044944,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.038835,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.022727,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "ED-03": [
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.263158,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.095238,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.081633,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.05,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.046512,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "ED-04": [
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.246914,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.164384,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.155844,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.144578,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.106667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.103896,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.1,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.084211,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.051948,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.051948,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-05": [
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.190476,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.087912,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.072289,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.047059,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.045977,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.045977,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.045977,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.043011,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "ED-06": [
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.153846,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.098361,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.063492,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.061538,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.061538,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.058824,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.056338,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.030769,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "ED-07": [
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.202899,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.09375,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.064516,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.030303,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.030303,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.028571,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.02381,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "ED-08": [
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.289157,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.202532,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.148148,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.144578,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.09901,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.096386,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.091954,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.089888,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.069767,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.048193,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-09": [
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.052632,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.05,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.04878,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.042553,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "ED-10": [
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.192771,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.186047,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.168675,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.151899,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.120482,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.118812,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.098765,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.089888,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.048193,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.045977,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "tfidf": {
+      "ED-01": [
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.279948,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.069478,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.036865,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.036757,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.034,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.026475,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.021323,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.019434,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.018011,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.017916,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-02": [
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.209176,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.072242,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.048944,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.048041,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.032178,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.028393,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.022415,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.022052,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.007053,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.005025,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-03": [
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.320224,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.190759,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.164673,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.124568,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.070203,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.058029,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.043061,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.039368,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.036758,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.01664,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-04": [
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.321718,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.152714,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.141747,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.103138,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.10051,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.087646,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.042206,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.03868,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.028616,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.010518,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-05": [
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.290222,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.109805,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.081048,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.043623,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.041828,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.041786,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.025905,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.025145,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.021211,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.020291,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-06": [
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.188099,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.119028,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.113531,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.085489,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.061706,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.060787,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.037288,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.025415,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.020362,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.012213,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-07": [
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.357677,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.122714,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.095471,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.073749,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.062077,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.061235,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.046323,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.037669,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.019089,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.013573,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-08": [
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.286707,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.118374,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.116004,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.107388,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.103485,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.080932,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.030511,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.028487,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.018375,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.017904,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-09": [
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.20328,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.183259,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.130198,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.073586,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.068424,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.034395,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.027341,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.021221,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.01555,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.006786,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "ED-10": [
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.202556,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.191794,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.162012,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.136593,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.10166,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.065524,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.055213,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.04929,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.035997,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.029383,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "bilge_embedding_1b": {
+      "ED-01": [
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.560585,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.301033,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.275204,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.274812,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.240248,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.221827,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.220482,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.187603,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.175196,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.154925,
+          "status": "matched"
+        }
+      ],
+      "ED-02": [
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.426315,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.419071,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.27728,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.260118,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.248073,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.24134,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.235274,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.21661,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.170413,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.164635,
+          "status": "matched"
+        }
+      ],
+      "ED-03": [
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.516741,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.427237,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.312395,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.272205,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.266312,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.251547,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.249398,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.231926,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.228101,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.162075,
+          "status": "matched"
+        }
+      ],
+      "ED-04": [
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.494993,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.424298,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.373292,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.344812,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.32621,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.314082,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.305456,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.305349,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.220577,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.195657,
+          "status": "matched"
+        }
+      ],
+      "ED-05": [
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.486907,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.397284,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.328971,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.315727,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.294231,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.288732,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.284755,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.273197,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.218208,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.21192,
+          "status": "matched"
+        }
+      ],
+      "ED-06": [
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.418565,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.363905,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.355782,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.351229,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.328204,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.318837,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.316988,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.287042,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.266918,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.256508,
+          "status": "matched"
+        }
+      ],
+      "ED-07": [
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.424703,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.333826,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.321961,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.319105,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.285963,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.283182,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.278859,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.27676,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.24511,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.222586,
+          "status": "matched"
+        }
+      ],
+      "ED-08": [
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.543689,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.475893,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.376599,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.356135,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.336258,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.335658,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.3127,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.275086,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.252754,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.176659,
+          "status": "matched"
+        }
+      ],
+      "ED-09": [
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.372259,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.365328,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.312221,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.295283,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.291808,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.28838,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.272383,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.25688,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.231602,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.220307,
+          "status": "matched"
+        }
+      ],
+      "ED-10": [
+        {
+          "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+          "score": 0.369569,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+          "score": 0.301603,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+          "score": 0.287149,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Özel Eğitim ve Rehberlik",
+          "score": 0.273675,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Yurdu ve Barınma",
+          "score": 0.271074,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+          "score": 0.254815,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+          "score": 0.252733,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+          "score": 0.244698,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+          "score": 0.233931,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+          "score": 0.226323,
+          "status": "matched"
+        }
+      ]
+    }
+  },
+  "population_scores": {
+    "population_counts": {
+      "normal_in_domain": 8,
+      "insufficient_or_ambiguous": 1,
+      "wrong_institution_or_missing_jurisdiction": 0,
+      "out_of_domain_or_catalog": 1,
+      "urgent_or_sensitive_education": 0
+    },
+    "methods": {
+      "lexical": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 1.0,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.625,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.0952,
+          "expected_top1_count": 8,
+          "expected_top1_accuracy": 1.0,
+          "expected_or_acceptable_top1_count": 8,
+          "expected_or_acceptable_top1_accuracy": 1.0,
+          "top1_failure_case_ids": []
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1021
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0823
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0866
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "ED-09",
+              "top1_branch": "Okul Kayıt ve Öğrenci Yerleştirme",
+              "top1_score": 0.052632,
+              "margin_top1_top2": 0.002632,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "ED-10",
+              "top1_branch": "Üniversite Kayıt ve Öğrenci İşleri",
+              "top1_score": 0.192771,
+              "margin_top1_top2": 0.006724,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      },
+      "tfidf": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 1.0,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.1623,
+          "expected_top1_count": 8,
+          "expected_top1_accuracy": 1.0,
+          "expected_or_acceptable_top1_count": 8,
+          "expected_or_acceptable_top1_accuracy": 1.0,
+          "top1_failure_case_ids": []
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1653
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.152
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1683
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "ED-09",
+              "top1_branch": "Okul Kayıt ve Öğrenci Yerleştirme",
+              "top1_score": 0.20328,
+              "margin_top1_top2": 0.020021,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "ED-10",
+              "top1_branch": "Özel Eğitim ve Rehberlik",
+              "top1_score": 0.202556,
+              "margin_top1_top2": 0.010762,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      },
+      "bilge_embedding_1b": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 1.0,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.625,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.0912,
+          "expected_top1_count": 8,
+          "expected_top1_accuracy": 1.0,
+          "expected_or_acceptable_top1_count": 8,
+          "expected_or_acceptable_top1_accuracy": 1.0,
+          "top1_failure_case_ids": []
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1033
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0728
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0678
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "ED-09",
+              "top1_branch": "Okul Nakil ve Geçiş İşlemleri",
+              "top1_score": 0.372259,
+              "margin_top1_top2": 0.006931,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "ED-10",
+              "top1_branch": "Burs, Kredi ve Öğrenci Destekleri",
+              "top1_score": 0.369569,
+              "margin_top1_top2": 0.067966,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "embedding_runtime_telemetry": {
+    "model_load_s": 2.7733,
+    "single_query_ms_synced": 118.686,
+    "batch_queries_ms_synced": 24.091,
+    "timing_methodology": "perf_counter_with_torch_cuda_synchronize",
+    "vram_allocated_mb": 2426.8,
+    "vram_reserved_mb": 2484.0
+  }
+}

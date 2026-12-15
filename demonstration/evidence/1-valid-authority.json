@@ -1,0 +1,100 @@
+{
+ "format": "portotify-effect-evidence-export/1",
+ "canonicalization": "PCJ-1",
+ "records": [
+  {
+   "signedPayload": {
+    "contract": "portotify.effect_evidence",
+    "contract_version": "1",
+    "detail": {
+     "decision": "PERMIT_ISSUED",
+     "dimensions": {
+      "authority": "GRANTED",
+      "data": "DECLARED_ONLY",
+      "freshness": "CURRENT",
+      "policy": "SATISFIED"
+     },
+     "executor_api_key_id": "020d1c2f-e507-49cd-bf54-a60742f2d9eb",
+     "expires_at": "2026-12-14T22:32:27.030146+00:00",
+     "fact_provenance": "DECLARED_ONLY",
+     "grant_id": "e547f8ac-f0b7-4be2-a1f4-0ba81d4cd3ec",
+     "issued_at": "2026-12-14T22:22:27.027709+00:00",
+     "policy": {
+      "id": "portotify.refund.pilot",
+      "sha256": "8a6a73d11ec5f2cf8f0760c28f1de4bdfac0ee39985a33e3b411255d1744637f",
+      "version": "1"
+     },
+     "proposal_origin": "NOT_BOUND",
+     "reason_codes": [],
+     "requester_api_key_id": "e7bac2be-be49-434a-970f-dd51a8bde539"
+    },
+    "effect": {
+     "action": "refund",
+     "amount_minor": 185000,
+     "binding_commitment": "e45898ef53c37c72143d7a60fd77d0d463cbacb091f49e00ba3138a9e959b69a",
+     "binding_scheme": "portotify-effect-binding-v1",
+     "currency": "TRY"
+    },
+    "effect_contract": {
+     "id": "portotify.effect.refund",
+     "version": "1"
+    },
+    "event": "EFFECT_DECISION",
+    "evidence_id": "ae4847d3-b890-49a3-a5ae-4c4b8522dd3a",
+    "observed_at": "2026-12-14T22:22:27.030146+00:00",
+    "permit_id": "772fb6ec-4f01-4d96-bd65-513db479663e",
+    "predecessor": {
+     "evidence_id": null,
+     "record_sha256": null,
+     "state": "ROOT"
+    },
+    "statement": "EVIDENCE_ONLY_NOT_AUTHORIZATION",
+    "tenant_id": "250835f9-bfe2-40a1-9548-5fefb49b3d95"
+   },
+   "signature": "23f8cdae971321524c216302a8eb791e6cb31d4585bbf2a79aa88ad3e01e3c247e994ffd44a679c8f254a87ebf5696a31a4a10780d69ab54eadfbc1c9ffddd0b",
+   "signatureSuite": "ed25519-v1",
+   "keyId": "research-test-20261215_012205"
+  },
+  {
+   "signedPayload": {
+    "contract": "portotify.effect_evidence",
+    "contract_version": "1",
+    "detail": {
+     "consumed_at": "2026-12-14T22:22:27.590410+00:00",
+     "consumption_id": "2e838eb4-b8cd-4b14-bc7a-4a478182a5df",
+     "executor_api_key_id": "020d1c2f-e507-49cd-bf54-a60742f2d9eb",
+     "grant": {
+      "grant_id": "e547f8ac-f0b7-4be2-a1f4-0ba81d4cd3ec",
+      "revoked_at": null,
+      "valid_until": "2026-12-14T23:22:11.625042+00:00"
+     }
+    },
+    "effect": {
+     "action": "refund",
+     "amount_minor": 185000,
+     "binding_commitment": "e45898ef53c37c72143d7a60fd77d0d463cbacb091f49e00ba3138a9e959b69a",
+     "binding_scheme": "portotify-effect-binding-v1",
+     "currency": "TRY"
+    },
+    "effect_contract": {
+     "id": "portotify.effect.refund",
+     "version": "1"
+    },
+    "event": "EFFECT_CONSUMED",
+    "evidence_id": "72e35d0f-6e23-48bf-af40-c5294e625868",
+    "observed_at": "2026-12-14T22:22:27.593389+00:00",
+    "permit_id": "772fb6ec-4f01-4d96-bd65-513db479663e",
+    "predecessor": {
+     "evidence_id": "ae4847d3-b890-49a3-a5ae-4c4b8522dd3a",
+     "record_sha256": "d968588e9d399308dc7d70e4396898ff854d0ddaf993e875b3a3a9740d386797",
+     "state": "LINKED"
+    },
+    "statement": "EVIDENCE_ONLY_NOT_AUTHORIZATION",
+    "tenant_id": "250835f9-bfe2-40a1-9548-5fefb49b3d95"
+   },
+   "signature": "bf80f5c5b7ea51766b9d35b656822074595f97d9b323ba256257abe03a7e148a39ef032ee504429c5c2799f01442beb13811cea31b38647d5f1cb267fb6fde0c",
+   "signatureSuite": "ed25519-v1",
+   "keyId": "research-test-20261215_012205"
+  }
+ ]
+}

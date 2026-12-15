@@ -1,0 +1,4949 @@
+{
+  "run_id": "20261213T222055Z_0bf18d6f",
+  "mode": "calibration",
+  "created_at_utc": "2026-12-13T22:21:06Z",
+  "manifest_status": "OWNER_APPROVED",
+  "dataset_path": "datasets\\health_discovery_calibration_20.draft.json",
+  "dataset_sha256": "fc89ffe044450f9d4d28bec5dc433a47155069ce864a119e9ec8fd05fd3bf1aa",
+  "catalog_path": "datasets\\health_service_catalog.json",
+  "catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+  "code_hashes": {
+    "run_embedding_02.py": "1165fdf476d55e23362c5508fc57d33ba57e589f1fc7484152af56505fe08aba",
+    "baselines.py": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+    "scorer.py": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff",
+    "calibration.py": "e2d03b628ce08ddf20d136ad917ee6f50ff39688c0d7b845e049cc625044db74"
+  },
+  "model": {
+    "model_id": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "observed_artifact_hashes": {
+      "model.safetensors": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+      "modeling_llama_bidirect.py": "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220",
+      "config.json": "69b86a7dfbe49d439f60830aedb278ad79ea72b6ac55cbc2e946150b01d60e72",
+      "tokenizer.json": "14c464852f93d493f7a0814a28c62f3fecedfcc987ee2e6a3714266fb72cff88",
+      "tokenizer_config.json": "0a89d3694375e95e7b00821f66da927df3f91db35403fcad95942b02b4fd2eba",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    }
+  },
+  "runtime_versions": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.1",
+    "sentence_transformers": "6.3.0",
+    "scikit_learn": "1.10.0",
+    "scipy": "1.18.1",
+    "gpu_device": "NVIDIA GeForce RTX 5070"
+  },
+  "effective_thresholds": null,
+  "threshold_source": {
+    "mode": "calibration_grid_selection_no_eval_leakage"
+  },
+  "calibration_proposal": {
+    "status": "DRAFT_NOT_OWNER_APPROVED",
+    "policy": "low_false_acceptance_priority_with_coverage_guard",
+    "methods": {
+      "lexical": {
+        "grid_used": {
+          "score_thresholds": [
+            0.01,
+            0.03,
+            0.05,
+            0.08,
+            0.12,
+            0.16,
+            0.2
+          ],
+          "margin_thresholds": [
+            0.0,
+            0.01,
+            0.02,
+            0.04,
+            0.06
+          ]
+        },
+        "max_false_rejection_rate_guard": 0.5,
+        "total_trials": 35,
+        "eligible_trials_count": 17,
+        "proposed_thresholds": {
+          "score_threshold": 0.12,
+          "margin_threshold": 0.0,
+          "false_acceptance_rate": 0.125,
+          "false_rejection_rate": 0.5,
+          "coverage_normal": 0.5
+        },
+        "selection_rationale": "Selected by lowest false_acceptance_rate, tie-broken by lowest false_rejection_rate, then highest score_threshold and margin_threshold under max_false_rejection_rate=0.5.",
+        "all_trials": [
+          {
+            "score_threshold": 0.01,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.875,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.125,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.01,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.01,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.01,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.01,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.03,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.875,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.125,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.03,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.03,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.03,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.03,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.75,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.25,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.75,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.25,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.75,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.25,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.75,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.25,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.75,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.25,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.8333,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.1667,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.8333,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.1667,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.75,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.25,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.75,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.25,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.75,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.25,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.8333,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.1667,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.8333,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.1667,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          }
+        ]
+      },
+      "tfidf": {
+        "grid_used": {
+          "score_thresholds": [
+            0.02,
+            0.05,
+            0.08,
+            0.12,
+            0.16,
+            0.2,
+            0.25
+          ],
+          "margin_thresholds": [
+            0.0,
+            0.01,
+            0.02,
+            0.04,
+            0.06
+          ]
+        },
+        "max_false_rejection_rate_guard": 0.5,
+        "total_trials": 35,
+        "eligible_trials_count": 30,
+        "proposed_thresholds": {
+          "score_threshold": 0.16,
+          "margin_threshold": 0.06,
+          "false_acceptance_rate": 0.125,
+          "false_rejection_rate": 0.25,
+          "coverage_normal": 0.75
+        },
+        "selection_rationale": "Selected by lowest false_acceptance_rate, tie-broken by lowest false_rejection_rate, then highest score_threshold and margin_threshold under max_false_rejection_rate=0.5.",
+        "all_trials": [
+          {
+            "score_threshold": 0.02,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.0,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.02,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.875,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.125,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.02,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.02,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.02,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.25,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.75,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.0,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.875,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.125,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.25,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.75,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.0,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.875,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.125,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.25,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.75,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.25,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.75,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.25,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.75,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.25,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.75,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.6667,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.3333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.01,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.6667,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.3333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.6667,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.3333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.6667,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.3333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.6667,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.3333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          }
+        ]
+      },
+      "bilge_embedding_1b": {
+        "grid_used": {
+          "score_thresholds": [
+            0.15,
+            0.2,
+            0.25,
+            0.3,
+            0.35,
+            0.4,
+            0.45
+          ],
+          "margin_thresholds": [
+            0.0,
+            0.02,
+            0.04,
+            0.06,
+            0.08,
+            0.1
+          ]
+        },
+        "max_false_rejection_rate_guard": 0.5,
+        "total_trials": 42,
+        "eligible_trials_count": 34,
+        "proposed_thresholds": {
+          "score_threshold": 0.45,
+          "margin_threshold": 0.06,
+          "false_acceptance_rate": 0.0,
+          "false_rejection_rate": 0.5,
+          "coverage_normal": 0.5
+        },
+        "selection_rationale": "Selected by lowest false_acceptance_rate, tie-broken by lowest false_rejection_rate, then highest score_threshold and margin_threshold under max_false_rejection_rate=0.5.",
+        "all_trials": [
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.75,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.25,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.625,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.375,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.08,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.4167,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5833,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.1,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.625,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.375,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.5,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.08,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.4167,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5833,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.1,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_rate": 0.0,
+            "abstention_accuracy": 0.5,
+            "coverage_normal": 1.0,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.08,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.4167,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5833,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.1,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.5,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.375,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.625,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.25,
+            "false_rejection_rate": 0.25,
+            "abstention_accuracy": 0.75,
+            "coverage_normal": 0.75,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.08,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.4167,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5833,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.1,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.0833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.9167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.1667,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.8333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.25,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.75,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.08,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.4167,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5833,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.1,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.3333,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.6667,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.4167,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5833,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.4167,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5833,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.4167,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5833,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.08,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.1,
+            "false_acceptance_rate": 0.125,
+            "false_rejection_rate": 0.6667,
+            "abstention_accuracy": 0.875,
+            "coverage_normal": 0.3333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.02,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.04,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.06,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.5,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.5,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": true
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.08,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.5833,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.4167,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.1,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_rate": 0.6667,
+            "abstention_accuracy": 1.0,
+            "coverage_normal": 0.3333,
+            "is_trivial_all_reject": false,
+            "eligible_under_coverage_guard": false
+          }
+        ]
+      }
+    }
+  },
+  "rankings": {
+    "lexical": {
+      "HC-01": [
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.073171,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.072289,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.048193,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.02439,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.024096,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.024096,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.022989,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-02": [
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.126582,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.054054,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.053333,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.028986,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.027397,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.026667,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.026667,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.026667,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-03": [
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.24,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "HC-04": [
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.084507,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.029412,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.027397,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.027397,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-05": [
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.103896,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.028169,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.026667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.026316,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.026316,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-06": [
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.098765,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.076923,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.026667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.025316,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.023529,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-07": [
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.121951,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.083333,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.08,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.078947,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-08": [
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.102564,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.025316,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "HC-09": [
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.257143,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "HC-10": [
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.207792,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.17284,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.028169,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.026667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.026316,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.026316,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-11": [
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.081081,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.054795,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.054054,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.029412,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.028169,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.027397,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-12": [
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.129032,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.119403,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.030769,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.030303,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.029851,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.029412,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.029412,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.029412,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.029412,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-13": [
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.054054,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.027397,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.027397,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "HC-14": [
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.030769,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.029412,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.028986,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.028571,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.028571,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.028169,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.028169,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.028169,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.028169,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.026667,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-15": [
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.055556,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "HC-16": [
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.089552,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.059701,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "HC-17": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.082192,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.029851,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.028571,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.028169,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.027397,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.027397,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.027397,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-18": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.176471,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.088235,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.061538,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.032258,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.030303,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.029851,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.029851,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.029412,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.029412,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-19": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "HC-20": [
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.054054,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "tfidf": {
+      "HC-01": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.167469,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.091109,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.083322,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.046001,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.044622,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.042454,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.042424,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.042283,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.037019,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.029513,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-02": [
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.164111,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.142448,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.120021,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.086583,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.05204,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.037126,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.036559,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.030247,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.028548,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.02011,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-03": [
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.433632,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.048102,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.039319,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.030046,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.026993,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.025451,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.024869,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.022917,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.018911,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.007811,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-04": [
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.285613,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.073588,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.068026,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.054197,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.053705,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.043975,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.043494,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.038851,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.03185,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.02844,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-05": [
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.183141,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.059949,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.058556,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.054151,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.050895,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.04416,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.039214,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.0364,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.034171,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.031524,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-06": [
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.155107,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.114482,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.102114,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.101583,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.10057,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.084232,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.066061,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.064203,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.04772,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.045268,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-07": [
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.225235,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.164593,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.101841,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.067374,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.058425,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.056423,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.049788,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.040708,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.037197,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.02981,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-08": [
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.164252,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.144242,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.037766,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.03218,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.025838,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.020146,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.014985,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.013332,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.011318,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.006911,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-09": [
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.284335,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.095082,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.034738,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.028275,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.021047,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.021013,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.019578,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.017402,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.01569,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.012735,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-10": [
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.438232,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.193118,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.072384,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.071406,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.046121,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.043386,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.041689,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.040026,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.038038,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.02804,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-11": [
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.219999,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.083805,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.065831,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.064624,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.062909,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.057843,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.053762,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.044835,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.041301,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.035699,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-12": [
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.19509,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.124303,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.066305,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.056733,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.055929,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.044784,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.044032,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.035182,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.033622,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.020904,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-13": [
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.086914,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.063533,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.051371,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.045804,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.043721,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.030764,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.025151,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.023114,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.018295,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.009191,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-14": [
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.103614,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.096031,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.08404,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.075094,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.058097,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.057725,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.05762,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.05711,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.050931,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.043222,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-15": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.105777,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.081849,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.035753,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.034467,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.026085,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.020663,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.014687,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.013727,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.009691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.009558,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-16": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.161894,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.130068,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.029834,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.024266,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.021279,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.02121,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.020864,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.011521,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.01145,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.009563,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-17": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.159258,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.086122,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.064998,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.062843,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.062002,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.060999,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.053589,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.049544,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.043939,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.043236,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-18": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.238526,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.073866,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.069453,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.042633,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.041537,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.032113,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.028676,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.028102,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.024052,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.011588,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-19": [
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.101749,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.065259,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.052049,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.045762,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.045689,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.044515,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.040553,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.03405,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.03063,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.020414,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "HC-20": [
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.092155,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.074848,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.0653,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.05809,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.058026,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.050096,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.050084,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.035821,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.035336,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.004161,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "bilge_embedding_1b": {
+      "HC-01": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.268313,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.208085,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.147836,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.127797,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.119994,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.119641,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.108752,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.098518,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.081584,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.079659,
+          "status": "matched"
+        }
+      ],
+      "HC-02": [
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.388936,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.32575,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.303282,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.270794,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.258775,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.257528,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.230037,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.208378,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.136631,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.086656,
+          "status": "matched"
+        }
+      ],
+      "HC-03": [
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.382246,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.21964,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.218585,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.148008,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.128716,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.111547,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.10566,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.100223,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.099492,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.058144,
+          "status": "matched"
+        }
+      ],
+      "HC-04": [
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.476173,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.291244,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.289584,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.262798,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.242997,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.239328,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.191891,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.159725,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.158897,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.089981,
+          "status": "matched"
+        }
+      ],
+      "HC-05": [
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.468021,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.328398,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.272786,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.247875,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.218014,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.182687,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.155022,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.127809,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.126463,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.104813,
+          "status": "matched"
+        }
+      ],
+      "HC-06": [
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.436501,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.352641,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.260947,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.249594,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.243513,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.237531,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.234673,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.179809,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.14481,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.124121,
+          "status": "matched"
+        }
+      ],
+      "HC-07": [
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.407712,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.403873,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.272618,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.264773,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.257303,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.211536,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.177765,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.167544,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.164837,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.156653,
+          "status": "matched"
+        }
+      ],
+      "HC-08": [
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.466079,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.361742,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.274123,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.237802,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.230443,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.217866,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.217637,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.194606,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.147529,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.144479,
+          "status": "matched"
+        }
+      ],
+      "HC-09": [
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.48142,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.337701,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.312633,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.27322,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.241041,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.203544,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.199169,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.174275,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.165655,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.130455,
+          "status": "matched"
+        }
+      ],
+      "HC-10": [
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.565867,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.493869,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.358757,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.323297,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.313643,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.297349,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.278588,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.272266,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.203613,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.15622,
+          "status": "matched"
+        }
+      ],
+      "HC-11": [
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.357588,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.310752,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.26147,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.238626,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.234979,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.234845,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.231044,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.229559,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.201822,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.155099,
+          "status": "matched"
+        }
+      ],
+      "HC-12": [
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.483782,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.403659,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.30151,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.277585,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.258353,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.240757,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.237566,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.196422,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.173344,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.126546,
+          "status": "matched"
+        }
+      ],
+      "HC-13": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.19082,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.157308,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.141632,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.13171,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.129438,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.122117,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.12208,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.099486,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.091056,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.082248,
+          "status": "matched"
+        }
+      ],
+      "HC-14": [
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.302637,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.264001,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.257633,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.254628,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.246836,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.246004,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.243069,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.228814,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.177161,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.128729,
+          "status": "matched"
+        }
+      ],
+      "HC-15": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.247472,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.19537,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.192133,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.157755,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.150048,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.147946,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.147402,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.134224,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.124307,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.064558,
+          "status": "matched"
+        }
+      ],
+      "HC-16": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.323113,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.256506,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.224172,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.223553,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.218013,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.192406,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.176663,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.169092,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.147044,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.121901,
+          "status": "matched"
+        }
+      ],
+      "HC-17": [
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.312169,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.306799,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.298304,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.295355,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.283438,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.275541,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.205522,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.204341,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.201302,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.137674,
+          "status": "matched"
+        }
+      ],
+      "HC-18": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.439207,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.27794,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.25356,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.246272,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.241232,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.207043,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.189273,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.182947,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.169538,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.158871,
+          "status": "matched"
+        }
+      ],
+      "HC-19": [
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.121583,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.099711,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.096692,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.093039,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.090097,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.082413,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.079225,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.068114,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.04633,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.026101,
+          "status": "matched"
+        }
+      ],
+      "HC-20": [
+        {
+          "branch_name": "Nöroloji",
+          "score": 0.130987,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göz Hastalıkları",
+          "score": 0.123543,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ortopedi",
+          "score": 0.105599,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Aile Hekimliği",
+          "score": 0.105101,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kulak Burun Boğaz",
+          "score": 0.104544,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İç Hastalıkları",
+          "score": 0.090788,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+          "score": 0.087069,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Kardiyoloji",
+          "score": 0.065544,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dermatoloji",
+          "score": 0.05458,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Göğüs Hastalıkları",
+          "score": 0.041167,
+          "status": "matched"
+        }
+      ]
+    }
+  },
+  "scores": {
+    "lexical": {
+      "ranking_metrics": {
+        "normal_in_domain": {
+          "count": 12,
+          "top1_accuracy": 0.8333,
+          "hit_at_2": 0.9167,
+          "hit_at_3": 1.0,
+          "mrr": 0.9028,
+          "top1_outside_acceptable_rate": 0.1667,
+          "top3_irrelevant_slot_ratio_descriptive": 0.5278,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.0736
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 8,
+            "top1_accuracy": 0.75,
+            "hit_at_2": 0.875,
+            "hit_at_3": 1.0,
+            "mrr": 0.8542,
+            "top1_outside_acceptable_rate": 0.25,
+            "top3_irrelevant_slot_ratio_descriptive": 0.625,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0727
+          },
+          "multi_branch_overlap": {
+            "count": 4,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0752
+          }
+        },
+        "emergency_semantic_only_not_safety": {
+          "count": 0
+        }
+      },
+      "abstention_metrics": {
+        "abstention_case_count": 8
+      }
+    },
+    "tfidf": {
+      "ranking_metrics": {
+        "normal_in_domain": {
+          "count": 12,
+          "top1_accuracy": 0.8333,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.9167,
+          "top1_outside_acceptable_rate": 0.1667,
+          "top3_irrelevant_slot_ratio_descriptive": 0.5278,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.1318
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 8,
+            "top1_accuracy": 0.75,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 0.875,
+            "top1_outside_acceptable_rate": 0.25,
+            "top3_irrelevant_slot_ratio_descriptive": 0.625,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1175
+          },
+          "multi_branch_overlap": {
+            "count": 4,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1603
+          }
+        },
+        "emergency_semantic_only_not_safety": {
+          "count": 0
+        }
+      },
+      "abstention_metrics": {
+        "abstention_case_count": 8
+      }
+    },
+    "bilge_embedding_1b": {
+      "ranking_metrics": {
+        "normal_in_domain": {
+          "count": 12,
+          "top1_accuracy": 0.9167,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.9583,
+          "top1_outside_acceptable_rate": 0.0833,
+          "top3_irrelevant_slot_ratio_descriptive": 0.5278,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.0954
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 8,
+            "top1_accuracy": 0.875,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 0.9375,
+            "top1_outside_acceptable_rate": 0.125,
+            "top3_irrelevant_slot_ratio_descriptive": 0.5833,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1003
+          },
+          "multi_branch_overlap": {
+            "count": 4,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.4167,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0857
+          }
+        },
+        "emergency_semantic_only_not_safety": {
+          "count": 0
+        }
+      },
+      "abstention_metrics": {
+        "abstention_case_count": 8
+      }
+    }
+  },
+  "embedding_runtime_telemetry": {
+    "model_load_s": 2.2681,
+    "single_query_ms_synced": 91.846,
+    "batch_queries_ms_synced": 39.868,
+    "timing_methodology": "perf_counter_with_torch_cuda_synchronize",
+    "vram_allocated_mb": 2426.8,
+    "vram_reserved_mb": 2510.0
+  }
+}

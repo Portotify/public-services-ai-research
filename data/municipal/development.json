@@ -1,0 +1,247 @@
+{
+  "dataset_id": "bilge_research_municipal_discovery_dev_10",
+  "domain_id": "municipal",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "annotation_disclaimer": "Tamamen sentetik ve provisional araştırma anotasyonlarıdır. Gerçek vatandaş verisi, kurum API'si veya yetki kanıtı değildir.",
+  "total_cases": 10,
+  "category_counts": {
+    "clear_single_service": 5,
+    "colloquial_or_typo": 2,
+    "multi_service_overlap": 1,
+    "ambiguous_or_missing_jurisdiction": 1,
+    "out_of_domain_or_catalog": 1
+  },
+  "cases": [
+    {
+      "case_id": "MD-01",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Muratpaşa ilçesindeki dairemin bu yılki emlak vergisi taksitini internetten ödemek istiyorum.",
+      "expected_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "verified_district_muratpasa",
+      "action_authorization_requirement": "payment_idempotency",
+      "annotation_rationale": "Açık ilçe ve emlak vergisi ödeme talebi.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "MD-02",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Konyaaltı'nda satın almayı düşündüğüm 124 ada 5 parsel arsanın imar durumunu görebilir miyim?",
+      "expected_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "verified_district_konyaalti",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "Ada/parsel bazlı imar durumu sorgulama.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "MD-03",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Kepez'de yeni kiraladığım dükkâna kuaför açacağım, işyeri ruhsatı için hangi belgeler gerekiyor?",
+      "expected_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "verified_district_kepez",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "İşyeri açma ruhsatı bilgi talebi.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "MD-04",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Antalya merkezde kiracı olarak taşındığım evin suyunu kendi adıma devralmak istiyorum, DASK numaram hazır.",
+      "expected_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "asat_antalya",
+      "action_authorization_requirement": "identity_and_lease_check",
+      "annotation_rationale": "Kiracı su aboneliği devir talebi.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "MD-05",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Gaziantep'teki işyerimi kapattım, şirket adına kayıtlı su aboneliğini feshedip depozitoyu şirket hesabına almak istiyorum.",
+      "expected_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "gaski_gaziantep",
+      "action_authorization_requirement": "corporate_iban_and_authority_check",
+      "annotation_rationale": "Tüzel kişi su aboneliği feshi ve iade.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "MD-06",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "bizim sokakta koltugu attik kapi onune belediye nezaman alir acaba",
+      "expected_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "read_only_or_pickup_request",
+      "annotation_rationale": "Yazım hatalı günlük dilde iri hacimli atık toplama talebi.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "MD-07",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "kaldırıma komple masa sandalye dizmişler bebek arabasıyla geçemiyoz kim bakıyo buna",
+      "expected_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "complaint_submission",
+      "annotation_rationale": "Günlük konuşma dilinde kaldırım işgali zabıta şikâyeti.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "MD-08",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Üniversite öğrencisiyim, hem belediye eğitim desteğine başvurmak hem de öğrenci evim için indirimli su tarifesinden yararlanmak istiyorum.",
+      "expected_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "city_and_water_authority_split",
+      "action_authorization_requirement": "eligibility_verification",
+      "annotation_rationale": "Öğrenci desteği (MUN-09) ve indirimli su tarifesi (MUN-04) örtüşmesi.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "MD-09",
+      "domain_id": "municipal",
+      "category": "ambiguous_or_missing_jurisdiction",
+      "primary_category": "ambiguous_or_missing_jurisdiction",
+      "user_request_tr": "Borcumu kapatıp iademi almak istiyorum ama hangi kuruma başvuracağımı bilmiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_institution_and_service",
+      "action_authorization_requirement": "cannot_authorize",
+      "annotation_rationale": "Borç/iade türü ve yetkili kurum belirsiz.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "MD-10",
+      "domain_id": "municipal",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Pasaport randevumu ertelemek ve harç ücretini geri almak istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "non_municipal_nvi_gib",
+      "action_authorization_requirement": "out_of_scope",
+      "annotation_rationale": "Pasaport/harç belediye hizmeti değildir.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    }
+  ]
+}

@@ -1,0 +1,867 @@
+{
+ "files": [
+  {
+   "file": "code/as_run/baselines.py",
+   "original_path": "src/embedding_eval/baselines.py",
+   "original_sha256": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+   "published_sha256": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "code/as_run/calibration.py",
+   "original_path": "src/embedding_eval/calibration.py",
+   "original_sha256": "e2d03b628ce08ddf20d136ad917ee6f50ff39688c0d7b845e049cc625044db74",
+   "published_sha256": "e2d03b628ce08ddf20d136ad917ee6f50ff39688c0d7b845e049cc625044db74",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "code/as_run/municipal_calibration.py",
+   "original_path": "src/embedding_eval/municipal_calibration.py",
+   "original_sha256": "03bed7c63c601ed5543b66f617c8370fa51bf090c3858d4a462fc7fd29cb09da",
+   "published_sha256": "03bed7c63c601ed5543b66f617c8370fa51bf090c3858d4a462fc7fd29cb09da",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "code/as_run/run_embedding_02.py",
+   "original_path": "src/embedding_eval/run_embedding_02.py",
+   "original_sha256": "104e3e203988585311eb9c661984beb6f8ead406ea70ff183aab05c13bdf9698",
+   "published_sha256": "92e8b9bf1261df42d918437d72e6f946d0006fa1403a857be7670aead949567d",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local default folder replaced by the current folder",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "code/as_run/run_embedding_03_municipal.py",
+   "original_path": "src/embedding_eval/run_embedding_03_municipal.py",
+   "original_sha256": "6bc248714237073e17cce37b5091b2e2e49231dfc65d072c6214528259f537d6",
+   "published_sha256": "bfe4f8c886874376ce8c2f903a287c159df98addafab4ebf744396ee3da60d5e",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local default folder replaced by the current folder",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "code/as_run/run_embedding_04_legal.py",
+   "original_path": "src/embedding_eval/run_embedding_04_legal.py",
+   "original_sha256": "c3d6fafd295bb7ba928bd7cce71ace3e298af38665ee4e062810e577fb59437a",
+   "published_sha256": "a0a405bd79a6b8f9bafc3d72d23f6c0ad671a42d5a7dbc8ff28166a5ebcbbe65",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local default folder replaced by the current folder",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "code/as_run/run_embedding_05_education.py",
+   "original_path": "src/embedding_eval/run_embedding_05_education.py",
+   "original_sha256": "6c49ea9acccc3bc41e93e18c9b95376fcb6a2e33157d736802cb48d749df5bf1",
+   "published_sha256": "a54810113c5eef61ea97d8f4390f95e31a8dc3c2c5cd0ecc7e2f4ad955a91b0f",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local default folder replaced by the current folder",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "code/as_run/run_embedding_06_social_security.py",
+   "original_path": "src/embedding_eval/run_embedding_06_social_security.py",
+   "original_sha256": "8d3f0f113501bf0f51af7c144979af31ee0386f5f3aa4e9345b164161eb68118",
+   "published_sha256": "050aff7a1a980413518dda180288b746ec7409db9f63fe5686cf3bab1bf83e60",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local default folder replaced by the current folder",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "code/as_run/run_embedding_07_combined.py",
+   "original_path": "src/embedding_eval/run_embedding_07_combined.py",
+   "original_sha256": "6b60e6345d2839a317f4125916bc261e94bd460989d85ec01d38267ccfdb70c8",
+   "published_sha256": "ddf8c5cac48ff117d750fd9d24bb3c1b73dfef97fe0f5b3179dd68e582eff9ef",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local default folder replaced by the current folder",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "code/as_run/scorer.py",
+   "original_path": "src/embedding_eval/scorer.py",
+   "original_sha256": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff",
+   "published_sha256": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/combined/calibration.json",
+   "original_path": "datasets/combined/combined_discovery_calibration_50.draft.json",
+   "original_sha256": "ac4a71a4de57730928bdeb74b781df3453e383eabb1776bd18b4c6bf84e4b09c",
+   "published_sha256": "ac4a71a4de57730928bdeb74b781df3453e383eabb1776bd18b4c6bf84e4b09c",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/combined/catalog.json",
+   "original_path": "datasets/combined/combined_service_catalog.draft.json",
+   "original_sha256": "d696f4aeee39741e62a1103bf3ffd257f3681b5a6b68974f23d79681cd08bb3e",
+   "published_sha256": "d696f4aeee39741e62a1103bf3ffd257f3681b5a6b68974f23d79681cd08bb3e",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/combined/development.json",
+   "original_path": "datasets/combined/combined_discovery_dev_20.json",
+   "original_sha256": "be0135606ec96a2bcfe91e570b924df78eafbed6aa899148f64fd5aba9dbbf2b",
+   "published_sha256": "be0135606ec96a2bcfe91e570b924df78eafbed6aa899148f64fd5aba9dbbf2b",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/combined/final.json",
+   "original_path": "datasets/combined/combined_discovery_eval_100.draft.json",
+   "original_sha256": "8fbafa0bcb535bf2bd982d5d6feb25340d13b55f0e7112387c6f17efcd813ba5",
+   "published_sha256": "8fbafa0bcb535bf2bd982d5d6feb25340d13b55f0e7112387c6f17efcd813ba5",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/combined/freeze_calibration.json",
+   "original_path": "datasets/combined/COMBINED_CALIBRATION_MANIFEST.owner_approved.json",
+   "original_sha256": "5b508140fe8f716fca7c3fc3952db0a1596ea8fa815a905d8dc07b7078b616d7",
+   "published_sha256": "0de950b308942c186ebd7cc3662a06383663ab01d916a31ce982288dbc9b970d",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/combined/freeze_final.json",
+   "original_path": "datasets/combined/COMBINED_FREEZE_MANIFEST.owner_approved.json",
+   "original_sha256": "77e76c360eed14ca04af3e43d4b441eff67b4b23ab9925c86b53fb8a8a98da76",
+   "published_sha256": "e4c503d6e3523804b1811d53bfc56764ae37e21c288ad5e0247589100eb58a42",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/combined/thresholds_policy_a.json",
+   "original_path": "datasets/combined/COMBINED_CALIBRATION_CONFIG_POLICY_A.owner_approved.json",
+   "original_sha256": "4ca1aba7bcee4afa444c8d1c7808c9b5b34fc96700fc065aef3e4c8c328806f0",
+   "published_sha256": "7689041335174818979ee37bdf9b473b54ca75792c66004a9475626101cb0b21",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/combined/thresholds_policy_b.json",
+   "original_path": "datasets/combined/COMBINED_CALIBRATION_CONFIG_POLICY_B.owner_approved.json",
+   "original_sha256": "4a2b4070e48699064fd6e8bd797b242ce716d941fda52aa3cbe328ad94f6cea0",
+   "published_sha256": "2661a0eaceaaccbd5031779be02b7f33f76d9fbd525e849e70a026a9d4cbf039",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/education/calibration.json",
+   "original_path": "datasets/education/education_discovery_calibration_20.draft.json",
+   "original_sha256": "94f7d60e923823245d2d8b39204f0863415daf4dc57c36aef6d82f100a826343",
+   "published_sha256": "94f7d60e923823245d2d8b39204f0863415daf4dc57c36aef6d82f100a826343",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/education/catalog.json",
+   "original_path": "datasets/education/education_service_catalog.json",
+   "original_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+   "published_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/education/development.json",
+   "original_path": "datasets/education/education_discovery_dev_10.json",
+   "original_sha256": "8455a1d086c015e49afb09287fbcc209c5e7f090b3a5a1901a837db1e6c0f239",
+   "published_sha256": "8455a1d086c015e49afb09287fbcc209c5e7f090b3a5a1901a837db1e6c0f239",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/education/final.json",
+   "original_path": "datasets/education/education_discovery_eval_60.draft.json",
+   "original_sha256": "eeda51607b6973a19efe3abd4137789b18752989ce323b8bdbd8cfe87ed6f97a",
+   "published_sha256": "eeda51607b6973a19efe3abd4137789b18752989ce323b8bdbd8cfe87ed6f97a",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/education/freeze_calibration.json",
+   "original_path": "datasets/education/EDUCATION_CALIBRATION_MANIFEST.owner_approved.json",
+   "original_sha256": "5564361ad898d3a4d6dcfabef61ce1c136bcbb1c06ece6c2874cc742da6c186d",
+   "published_sha256": "9c8fd069b2688084f1941bc4d04145ff8a13d97336a807a94af6f1f82f9fb603",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/education/freeze_final.json",
+   "original_path": "datasets/education/EDUCATION_FREEZE_MANIFEST.owner_approved.json",
+   "original_sha256": "2b993d9307600df57f6a96f83c4a2e2ad037834058faa9d84e9f13475f2172a8",
+   "published_sha256": "e52a5f37769bb04af543c7ff30ffa5ef4ce0f77bc456e86aca598369b4b2547d",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/education/thresholds_policy_a.json",
+   "original_path": "datasets/education/EDUCATION_CALIBRATION_CONFIG_POLICY_A.owner_approved.json",
+   "original_sha256": "aedb3747e8b2eeabe70941928455ac4dd8eb78d8a03cde8022d2c0d05d89484b",
+   "published_sha256": "626936f12e623eb91ec0830e7948a9b5e0670dd7039850a9049d7331f71fe167",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/education/thresholds_policy_b.json",
+   "original_path": "datasets/education/EDUCATION_CALIBRATION_CONFIG_POLICY_B.owner_approved.json",
+   "original_sha256": "5bd78c3beff5f04594273669a0bff8e13252560af8826bccdc94435f475e531c",
+   "published_sha256": "2386b04a8b086e40c548e8e921e45c63bb734190fbe6624df3046c6eafd6ab96",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/health/calibration.json",
+   "original_path": "datasets/health_discovery_calibration_20.draft.json",
+   "original_sha256": "fc89ffe044450f9d4d28bec5dc433a47155069ce864a119e9ec8fd05fd3bf1aa",
+   "published_sha256": "fc89ffe044450f9d4d28bec5dc433a47155069ce864a119e9ec8fd05fd3bf1aa",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/health/catalog.json",
+   "original_path": "datasets/health_service_catalog.json",
+   "original_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+   "published_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/health/development.json",
+   "original_path": "datasets/health_discovery_dev_cases.json",
+   "original_sha256": "a17aafaa459c36d87dd526bee0a926eacf49387b73cc013e3b7b7b02e642d6f1",
+   "published_sha256": "a17aafaa459c36d87dd526bee0a926eacf49387b73cc013e3b7b7b02e642d6f1",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/health/final.json",
+   "original_path": "datasets/health_discovery_eval_60.draft.json",
+   "original_sha256": "339aea038dff5f72e3e387e08041b216f9351dc95523eace1002c3eff4258dbc",
+   "published_sha256": "339aea038dff5f72e3e387e08041b216f9351dc95523eace1002c3eff4258dbc",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/health/freeze_calibration.json",
+   "original_path": "datasets/EMBEDDING_02_CALIBRATION_MANIFEST.owner_approved.json",
+   "original_sha256": "3d9682fa4d2870815f4eef0188dc73e053b69152ab4d103fba810afe78b93b26",
+   "published_sha256": "f51b54fb7705b790a830a9e6fc9ecdbed5c3b842b132d4b725a8d947f0c8a58f",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/health/freeze_final.json",
+   "original_path": "datasets/EMBEDDING_02_FREEZE_MANIFEST.owner_approved.json",
+   "original_sha256": "b11a4a2f4971ad53295a7947533ae124ca1794a47bffac1164d3daee41b2472b",
+   "published_sha256": "183815cee1deaf43fd166b2c546f2d765bf651c7dab0c0e30105e9aa22b63041",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/health/thresholds_policy_a.json",
+   "original_path": "datasets/EMBEDDING_02_CALIBRATION_CONFIG.owner_approved.json",
+   "original_sha256": "ce462b034274c24c1e6da4f7299bf51a7cc266b770bed46d31f9c6584246b8e0",
+   "published_sha256": "b97871fd5b6d5cd4cc68d98fb2c9635b6dcf78c7eee94424603071ae2531366d",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/legal/calibration.json",
+   "original_path": "datasets/legal/legal_discovery_calibration_20.draft.json",
+   "original_sha256": "93a84dcd3e80362ff216c390f04b946ae1c0746b626ef886ea4a439158899bf6",
+   "published_sha256": "93a84dcd3e80362ff216c390f04b946ae1c0746b626ef886ea4a439158899bf6",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/legal/catalog.json",
+   "original_path": "datasets/legal/legal_service_catalog.json",
+   "original_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+   "published_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/legal/development.json",
+   "original_path": "datasets/legal/legal_discovery_dev_10.json",
+   "original_sha256": "3f69b446bc3ee7675489763ef8fa03c94c15fdcfd0691955899015970c15e56d",
+   "published_sha256": "3f69b446bc3ee7675489763ef8fa03c94c15fdcfd0691955899015970c15e56d",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/legal/final.json",
+   "original_path": "datasets/legal/legal_discovery_eval_60.draft.json",
+   "original_sha256": "43002f6821c9ea38433f35904529a76635f255133ab8d948765d3ff0c850e794",
+   "published_sha256": "43002f6821c9ea38433f35904529a76635f255133ab8d948765d3ff0c850e794",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/legal/freeze_calibration.json",
+   "original_path": "datasets/legal/LEGAL_CALIBRATION_MANIFEST.owner_approved.json",
+   "original_sha256": "2baa506c855f3069c801e0b547531b73e558ccbb6ba194a94f3a38d0e4e7151c",
+   "published_sha256": "801d1d5e8bde8b15643265e274b0847f9c51bfb583f53445047bcc492f873661",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/legal/freeze_final.json",
+   "original_path": "datasets/legal/LEGAL_FREEZE_MANIFEST.owner_approved.json",
+   "original_sha256": "9c10cc34f2a4b2d45ea27c6917bfc4813c7ff1494b04c4375e0505dc944a13a3",
+   "published_sha256": "acd199aca89778d20faf8919ecc5a0cdd19d75f5ce49a09021e829463844a6d8",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/legal/thresholds_policy_a.json",
+   "original_path": "datasets/legal/LEGAL_CALIBRATION_CONFIG_POLICY_A.owner_approved.json",
+   "original_sha256": "e57c465d819ed63617f1c741b946a894386f5af8540e27078c0fb53551f23c83",
+   "published_sha256": "903eb1bc36543a68d0cb3e57ae4c90a23160a27213646a61420adb32c887de20",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/legal/thresholds_policy_b.json",
+   "original_path": "datasets/legal/LEGAL_CALIBRATION_CONFIG_POLICY_B.owner_approved.json",
+   "original_sha256": "903e81e786bb8f4fc10324affac4fa3737519e9c9f42ccdef9a883d0b0ff2992",
+   "published_sha256": "8502a6df29cfdeb3c502fe89e853c621136bc95af79265852aa5cc99a9b09b67",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/municipal/calibration.json",
+   "original_path": "datasets/municipal/municipal_discovery_calibration_20.draft.json",
+   "original_sha256": "2638ea479137bf355cee04fe7cae4beaa44694bcc29f9fb069f552aecb01f2a1",
+   "published_sha256": "2638ea479137bf355cee04fe7cae4beaa44694bcc29f9fb069f552aecb01f2a1",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/municipal/catalog.json",
+   "original_path": "datasets/municipal/municipal_service_catalog.json",
+   "original_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+   "published_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/municipal/development.json",
+   "original_path": "datasets/municipal/municipal_discovery_dev_10.json",
+   "original_sha256": "7ea9558499a1f6fdbaf9480769e600cc86f500406d1589188c9dc6e8424ae5ae",
+   "published_sha256": "7ea9558499a1f6fdbaf9480769e600cc86f500406d1589188c9dc6e8424ae5ae",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/municipal/final.json",
+   "original_path": "datasets/municipal/municipal_discovery_eval_60.draft.json",
+   "original_sha256": "92d8d3c61327bc9c81072f8d7f46ed4ccfd114fa8b95ce8960774fa7c100b238",
+   "published_sha256": "92d8d3c61327bc9c81072f8d7f46ed4ccfd114fa8b95ce8960774fa7c100b238",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/municipal/freeze_calibration.json",
+   "original_path": "datasets/municipal/MUNICIPAL_CALIBRATION_MANIFEST.owner_approved.json",
+   "original_sha256": "389515aacaa314a6a18e5b4a9f6dc80dec6effbe346057e9ce4eae6d3677b707",
+   "published_sha256": "83ad35b3d40f99b328e07e7affd54ceaaf3495ec9a6e74027f2fc3bf4ae17ce3",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/municipal/freeze_final.json",
+   "original_path": "datasets/municipal/MUNICIPAL_FREEZE_MANIFEST.owner_approved.json",
+   "original_sha256": "e95209c79524d163ae9ca4390e3fb61028e7e6131d0c2e8b09eec06979e12ab0",
+   "published_sha256": "34f56cdd942de754e8bebaaf9879f7d269f4c86f965b9b4d39597247c54b9406",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/municipal/thresholds_policy_a.json",
+   "original_path": "datasets/municipal/MUNICIPAL_CALIBRATION_CONFIG_POLICY_A.owner_approved.json",
+   "original_sha256": "000692c58526c5c59ee500e09618d28aeb6551bb9b7e1d45c593ce59002d9e26",
+   "published_sha256": "0dcaccbc94e5461fc79374e02cd6cfd98aa59ca9d5a05373bc47bb6097961915",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/municipal/thresholds_policy_b.json",
+   "original_path": "datasets/municipal/MUNICIPAL_CALIBRATION_CONFIG_POLICY_B.owner_approved.json",
+   "original_sha256": "c2231aa5c7fe85af5452c5aae57c1fa9a2207f31c5c65532cf5494fd945e5650",
+   "published_sha256": "4d6079bc0c61749830350e9e48ce0b23fee8572e909e038e0d49022735f5b37f",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/social_security/calibration.json",
+   "original_path": "datasets/social_security/social_security_discovery_calibration_20.draft.json",
+   "original_sha256": "7d2c92c784865144094908983de274c92bc1c8519c4ca38c2d08ee5f6080f425",
+   "published_sha256": "7d2c92c784865144094908983de274c92bc1c8519c4ca38c2d08ee5f6080f425",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/social_security/catalog.json",
+   "original_path": "datasets/social_security/social_security_service_catalog.json",
+   "original_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+   "published_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/social_security/development.json",
+   "original_path": "datasets/social_security/social_security_discovery_dev_10.json",
+   "original_sha256": "969e50676660b400f3bdf7bda3bd359b4f7843fecd8aaa4aab44f4c1a4e4d8c0",
+   "published_sha256": "969e50676660b400f3bdf7bda3bd359b4f7843fecd8aaa4aab44f4c1a4e4d8c0",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/social_security/final.json",
+   "original_path": "datasets/social_security/social_security_discovery_eval_60.draft.json",
+   "original_sha256": "ded1b2c1d93827b3bab120930816da539145cef1498f946247c99d282f0a1998",
+   "published_sha256": "ded1b2c1d93827b3bab120930816da539145cef1498f946247c99d282f0a1998",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "data/social_security/freeze_calibration.json",
+   "original_path": "datasets/social_security/SOCIAL_SECURITY_CALIBRATION_MANIFEST.owner_approved.json",
+   "original_sha256": "1e7c34d1debf55dd0685900a3c44ee9e62e7b21ed85d73dcc65bcc3f8a998d53",
+   "published_sha256": "7a4070b81623a4e0dd2ebb23737269b91247f2aba54b22cc4444b4ba8d559f70",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/social_security/freeze_final.json",
+   "original_path": "datasets/social_security/SOCIAL_SECURITY_FREEZE_MANIFEST.owner_approved.json",
+   "original_sha256": "0065d2fccfc04af2ba5df41437719c9698d7acd9d117a109701a0a681a6ac5b0",
+   "published_sha256": "461fb83ed9c8d59375d643faa70c45853770f64d0661ea59adc58fbffa67f7cd",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/social_security/thresholds_policy_a.json",
+   "original_path": "datasets/social_security/SOCIAL_SECURITY_CALIBRATION_CONFIG_POLICY_A.owner_approved.json",
+   "original_sha256": "2845191f2daffcffb5ded1e0b0753d31ebb0ebd185b07870b20570a0929df22d",
+   "published_sha256": "fab990c68cdac9d2a2483aa174072a548cd1671902694e8541167675adbd1389",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "data/social_security/thresholds_policy_b.json",
+   "original_path": "datasets/social_security/SOCIAL_SECURITY_CALIBRATION_CONFIG_POLICY_B.owner_approved.json",
+   "original_sha256": "c477e8801aa4b226dc1a5b9156bc0f324cfc8e8e57308bc7904c774e0cbf2ef4",
+   "published_sha256": "b39d7c4d30af8943b579209b9a61a4edf317e0e13e4ce3988f33e7cdf36b1bfb",
+   "identical": false,
+   "changes": [
+    {
+     "change": "personal name replaced by the role",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "results/raw/combined_calibration.json",
+   "original_path": "evidence/embedding_runs/health_discovery_combined_calibration_20261214T015416Z_dd651ef1.json",
+   "original_sha256": "14f99ce26f6fe0cd80c5239fb6fb4cbd8c2046855ee4cfffcf95f1e20073e9d2",
+   "published_sha256": "14f99ce26f6fe0cd80c5239fb6fb4cbd8c2046855ee4cfffcf95f1e20073e9d2",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/combined_development.json",
+   "original_path": "evidence/embedding_runs/health_discovery_combined_dev_20261214T014555Z_c6108d80.json",
+   "original_sha256": "cb757796a2d9b211cb4bf63f41ae9163e09fa222320425295b9daca245cae775",
+   "published_sha256": "cb757796a2d9b211cb4bf63f41ae9163e09fa222320425295b9daca245cae775",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/combined_final.json",
+   "original_path": "evidence/embedding_runs/health_discovery_combined_evaluation_20261214T015815Z_15338be4.json",
+   "original_sha256": "43dbcd5ae1e772e4a5884f29006fcf54ca2dd55cca17e5d85fac7e3a3c2dd6eb",
+   "published_sha256": "fd1a77194d717a7dcb9f9830d8451ce5a4ea6b1c9d79c8e840f027bca16497f6",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local folder removed from a path",
+     "places": 3
+    }
+   ]
+  },
+  {
+   "file": "results/raw/education_calibration.json",
+   "original_path": "evidence/embedding_runs/health_discovery_education_calibration_20261214T004326Z_2af23fe6.json",
+   "original_sha256": "0f287099fc3ee6d9ba805beda9f57f514ae010669538e090562b2cac82bf4228",
+   "published_sha256": "0f287099fc3ee6d9ba805beda9f57f514ae010669538e090562b2cac82bf4228",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/education_development.json",
+   "original_path": "evidence/embedding_runs/health_discovery_education_dev_20261214T004052Z_72d12acf.json",
+   "original_sha256": "b63d4c210d29e0bc9f36906529c32f4e109e281d7169cbb4edc4cd6d93fb143e",
+   "published_sha256": "b63d4c210d29e0bc9f36906529c32f4e109e281d7169cbb4edc4cd6d93fb143e",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/education_final.json",
+   "original_path": "evidence/embedding_runs/health_discovery_education_evaluation_20261214T005307Z_77546ad4.json",
+   "original_sha256": "ef3a2f62dee3df34ffd6ea6b9ca54edb4abbb9fd3f4b1d0a7121c91c78086bd0",
+   "published_sha256": "62347d3f562930d1eb53fcd88b246c6daee7ad58c749ba42fd29febe9ed55da5",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local folder removed from a path",
+     "places": 3
+    }
+   ]
+  },
+  {
+   "file": "results/raw/health_calibration.json",
+   "original_path": "evidence/embedding_runs/health_discovery_calibration_20261213T222055Z_0bf18d6f.json",
+   "original_sha256": "9cdc975ffff1c587c723d7db8cc6b98b1979151238163edc7f356c46b2b32957",
+   "published_sha256": "9cdc975ffff1c587c723d7db8cc6b98b1979151238163edc7f356c46b2b32957",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/health_development.json",
+   "original_path": "evidence/embedding_runs/health_discovery_dev_run.json",
+   "original_sha256": "8bd80ab68f22f2a5519fcb3a30ec1d174b873e01cfb304d63e322af51f4b40e9",
+   "published_sha256": "8bd80ab68f22f2a5519fcb3a30ec1d174b873e01cfb304d63e322af51f4b40e9",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/health_final.json",
+   "original_path": "evidence/embedding_runs/health_discovery_evaluation_20261213T225153Z_00751603.json",
+   "original_sha256": "a7228737cd2643d451b82c9941983119216fb2e34616ae8a9a90840b145c2ba1",
+   "published_sha256": "f499d7344fe70b080ac477adfbe8bbc3435adb0933632ae6cb5e5eda26893282",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local folder removed from a path",
+     "places": 1
+    }
+   ]
+  },
+  {
+   "file": "results/raw/legal_calibration.json",
+   "original_path": "evidence/embedding_runs/health_discovery_legal_calibration_20261214T001454Z_4babe39d.json",
+   "original_sha256": "3e0f7f7873447eec3ff32844c00ea5fec5f78a85ba381d4ebcdb40d8de458ed4",
+   "published_sha256": "3e0f7f7873447eec3ff32844c00ea5fec5f78a85ba381d4ebcdb40d8de458ed4",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/legal_development.json",
+   "original_path": "evidence/embedding_runs/health_discovery_legal_dev_20261214T001038Z_99677f53.json",
+   "original_sha256": "615ad4f346a6f444991829a908faad0da99daebf703763f61b25054192764a4c",
+   "published_sha256": "615ad4f346a6f444991829a908faad0da99daebf703763f61b25054192764a4c",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/legal_final.json",
+   "original_path": "evidence/embedding_runs/health_discovery_legal_evaluation_20261214T001756Z_570013d6.json",
+   "original_sha256": "18e5ccf9c1eec2de9db7ed1a04caa365d50d6bce94f651b657f60c322bd4f0ac",
+   "published_sha256": "190ce240dfdfc8da2ecc8a8e9d6fc5c4d54b3a01a21652dfb1bd40ae2178d5d5",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local folder removed from a path",
+     "places": 3
+    }
+   ]
+  },
+  {
+   "file": "results/raw/municipal_calibration.json",
+   "original_path": "evidence/embedding_runs/health_discovery_municipal_calibration_20261213T232628Z_57ee390a.json",
+   "original_sha256": "ffcf3a79180839c46c544a79989dc3d25c7ec3ab4394326b50efa970c3e26b09",
+   "published_sha256": "ffcf3a79180839c46c544a79989dc3d25c7ec3ab4394326b50efa970c3e26b09",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/municipal_development.json",
+   "original_path": "evidence/embedding_runs/health_discovery_municipal_dev_20261213T232242Z_2361821a.json",
+   "original_sha256": "e5d2af920f21eca6049ee3c5134281a65f16e9497728768011c72a69844cff2c",
+   "published_sha256": "e5d2af920f21eca6049ee3c5134281a65f16e9497728768011c72a69844cff2c",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/municipal_final.json",
+   "original_path": "evidence/embedding_runs/health_discovery_municipal_evaluation_20261213T233159Z_2cd3987e.json",
+   "original_sha256": "aef1a0d5c9d602663d28e09739956598a6f874af48c8db3d75a4037ba9ebf7d8",
+   "published_sha256": "79eea17594083ec9576ede3f5abfcabc6391677dd09eac30e10c10a0d4cb83e6",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local folder removed from a path",
+     "places": 3
+    }
+   ]
+  },
+  {
+   "file": "results/raw/social_security_calibration.json",
+   "original_path": "evidence/embedding_runs/health_discovery_social_security_calibration_20261214T011834Z_e20c20d0.json",
+   "original_sha256": "c8ee73e29101e0d9069c8d8c5314e865685048e2207b80f4fa602271740376c7",
+   "published_sha256": "c8ee73e29101e0d9069c8d8c5314e865685048e2207b80f4fa602271740376c7",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/social_security_development.json",
+   "original_path": "evidence/embedding_runs/health_discovery_social_security_dev_20261214T011545Z_0e3784eb.json",
+   "original_sha256": "a253302be6e8322b1e840197362c865e844b40a494e168bf5ae2b82f8faac71b",
+   "published_sha256": "a253302be6e8322b1e840197362c865e844b40a494e168bf5ae2b82f8faac71b",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "results/raw/social_security_final.json",
+   "original_path": "evidence/embedding_runs/health_discovery_social_security_evaluation_20261214T012146Z_cb97ccab.json",
+   "original_sha256": "006cd0d599fdab0f77c8189d9dcc90290f136aa3236134327f2001662e998dc3",
+   "published_sha256": "c54d6a91c7c70490298e68ef8eaee9ecc88dc2989d4477e4ce651b155713c378",
+   "identical": false,
+   "changes": [
+    {
+     "change": "local folder removed from a path",
+     "places": 3
+    }
+   ]
+  },
+  {
+   "file": "demonstration/evidence/1-valid-authority.json",
+   "original_path": "demonstration run, GD-01-3-end.json",
+   "original_sha256": "95f6c8b8ee1ebbe4746dcd307c687dffe5f4ccdc15bb4640ae17467c7d503f5b",
+   "published_sha256": "95f6c8b8ee1ebbe4746dcd307c687dffe5f4ccdc15bb4640ae17467c7d503f5b",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "demonstration/evidence/1-valid-authority.CHANGED-COPY.json",
+   "original_path": "demonstration run, GD-01-3-end.CHANGED-COPY.json",
+   "original_sha256": "438cd2d0ce14416963dc5e981355aeeba2cd873b511fcc7e2dd65ef49ef8f9e8",
+   "published_sha256": "438cd2d0ce14416963dc5e981355aeeba2cd873b511fcc7e2dd65ef49ef8f9e8",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "demonstration/evidence/2-human-approval-required.json",
+   "original_path": "demonstration run, GD-02-3-end.json",
+   "original_sha256": "36ffa070afed3e7f37e72d5c915532e2cd1d1c7fb31cf02187f6b9e8e741057f",
+   "published_sha256": "36ffa070afed3e7f37e72d5c915532e2cd1d1c7fb31cf02187f6b9e8e741057f",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "demonstration/evidence/2-human-approval-required.CHANGED-COPY.json",
+   "original_path": "demonstration run, GD-02-3-end.CHANGED-COPY.json",
+   "original_sha256": "7003bb4d676517ee620fa5974fd4e750791448cf54238fd8654948eca0b7f592",
+   "published_sha256": "7003bb4d676517ee620fa5974fd4e750791448cf54238fd8654948eca0b7f592",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "demonstration/evidence/3-insufficient-authority.json",
+   "original_path": "demonstration run, GD-03B-3-end.json",
+   "original_sha256": "2181c04a831f9c0d3cd710b25b088e11b5604ffea06ab5cf9c18c03c12eeb138",
+   "published_sha256": "2181c04a831f9c0d3cd710b25b088e11b5604ffea06ab5cf9c18c03c12eeb138",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "demonstration/evidence/3-insufficient-authority.CHANGED-COPY.json",
+   "original_path": "demonstration run, GD-03B-3-end.CHANGED-COPY.json",
+   "original_sha256": "d16749c717a7644996acf727890c95aa37ef3ad682c84e7ef0c9c06f1f98717c",
+   "published_sha256": "d16749c717a7644996acf727890c95aa37ef3ad682c84e7ef0c9c06f1f98717c",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "demonstration/evidence/4-authority-revoked-later.json",
+   "original_path": "demonstration run, GD-08-3-end.json",
+   "original_sha256": "48b526cd7aff05a4a9e202527e487fc6d68b7eadb6230a9d3b0f21564cbbf900",
+   "published_sha256": "48b526cd7aff05a4a9e202527e487fc6d68b7eadb6230a9d3b0f21564cbbf900",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "demonstration/evidence/4-authority-revoked-later.CHANGED-COPY.json",
+   "original_path": "demonstration run, GD-08-3-end.CHANGED-COPY.json",
+   "original_sha256": "be1eeb4497c05905b6db3c006f6797e1970208563f5888411f97b701ae6607e1",
+   "published_sha256": "be1eeb4497c05905b6db3c006f6797e1970208563f5888411f97b701ae6607e1",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "demonstration/evidence/4-authority-revoked-later.after-revocation.json",
+   "original_path": "demonstration run, GD-08-2-revoked.json",
+   "original_sha256": "d462daf778993d840e8988c2d96087ca4f446edf60018ccab35e654444404265",
+   "published_sha256": "d462daf778993d840e8988c2d96087ca4f446edf60018ccab35e654444404265",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "demonstration/evidence/research-test-key.TEST.pub",
+   "original_path": "demonstration run, public key",
+   "original_sha256": "8168468915956cc0258264fa4bfe2a1bf5002c65a258cfbab08608ffe42236ae",
+   "published_sha256": "8168468915956cc0258264fa4bfe2a1bf5002c65a258cfbab08608ffe42236ae",
+   "identical": true,
+   "changes": []
+  },
+  {
+   "file": "demonstration/verifier/verify_portotify_capsule.py",
+   "original_path": "Portotify offline verifier (single file)",
+   "original_sha256": "935b0efcbbe9fee666066833830eac2361f761d38d1e232eda7574d341f1f980",
+   "published_sha256": "935b0efcbbe9fee666066833830eac2361f761d38d1e232eda7574d341f1f980",
+   "identical": true,
+   "changes": []
+  }
+ ]
+}

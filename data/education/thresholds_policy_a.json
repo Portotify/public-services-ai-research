@@ -1,0 +1,26 @@
+{
+  "status": "OWNER_APPROVED",
+  "domain_id": "education",
+  "policy_name": "policy_a_conservative",
+  "calibration_manifest_path": "datasets/education/EDUCATION_CALIBRATION_MANIFEST.owner_approved.json",
+  "calibration_evidence_path": "evidence/embedding_runs/health_discovery_education_calibration_20261214T004326Z_2af23fe6.json",
+  "calibration_evidence_sha256": "0f287099fc3ee6d9ba805beda9f57f514ae010669538e090562b2cac82bf4228",
+  "thresholds_by_method": {
+    "lexical": {
+      "score_threshold": 0.16,
+      "margin_threshold": 0.06
+    },
+    "tfidf": {
+      "score_threshold": 0.2,
+      "margin_threshold": 0.02
+    },
+    "bilge_embedding_1b": {
+      "score_threshold": 0.4,
+      "margin_threshold": 0.0
+    }
+  },
+  "notes": "Approved under PHASE EMBEDDING-05E FINAL EVALUATION GO from calibration run 20261214T004326Z_2af23fe6.",
+  "approved_by": "research owner",
+  "approved_at_utc": "2026-12-14T00:53:01Z",
+  "approved_scope": "EDUCATION_FINAL_EVALUATION_60"
+}

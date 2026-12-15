@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Artificial Intelligence and Public Services: Turkish service discovery with Bilge-embedding-1B, and verifiable action governance"
+type: dataset
+version: "1.0"
+date-released: 2026-12-15
+authors:
+  - family-names: "Ayaz"
+    given-names: "Mehmet"
+    affiliation: "Portotify"
+repository-code: "https://github.com/Portotify/public-services-ai-research"
+license:
+  - Apache-2.0
+  - CC-BY-4.0

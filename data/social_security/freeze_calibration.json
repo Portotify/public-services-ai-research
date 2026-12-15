@@ -1,0 +1,126 @@
+{
+  "status": "OWNER_APPROVED",
+  "domain_id": "social_security",
+  "approved_scope": "SOCIAL_SECURITY_CALIBRATION_20_ONLY",
+  "approved_by": "research owner",
+  "approved_at_utc": "2026-12-14T01:18:29Z",
+  "note": "PHASE EMBEDDING-06D CALIBRATION GO. Covers 20-case social security calibration only. Does NOT authorize 60-case evaluation.",
+  "model": {
+    "model_id": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "model_safetensors_sha256": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+    "custom_code_sha256": "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220",
+    "config_sha256": "69b86a7dfbe49d439f60830aedb278ad79ea72b6ac55cbc2e946150b01d60e72"
+  },
+  "threshold_grids": {
+    "bilge_embedding_1b": {
+      "score_thresholds": [
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45
+      ],
+      "margin_thresholds": [
+        0.0,
+        0.02,
+        0.04,
+        0.06,
+        0.08,
+        0.1
+      ]
+    },
+    "lexical": {
+      "score_thresholds": [
+        0.01,
+        0.03,
+        0.05,
+        0.08,
+        0.12,
+        0.16,
+        0.2
+      ],
+      "margin_thresholds": [
+        0.0,
+        0.01,
+        0.02,
+        0.04,
+        0.06
+      ]
+    },
+    "tfidf": {
+      "score_thresholds": [
+        0.02,
+        0.05,
+        0.08,
+        0.12,
+        0.16,
+        0.2,
+        0.25
+      ],
+      "margin_thresholds": [
+        0.0,
+        0.01,
+        0.02,
+        0.04,
+        0.06
+      ]
+    }
+  },
+  "policies": {
+    "policy_a_conservative": "Minimize semantic FA, tie-break minimize FR under FRR<=0.50, then higher score_threshold and margin_threshold.",
+    "policy_b_balanced": "Minimize L=0.5*FAR+0.5*FRR under FRR<=0.50, tie-break lower FA, lower FR, then higher score_threshold and margin_threshold."
+  },
+  "artifacts": [
+    {
+      "name": "social_security_catalog",
+      "path": "datasets/social_security/social_security_service_catalog.json",
+      "sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "byte_length": 8932
+    },
+    {
+      "name": "social_security_calibration_20",
+      "path": "datasets/social_security/social_security_discovery_calibration_20.draft.json",
+      "sha256": "7d2c92c784865144094908983de274c92bc1c8519c4ca38c2d08ee5f6080f425",
+      "byte_length": 28049
+    },
+    {
+      "name": "social_security_runner",
+      "path": "src/embedding_eval/run_embedding_06_social_security.py",
+      "sha256": "3996d3b36358c45a14432b2451ae9ea474f10e88a88f084778c35633846b1177",
+      "byte_length": 13455
+    },
+    {
+      "name": "shared_calibration_logic",
+      "path": "src/embedding_eval/municipal_calibration.py",
+      "sha256": "03bed7c63c601ed5543b66f617c8370fa51bf090c3858d4a462fc7fd29cb09da",
+      "byte_length": 8209
+    },
+    {
+      "name": "shared_municipal_helpers",
+      "path": "src/embedding_eval/run_embedding_03_municipal.py",
+      "sha256": "6bc248714237073e17cce37b5091b2e2e49231dfc65d072c6214528259f537d6",
+      "byte_length": 23832
+    },
+    {
+      "name": "shared_runner_base",
+      "path": "src/embedding_eval/run_embedding_02.py",
+      "sha256": "104e3e203988585311eb9c661984beb6f8ead406ea70ff183aab05c13bdf9698",
+      "byte_length": 17005
+    },
+    {
+      "name": "shared_baselines",
+      "path": "src/embedding_eval/baselines.py",
+      "sha256": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+      "byte_length": 4025
+    },
+    {
+      "name": "shared_scorer",
+      "path": "src/embedding_eval/scorer.py",
+      "sha256": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff",
+      "byte_length": 6439
+    }
+  ]
+}

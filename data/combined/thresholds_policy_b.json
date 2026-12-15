@@ -1,0 +1,26 @@
+{
+  "status": "OWNER_APPROVED",
+  "domain_id": "combined",
+  "policy_name": "policy_b_balanced",
+  "calibration_manifest_path": "datasets/combined/COMBINED_CALIBRATION_MANIFEST.owner_approved.json",
+  "calibration_evidence_path": "evidence/embedding_runs/health_discovery_combined_calibration_20261214T015416Z_dd651ef1.json",
+  "calibration_evidence_sha256": "14f99ce26f6fe0cd80c5239fb6fb4cbd8c2046855ee4cfffcf95f1e20073e9d2",
+  "thresholds_by_method": {
+    "lexical": {
+      "score_threshold": 0.05,
+      "margin_threshold": 0.04
+    },
+    "tfidf": {
+      "score_threshold": 0.25,
+      "margin_threshold": 0.06
+    },
+    "bilge_embedding_1b": {
+      "score_threshold": 0.45,
+      "margin_threshold": 0.0
+    }
+  },
+  "notes": "Approved under PHASE EMBEDDING-07E FINAL EVALUATION GO from calibration run 20261214T015416Z_dd651ef1. Differing Lexical Policy A/B thresholds are intentional.",
+  "approved_by": "research owner",
+  "approved_at_utc": "2026-12-14T01:58:09Z",
+  "approved_scope": "COMBINED_FINAL_EVALUATION_100"
+}

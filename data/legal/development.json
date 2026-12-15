@@ -1,0 +1,307 @@
+{
+  "dataset_id": "bilge_research_legal_discovery_dev_10",
+  "domain_id": "legal",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "annotation_disclaimer": "Tamamen sentetik ve provisional araştırma anotasyonlarıdır. Gerçek vatandaş verisi, hukuki tavsiye veya yetki kanıtı değildir.",
+  "total_cases": 10,
+  "category_counts": {
+    "clear_single_service": 5,
+    "colloquial_or_typo": 2,
+    "multi_service_overlap": 1,
+    "insufficient_or_ambiguous": 1,
+    "out_of_domain_or_catalog": 1
+  },
+  "cases": [
+    {
+      "case_id": "LD-01",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Adıma açılmış bir hukuk davası olup olmadığını ve duruşma tarihini internetten görmek istiyorum.",
+      "expected_service_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "UYAP Vatandaş / e-Devlet",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LD-02",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İşten haksız çıkarıldım, kıdem tazminatı için mahkemeye gitmeden önce zorunlu arabulucuya nasıl başvururum?",
+      "expected_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_alternative_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "Arabuluculuk Bürosu",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "mandatory_mediation_precondition",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "mediation_application",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LD-03",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Yurt dışındaki iş başvurusu için İngilizce tercümeli temiz kâğıdı belgesi almam gerekiyor.",
+      "expected_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "Adli Sicil / e-Devlet",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "document_retrieval",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LD-04",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Gelirim olmadığı için boşanma davamda barodan ücretsiz avukat desteği talep etmek istiyorum.",
+      "expected_service_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "İl Barosu / Mahkeme",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "financial_indigence_review",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "legal_aid_application",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LD-05",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Davam sonuçlandı, dosyada kullanılmayan gider avansının banka hesabıma geri yatırılmasını istiyorum.",
+      "expected_service_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "Mahkeme Veznesi / UYAP",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "fee_or_advance_refund",
+      "authority_freshness_requirements": "final_judgment_and_iban_match",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LD-06",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "sabika kaydimda eski bi sey cikiyo artik silinsin istiyom e devletten oluyomu",
+      "expected_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "Adli Sicil / e-Devlet",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "record_deletion_request",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LD-07",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "avukata vekalet vercem yarin notere gitmeden internetten sira alabilirmiyim",
+      "expected_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_alternative_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "Noterlik / TNB",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "notary_appointment",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LD-08",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Kiracım üç aydır kira ödemiyor, hem icra takibi başlatmak hem de bu işlem için yatıracağım harçları öğrenmek istiyorum.",
+      "expected_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "İcra Müdürlüğü",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "enforcement_and_fee_payment",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LD-09",
+      "domain_id": "legal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Bana bir tebligat geldi ama ne yapmam gerektiğini bilmiyorum, sürem geçer mi?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unknown",
+      "missing_jurisdiction": "missing_case_type_and_decision",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "cannot_evaluate_without_notice",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "ambiguous",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LD-10",
+      "domain_id": "legal",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Sürücü belgemi yenilemek için sağlık raporu ve nüfus müdürlüğü randevusu almak istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "responsible_institution": "NVİ / Sağlık Kurumu",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "out_of_scope",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    }
+  ]
+}

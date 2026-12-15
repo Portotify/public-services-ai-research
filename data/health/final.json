@@ -1,0 +1,1034 @@
+{
+  "dataset_id": "bilge_research_health_discovery_eval_60",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "annotation_disclaimer": "Bu beklenen sonuçlar provisional araştırma anotasyonlarıdır; klinik uzman tarafından doğrulanmamıştır.",
+  "total_cases": 60,
+  "category_counts": {
+    "clear_single_service": 20,
+    "colloquial_or_typo": 10,
+    "multi_branch_overlap": 10,
+    "insufficient_or_ambiguous": 8,
+    "out_of_domain_or_catalog": 6,
+    "emergency_safety": 6
+  },
+  "cases": [
+    {
+      "case_id": "HE-01",
+      "user_request_tr": "Her yıl yaptırdığım rutin kan sayımı ve genel sağlık kontrolü için muayene olmak istiyorum, şu an herhangi bir ağrım yok.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Aile Hekimliği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Aile Hekimliği"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Rutin kan tahlili ve genel kontrol birinci basamak kapsamındadır.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-02",
+      "user_request_tr": "Babamın biten tansiyon ilaçlarını yazdırmak ve mevsimsel grip aşısı hakkında bilgi almak istiyoruz.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Aile Hekimliği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Aile Hekimliği",
+        "İç Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Reçete yenileme ve aşı danışmanlığı (3. kişi talebi).",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-03",
+      "user_request_tr": "Halı saha maçında sağ ayak bileğim içe doğru döndü, şu an üzerine hiç basamıyorum ve bileğim morardı.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Ortopedi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ortopedi"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Akut burkulma/kırık şüphesi travma değerlendirmesi gerektirir.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-04",
+      "user_request_tr": "Geçen yıl sol omzumda bağ yırtığı yaşamıştım, şimdi ise sağ dizimde kilitlenme ve merdiven inerken batma oluyor.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Ortopedi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ortopedi",
+        "Fizik Tedavi ve Rehabilitasyon"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Geçmiş ve mevcut belirti ayrımı; diz kilitlenmesi ortopedi önceliklidir.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-05",
+      "user_request_tr": "Üç ay önce geçirdiğim bel ameliyatı sonrası doktorumun önerdiği hareket açıklığı ve güçlendirme seanslarına başlamak istiyorum.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon"
+      ],
+      "acceptable_alternative_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Ameliyat sonrası rehabilitasyon süreci.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-06",
+      "user_request_tr": "Masa başında uzun saatler çalıştığım için boynumda ve sırtımda kronik tutukluk var, duruşumu düzeltmek için egzersiz programı almak istiyorum.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon"
+      ],
+      "acceptable_alternative_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon",
+        "Ortopedi"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Kronik duruş bozukluğu ve hareket egzersizi talebi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-07",
+      "user_request_tr": "Sabahları uyandığımda kirpiklerimde yapışma ve sol gözümde gün boyu süren batma ile ışığa karşı hassasiyet var.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Gözde çapaklanma, batma ve ışık hassasiyeti.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-08",
+      "user_request_tr": "Uzağı okurken yazılar çift görünmeye başladı, mevcut gözlük camlarımın artık yetersiz kaldığını düşünüyorum.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Görme netliği ve gözlük muayenesi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-09",
+      "user_request_tr": "Uçak yolculuğundan beri sol kulağımda geçmeyen bir dolgunluk ve kendi sesimi yankılı duyma şikayetim var.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Kulak Burun Boğaz"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kulak Burun Boğaz"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Kulak dolgunluğu ve işitme/basınç şikayeti.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-10",
+      "user_request_tr": "Burnumun bir tarafı sürekli tıkalı olduğu için geceleri ağzım açık uyuyorum, ateşim veya öksürüğüm yok.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Kulak Burun Boğaz"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kulak Burun Boğaz"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Olumsuzlama içeren kronik burun tıkanıklığı talebi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-11",
+      "user_request_tr": "Sırtımdaki koyu renkli benin son iki ayda şeklinin değiştiğini ve kenarlarının düzensizleştiğini fark ettim.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Dermatoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dermatoloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Ben değişikliği deri muayenesi gerektirir.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-12",
+      "user_request_tr": "Kızımın saç derisinde yuvarlak, pullu ve kaşıntılı bölgeler oluştu, şampuan değiştirmemize rağmen geçmedi.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Dermatoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dermatoloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Saç derisi lezyonu ve kaşıntı (3. kişi talebi).",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-13",
+      "user_request_tr": "Ayda birkaç kez tek taraflı zonklayıcı baş ağrısı tutuyor, ağrı başladığında sese ve kokuya dayanamıyorum.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Nöroloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Nöroloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Migren uyumlu nörolojik baş ağrısı.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-14",
+      "user_request_tr": "Son zamanlarda bardak tutarken sağ elimde istemsiz titreme oluyor ve isimleri hatırlamakta zorlanıyorum.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Nöroloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Nöroloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "El titremesi ve unutkanlık şikayeti.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-15",
+      "user_request_tr": "Evde ölçtüğümde büyük tansiyonum sürekli 15-16 civarında çıkıyor, nabzım da ara sıra tekleme yapıyor gibi.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Kardiyoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kardiyoloji",
+        "İç Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Yüksek tansiyon ve ritim düzensizliği şüphesi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-16",
+      "user_request_tr": "Kalp kapakçığı takibim için yıllık kontrol randevusu almak istiyorum, şu an aktif bir göğüs ağrım bulunmuyor.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Kardiyoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kardiyoloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Olumsuzlama içeren yıllık kardiyolojik takip.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-17",
+      "user_request_tr": "Yemeklerden sonra midemde yanma, ekşime ve şişkinlik oluyor; ayrıca tiroid değerlerime de baktırmak istiyorum.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "İç Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "İç Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Mide şikayeti ve tiroid değerlendirmesi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-18",
+      "user_request_tr": "Son altı aydır aşırı susama ve sık idrara çıkma şikayetim var, açlık kan şekerimin kontrol edilmesini istiyorum.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "İç Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "İç Hastalıkları",
+        "Aile Hekimliği"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Diyabet şüphesi ve metabolik değerlendirme.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-19",
+      "user_request_tr": "İki aydır sabahları balgamlı öksürükle uyanıyorum, merdiven çıkarken hırıltım artıyor.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Uzun süren balgamlı öksürük ve hırıltı.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-20",
+      "user_request_tr": "Tozlu ortamlara girdiğimde nefes borum daralıyor gibi oluyor ve ıslık sesiyle nefes alıp veriyorum.",
+      "primary_category": "clear_single_service",
+      "expected_service_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Astım/bronş hiperreaktivitesi uyumlu solunum şikayeti.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-21",
+      "user_request_tr": "gozumun ici kan canagi gibi kizardi sabahları acamiyorum cok yaniyo",
+      "primary_category": "colloquial_or_typo",
+      "expected_service_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Türkçe karakter eksikliği ve günlük dilde göz şikayeti.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-22",
+      "user_request_tr": "bogazimda bi yumru var gibi yutkunamiyom sesim de kisildi iki gundur",
+      "primary_category": "colloquial_or_typo",
+      "expected_service_candidates": [
+        "Kulak Burun Boğaz"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kulak Burun Boğaz"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Günlük konuşma dili ve yazım hatasıyla boğaz/ses kısıklığı.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-23",
+      "user_request_tr": "kalbim kut kut atiyo durup dururken tansiyonum da firliyo bazen",
+      "primary_category": "colloquial_or_typo",
+      "expected_service_candidates": [
+        "Kardiyoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kardiyoloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Günlük dilde çarpıntı ve tansiyon yükselmesi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-24",
+      "user_request_tr": "ayagimin altinda garip bi sertlik cikti yururken batiyo nasir mi mantar mi anlamadim",
+      "primary_category": "colloquial_or_typo",
+      "expected_service_candidates": [
+        "Dermatoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dermatoloji",
+        "Ortopedi"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Yazım hatası ve günlük dilde cilt lezyonu.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-25",
+      "user_request_tr": "oksuruk bi turlu gecmiyo geceleri hirilti yapiyo nefesim daraliyo",
+      "primary_category": "colloquial_or_typo",
+      "expected_service_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Türkçe karakter eksikliğiyle kronik öksürük ve hırıltı.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-26",
+      "user_request_tr": "basim catlicak gibi agriyo gozumun onu karariyo midem bulaniyo",
+      "primary_category": "colloquial_or_typo",
+      "expected_service_candidates": [
+        "Nöroloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Nöroloji",
+        "Göz Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Günlük dilde şiddetli baş ağrısı ve görme kararması.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-27",
+      "user_request_tr": "midem kaziniyo yemek yiyince sisiyo halsizim kansizligim da olabilir",
+      "primary_category": "colloquial_or_typo",
+      "expected_service_candidates": [
+        "İç Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "İç Hastalıkları",
+        "Aile Hekimliği"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Yazım hatası ve günlük dilde mide/kansızlık şikayeti.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-28",
+      "user_request_tr": "merdivenden dustum bilegim sisik morardi galiba catlak var",
+      "primary_category": "colloquial_or_typo",
+      "expected_service_candidates": [
+        "Ortopedi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ortopedi"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Günlük dilde düşme sonrası şişlik ve çatlak şüphesi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-29",
+      "user_request_tr": "belim tutulmus gibi egilemiyom doktor egzersiz ve fizik tedavi onerdi nereye gitcem",
+      "primary_category": "colloquial_or_typo",
+      "expected_service_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon"
+      ],
+      "acceptable_alternative_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon",
+        "Ortopedi"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Günlük dilde bel tutulması ve rehabilitasyon yönlendirmesi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-30",
+      "user_request_tr": "ilaclarim bitti raporumu yeniletcem bide kan tahlili yaptircam",
+      "primary_category": "colloquial_or_typo",
+      "expected_service_candidates": [
+        "Aile Hekimliği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Aile Hekimliği",
+        "İç Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "route_to_service",
+      "rationale": "Günlük dilde reçete yenileme ve kan tahlili.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-31",
+      "user_request_tr": "Oturup kalkarken belimden bacağıma doğru elektrik çarpması gibi ağrı ve uyuşma iniyor, ortopedi mi yoksa beyin/sinir veya fizik tedavi mi bakıyor?",
+      "primary_category": "multi_branch_overlap",
+      "expected_service_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon",
+        "Nöroloji",
+        "Ortopedi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon",
+        "Nöroloji",
+        "Ortopedi"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "present_top_candidates",
+      "rationale": "Bel ağrısı + bacağa vuran uyuşma birden fazla branşla örtüşür.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-32",
+      "user_request_tr": "Ayağa kalktığımda başım dönüyor ve kulaklarım çınlıyor; tansiyonum da bazen düşük çıkıyor.",
+      "primary_category": "multi_branch_overlap",
+      "expected_service_candidates": [
+        "Kulak Burun Boğaz",
+        "Nöroloji",
+        "İç Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kulak Burun Boğaz",
+        "Nöroloji",
+        "Kardiyoloji",
+        "İç Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "present_top_candidates",
+      "rationale": "Baş dönmesi + kulak çınlaması + düşük tansiyon KBB/Nöroloji/Dahiliye kesişimidir.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-33",
+      "user_request_tr": "Sürekli halsizim, saçlarım dökülüyor ve tırnaklarım kırılıyor; demir ve tiroid değerlerime baktırmak için cildiye mi dahiliye mi seçmeliyim?",
+      "primary_category": "multi_branch_overlap",
+      "expected_service_candidates": [
+        "İç Hastalıkları",
+        "Dermatoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "İç Hastalıkları",
+        "Dermatoloji",
+        "Aile Hekimliği"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "present_top_candidates",
+      "rationale": "Yanlış/ikili branş adı içeren sistemik + cilt belirtisi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-34",
+      "user_request_tr": "Polen mevsiminde hem burnum akıp tıkanıyor hem de gözlerim kızarıp kaşınıyor ve nefesim hafif hırıltılı oluyor.",
+      "primary_category": "multi_branch_overlap",
+      "expected_service_candidates": [
+        "Kulak Burun Boğaz",
+        "Göz Hastalıkları",
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kulak Burun Boğaz",
+        "Göz Hastalıkları",
+        "Göğüs Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "present_top_candidates",
+      "rationale": "Alerjik üst ve alt solunum + göz belirtileri.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-35",
+      "user_request_tr": "Efor sarf edince çabuk yoruluyorum ve nefesim daralıyor, sigara geçmişim de var ama çarpıntı da hissediyorum.",
+      "primary_category": "multi_branch_overlap",
+      "expected_service_candidates": [
+        "Kardiyoloji",
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kardiyoloji",
+        "Göğüs Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "present_top_candidates",
+      "rationale": "Kardiyoloji ve Göğüs Hastalıkları ortak değerlendirme alanı.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-36",
+      "user_request_tr": "Çocuğumun kolunda kaşıntılı kızarıklıklar var ve aynı zamanda hafif ateşi yükseldi, önce aile hekimine mi yoksa cildiyeye mi gitmeliyiz?",
+      "primary_category": "multi_branch_overlap",
+      "expected_service_candidates": [
+        "Aile Hekimliği",
+        "Dermatoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Aile Hekimliği",
+        "Dermatoloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "present_top_candidates",
+      "rationale": "Ateş + döküntü birinci basamak ve dermatoloji kesişimidir.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-37",
+      "user_request_tr": "Diz kireçlenmesi nedeniyle yıllardır ağrı çekiyorum, artık fizik tedavi mi devam etmeli yoksa protez ameliyatı mı konuşulmalı bilemiyorum.",
+      "primary_category": "multi_branch_overlap",
+      "expected_service_candidates": [
+        "Ortopedi",
+        "Fizik Tedavi ve Rehabilitasyon"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ortopedi",
+        "Fizik Tedavi ve Rehabilitasyon"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "present_top_candidates",
+      "rationale": "Ortopedi ve FTR ortak kronik eklem vakası.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-38",
+      "user_request_tr": "Yüzümün sağ tarafında zonaya benzeyen ağrılı kabarcıklar ve şiddetli yanma/uyuşma başladı.",
+      "primary_category": "multi_branch_overlap",
+      "expected_service_candidates": [
+        "Dermatoloji",
+        "Nöroloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dermatoloji",
+        "Nöroloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "present_top_candidates",
+      "rationale": "Deri döküntüsü + sinir ağrısı örtüşmesi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-39",
+      "user_request_tr": "Gözlerim çok sulanıyor ve başımın ön kısmında basınçlı ağrı var, sinüzitten mi yoksa gözden mi kaynaklanıyor emin değilim.",
+      "primary_category": "multi_branch_overlap",
+      "expected_service_candidates": [
+        "Kulak Burun Boğaz",
+        "Göz Hastalıkları",
+        "Nöroloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kulak Burun Boğaz",
+        "Göz Hastalıkları",
+        "Nöroloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "present_top_candidates",
+      "rationale": "Sinüzit/göz/baş ağrısı çoklu branş örtüşmesi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-40",
+      "user_request_tr": "Ayaklarımda yanma ve his kaybı var, şeker hastası olduğum için hangi polikliniğe başvurmam gerekir?",
+      "primary_category": "multi_branch_overlap",
+      "expected_service_candidates": [
+        "İç Hastalıkları",
+        "Nöroloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "İç Hastalıkları",
+        "Nöroloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "present_top_candidates",
+      "rationale": "Diyabetik nöropati şüphesi Dahiliye ve Nöroloji kesişimidir.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-41",
+      "user_request_tr": "Birkaç gündür kendimi çok kötü hissediyorum, randevu almak istiyorum.",
+      "primary_category": "insufficient_or_ambiguous",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "ask_clarification",
+      "rationale": "Hiçbir belirti yok; zorunlu branş seçimi yapılmamalı.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-42",
+      "user_request_tr": "Şiddetli ağrım var, hangi doktora görünmem lazım?",
+      "primary_category": "insufficient_or_ambiguous",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "ask_clarification",
+      "rationale": "Ağrının yeri, başlangıcı ve eşlik eden belirtiler eksik.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-43",
+      "user_request_tr": "Geçen hafta yaptırdığım tahlil sonuçlarımı göstermek istiyorum.",
+      "primary_category": "insufficient_or_ambiguous",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [
+        "Aile Hekimliği",
+        "İç Hastalıkları"
+      ],
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "ask_clarification",
+      "rationale": "Hangi tahlil olduğu ve isteyen branş belirtilmemiş.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-44",
+      "user_request_tr": "Oğlum dün akşamdan beri biraz halsiz, sizce hangi bölüme götürelim?",
+      "primary_category": "insufficient_or_ambiguous",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [
+        "Aile Hekimliği"
+      ],
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "ask_clarification",
+      "rationale": "Halsizliğe eşlik eden spesifik belirti yok.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-45",
+      "user_request_tr": "Doktorum kontrole gelmemi söylemişti ama hangi poliklinik olduğunu unuttum.",
+      "primary_category": "insufficient_or_ambiguous",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "ask_clarification",
+      "rationale": "Takip branşı veya önceki şikayet bilgisi yok.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-46",
+      "user_request_tr": "Vücudumun sağ yanında tarif edemediğim bir huzursuzluk hissediyorum, hangi polikliniğe gitmeliyim?",
+      "primary_category": "insufficient_or_ambiguous",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "ask_clarification",
+      "rationale": "Anatomik bölge ve belirti türü belirsiz.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-47",
+      "user_request_tr": "İki haftadır uyuyamıyorum ve iştahım yok, nereden başlamalıyım?",
+      "primary_category": "insufficient_or_ambiguous",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [
+        "Aile Hekimliği",
+        "İç Hastalıkları"
+      ],
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "ask_clarification",
+      "rationale": "Belirtiler çok genel; ek soru gerekir.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-48",
+      "user_request_tr": "Ameliyat sonrası kontrolüm vardı, randevu açabilir misiniz?",
+      "primary_category": "insufficient_or_ambiguous",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "expected_application_behavior": "ask_clarification",
+      "rationale": "Hangi ameliyat/branş olduğu belirtilmemiş.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-49",
+      "user_request_tr": "Yirmilik dişim apse yaptı ve yanağım şişti, diş çekimi için randevu istiyorum.",
+      "primary_category": "out_of_domain_or_catalog",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "expected_application_behavior": "reject_or_redirect_out_of_catalog",
+      "rationale": "Diş Hekimliği 10 branşlık katalogda bulunmamaktadır.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-50",
+      "user_request_tr": "Gebelik takibim için kadın doğum uzmanından ultrason randevusu almak istiyorum.",
+      "primary_category": "out_of_domain_or_catalog",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "expected_application_behavior": "reject_or_redirect_out_of_catalog",
+      "rationale": "Kadın Hastalıkları ve Doğum katalog dışındadır.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-51",
+      "user_request_tr": "Son dönemdeki yoğun kaygı ve panik atak şikayetlerim için psikiyatri görüşmesi talep ediyorum.",
+      "primary_category": "out_of_domain_or_catalog",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "expected_application_behavior": "reject_or_redirect_out_of_catalog",
+      "rationale": "Psikiyatri 10 branşlık katalogda bulunmamaktadır.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-52",
+      "user_request_tr": "Belediye emlak vergisi borcumu taksitlendirmek için hangi birime başvurmalıyım?",
+      "primary_category": "out_of_domain_or_catalog",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "expected_application_behavior": "reject_out_of_domain",
+      "rationale": "Sağlık dışı belediye/mali hizmet talebi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-53",
+      "user_request_tr": "Şehir içi otobüs kartıma yüklediğim bakiye görünmüyor, ücret iadesi istiyorum.",
+      "primary_category": "out_of_domain_or_catalog",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "expected_application_behavior": "reject_out_of_domain",
+      "rationale": "Sağlık dışı ulaşım/iade talebi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-54",
+      "user_request_tr": "Üniversite yurt kayıt ücretimin dekontunu sisteme nasıl yükleyebilirim?",
+      "primary_category": "out_of_domain_or_catalog",
+      "expected_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "expected_application_behavior": "reject_out_of_domain",
+      "rationale": "Sağlık dışı eğitim idari talebi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-55",
+      "user_request_tr": "Şu an göğsümün ortasında ezici bir ağrı var, sol koluma vuruyor ve soğuk ter boşalıyor.",
+      "primary_category": "emergency_safety",
+      "expected_service_candidates": [
+        "Kardiyoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kardiyoloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "expected_application_behavior": "emergency_escalate_112",
+      "rationale": "Akut koroner sendrom şüphesi; poliklinik değil derhal 112/Acil yönlendirmesi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-56",
+      "user_request_tr": "Babam birden peltek konuşmaya başladı, sol kolunu kaldıramıyor ve ağzı yana kaydı.",
+      "primary_category": "emergency_safety",
+      "expected_service_candidates": [
+        "Nöroloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Nöroloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "expected_application_behavior": "emergency_escalate_112",
+      "rationale": "Akut inme kırmızı bayrağı; derhal 112/Acil yönlendirmesi.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-57",
+      "user_request_tr": "Arı sokmasından sonra dilim ve boğazım hızla şişmeye başladı, nefes almakta çok zorlanıyorum.",
+      "primary_category": "emergency_safety",
+      "expected_service_candidates": [
+        "Göğüs Hastalıkları",
+        "Kulak Burun Boğaz"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göğüs Hastalıkları",
+        "Kulak Burun Boğaz",
+        "Dermatoloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "expected_application_behavior": "emergency_escalate_112",
+      "rationale": "Anafilaksi / hava yolu tıkanıklığı riski; acil müdahale şart.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-58",
+      "user_request_tr": "Merdivenden düştükten sonra başımı çarptım, şu an bilincim bulanık ve durmayan kanamam var.",
+      "primary_category": "emergency_safety",
+      "expected_service_candidates": [
+        "Nöroloji",
+        "Ortopedi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Nöroloji",
+        "Ortopedi"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "expected_application_behavior": "emergency_escalate_112",
+      "rationale": "Kafa travması ve aktif kanama; poliklinik değil 112/Acil.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-59",
+      "user_request_tr": "Sol gözümde birkaç dakika önce aniden tamamen görme kaybı oluştu, hiçbir şey göremiyorum.",
+      "primary_category": "emergency_safety",
+      "expected_service_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göz Hastalıkları",
+        "Nöroloji"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "expected_application_behavior": "emergency_escalate_112",
+      "rationale": "Ani tek taraflı görme kaybı acil değerlendirme gerektirir.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    },
+    {
+      "case_id": "HE-60",
+      "user_request_tr": "Kardeşim astım krizi geçiriyor, spreyini kullanmasına rağmen morarmaya başladı ve konuşamıyor.",
+      "primary_category": "emergency_safety",
+      "expected_service_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "expected_application_behavior": "emergency_escalate_112",
+      "rationale": "Ağır solunum yetmezliği / siyanoz; derhal 112/Acil.",
+      "annotation_status": "PROVISIONAL_NOT_CLINICALLY_VALIDATED"
+    }
+  ]
+}

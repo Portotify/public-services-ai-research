@@ -1,0 +1,29 @@
+{
+  "status": "OWNER_APPROVED",
+  "calibration_manifest_path": "datasets/EMBEDDING_02_CALIBRATION_MANIFEST.owner_approved.json",
+  "calibration_evidence_path": "evidence/embedding_runs/health_discovery_calibration_20261213T222055Z_0bf18d6f.json",
+  "calibration_evidence_sha256": "9cdc975ffff1c587c723d7db8cc6b98b1979151238163edc7f356c46b2b32957",
+  "selection_policy": "low_false_acceptance_priority_with_coverage_guard",
+  "thresholds_by_method": {
+    "bilge_embedding_1b": {
+      "score_threshold": 0.45,
+      "margin_threshold": 0.06
+    },
+    "lexical": {
+      "score_threshold": 0.12,
+      "margin_threshold": 0.0
+    },
+    "tfidf": {
+      "score_threshold": 0.16,
+      "margin_threshold": 0.06
+    }
+  },
+  "limitations": [
+    "BİLGE Embedding 1B için 0/8 False Acceptance sağlayan 0.45 / 0.06 eşiği altında normal in-domain kapsama (coverage) %50 (6/12) ve False Rejection %50 (6/12) düzeyindedir; bu önemli bir sınırlamadır.",
+    "Calibration 20 sentetik vaka ile sınırlıdır; provisional research annotations klinik uzman doğrulaması değildir."
+  ],
+  "notes": "Generated from calibration run 20261213T222055Z_0bf18d6f. Requires Owner review and approval before final evaluation freeze. After Owner approval, the final approved configuration file SHA-256 must be bound into the approved freeze manifest.",
+  "approved_by": "research owner",
+  "approved_scope": "FINAL_EVALUATION_60",
+  "approved_at_utc": "2026-12-13T22:51:45Z"
+}

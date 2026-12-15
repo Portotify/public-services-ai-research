@@ -1,0 +1,6054 @@
+{
+  "run_id": "20261214T001454Z_4babe39d",
+  "domain_id": "legal",
+  "mode": "calibration",
+  "manifest_status": "OWNER_APPROVED",
+  "created_at_utc": "2026-12-14T00:15:05Z",
+  "dataset_path": "datasets\\legal\\legal_discovery_calibration_20.draft.json",
+  "dataset_sha256": "93a84dcd3e80362ff216c390f04b946ae1c0746b626ef886ea4a439158899bf6",
+  "catalog_path": "datasets\\legal\\legal_service_catalog.json",
+  "catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+  "code_hashes": {
+    "run_embedding_04_legal.py": "0d9bbffb64339f9d10b376951713d67932d8f070702bdc499669ee9278b3fe61",
+    "municipal_calibration.py": "03bed7c63c601ed5543b66f617c8370fa51bf090c3858d4a462fc7fd29cb09da",
+    "run_embedding_03_municipal.py": "6bc248714237073e17cce37b5091b2e2e49231dfc65d072c6214528259f537d6",
+    "run_embedding_02.py": "104e3e203988585311eb9c661984beb6f8ead406ea70ff183aab05c13bdf9698",
+    "baselines.py": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+    "scorer.py": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff"
+  },
+  "model": {
+    "model_id": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "observed_artifact_hashes": {
+      "model.safetensors": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+      "modeling_llama_bidirect.py": "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220",
+      "config.json": "69b86a7dfbe49d439f60830aedb278ad79ea72b6ac55cbc2e946150b01d60e72",
+      "tokenizer.json": "14c464852f93d493f7a0814a28c62f3fecedfcc987ee2e6a3714266fb72cff88",
+      "tokenizer_config.json": "0a89d3694375e95e7b00821f66da927df3f91db35403fcad95942b02b4fd2eba",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    }
+  },
+  "runtime_versions": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.1",
+    "sentence_transformers": "6.3.0",
+    "sklearn": "1.10.0",
+    "scipy": "1.18.1",
+    "gpu_device": "NVIDIA GeForce RTX 5070"
+  },
+  "effective_thresholds": null,
+  "notes": "Legal runner run. Jurisdiction, deadlines, representation, and Portotify authorization are separate responsibilities.",
+  "rankings": {
+    "lexical": {
+      "LC-01": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.095238,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.080808,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.022222,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-02": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.077922,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.065217,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.055556,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.048193,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.02439,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.023529,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.023256,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-03": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.072289,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.065217,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.022472,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.021978,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.021739,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-04": [
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.219178,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.102564,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.093023,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.072289,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.047619,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-05": [
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.185567,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.066667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.051948,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.021978,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-06": [
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.244444,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.153846,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.103896,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.04878,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.022989,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.021739,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-07": [
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.186047,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.123457,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.105263,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.071429,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.052632,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.04878,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.043956,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-08": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.16,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.048193,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.028571,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.026667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.02381,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.02381,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.023529,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.022222,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-09": [
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.090909,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.056338,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.051948,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.050633,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.028169,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.026316,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.023256,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-10": [
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.123457,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.056338,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.052632,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-11": [
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.075949,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.025316,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-12": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.056338,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.028169,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.023256,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-13": [
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.072289,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-14": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.05,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.023256,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-15": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.086957,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.03125,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-16": [
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.055556,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.047059,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-17": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.12987,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.121951,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.108696,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.077922,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.070588,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.048193,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.045977,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-18": [
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.169014,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.098765,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.078947,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.04878,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.047619,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-19": [
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.071429,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.050633,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.050633,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.047059,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.045977,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.044944,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.042553,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LC-20": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.077922,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.069767,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.069767,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.027778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.02439,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.024096,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.023529,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.022989,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.021739,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "tfidf": {
+      "LC-01": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.11997,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.115127,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.111077,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.046346,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.03667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.020367,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.020167,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.01914,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.012384,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.008006,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-02": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.232326,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.158716,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.100877,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.097057,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.071633,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.046954,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.032264,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.030352,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.020744,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.012057,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-03": [
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.185116,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.112795,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.091037,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.083403,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.042597,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.031086,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.025212,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.024673,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.02005,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.018663,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-04": [
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.344982,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.113196,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.10455,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.078982,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.073182,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.055723,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.028986,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.026666,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.020085,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.019801,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-05": [
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.302642,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.095643,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.053419,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.04611,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.035945,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.032705,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.027083,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.014294,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.010967,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.010403,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-06": [
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.277205,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.227664,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.128843,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.101846,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.059389,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.042871,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.038326,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.033544,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.027934,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.021068,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-07": [
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.472163,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.137965,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.107785,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.073235,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.058028,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.03149,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.020125,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.018457,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.011898,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.011359,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-08": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.445672,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.10258,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.057325,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.055558,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.046162,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.038098,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.028793,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.028442,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.027618,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.027385,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-09": [
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.129175,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.109465,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.107249,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.069112,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.055561,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.039997,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.025683,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.021524,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.015041,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.011089,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-10": [
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.222287,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.119451,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.084323,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.057069,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.044577,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.04408,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.041353,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.028327,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.025002,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.015379,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-11": [
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.290991,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.109092,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.051757,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.041112,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.034921,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.024632,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.024154,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.021521,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.018831,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.009382,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-12": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.16816,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.133443,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.103546,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.085305,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.07989,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.052524,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.041922,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.032301,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.031097,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.018212,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-13": [
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.1567,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.086469,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.078993,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.067227,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.058593,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.03287,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.030172,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.019135,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.013576,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.011709,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-14": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.172146,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.15947,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.039807,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.027897,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.027741,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.023307,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.020773,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.014074,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.011429,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.007578,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-15": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.148957,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.099021,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.054687,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.033556,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.024477,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.019909,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.017149,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.015909,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.015282,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.010143,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-16": [
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.118478,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.050239,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.041607,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.03587,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.034962,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.029909,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.028439,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.028206,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.027219,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.013454,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-17": [
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.271008,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.116792,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.096879,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.094413,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.083778,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.054981,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.053867,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.050919,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.027634,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.026124,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-18": [
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.297851,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.103317,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.087511,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.087141,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.035578,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.030371,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.026022,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.022563,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.020561,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.010792,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-19": [
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.168603,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.075205,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.046708,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.031015,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.028889,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.028195,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.026373,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.026325,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.023545,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.011875,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LC-20": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.173131,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.158865,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.073321,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.059883,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.043806,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.038531,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.037108,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.035511,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.033112,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.03226,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "bilge_embedding_1b": {
+      "LC-01": [
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.353254,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.325714,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.298958,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.275585,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.246702,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.218125,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.206342,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.201873,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.190123,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.189569,
+          "status": "matched"
+        }
+      ],
+      "LC-02": [
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.405091,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.327278,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.326878,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.311137,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.299091,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.288368,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.278926,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.277639,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.274039,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.249676,
+          "status": "matched"
+        }
+      ],
+      "LC-03": [
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.375499,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.304137,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.268065,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.266716,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.249869,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.242851,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.22368,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.217705,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.204614,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.162167,
+          "status": "matched"
+        }
+      ],
+      "LC-04": [
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.387164,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.348072,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.292587,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.292246,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.288586,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.285317,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.2574,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.243017,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.238381,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.219999,
+          "status": "matched"
+        }
+      ],
+      "LC-05": [
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.465426,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.322526,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.307487,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.300656,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.291155,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.260809,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.229507,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.202456,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.200089,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.139064,
+          "status": "matched"
+        }
+      ],
+      "LC-06": [
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.444081,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.399253,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.383336,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.329321,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.297902,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.23501,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.22628,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.216005,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.202937,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.202711,
+          "status": "matched"
+        }
+      ],
+      "LC-07": [
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.525363,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.353754,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.318585,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.314625,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.309815,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.298845,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.236429,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.234083,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.196644,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.171429,
+          "status": "matched"
+        }
+      ],
+      "LC-08": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.560386,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.344374,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.284223,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.270596,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.256496,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.254858,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.250285,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.212318,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.175778,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.160347,
+          "status": "matched"
+        }
+      ],
+      "LC-09": [
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.427974,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.337143,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.334043,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.324921,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.308,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.261203,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.260597,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.247507,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.244233,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.229684,
+          "status": "matched"
+        }
+      ],
+      "LC-10": [
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.439766,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.348324,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.338804,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.328682,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.31497,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.30682,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.28983,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.267527,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.245471,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.221868,
+          "status": "matched"
+        }
+      ],
+      "LC-11": [
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.351607,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.31059,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.224634,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.223209,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.221327,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.211913,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.203042,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.202002,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.184269,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.173414,
+          "status": "matched"
+        }
+      ],
+      "LC-12": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.432084,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.384039,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.3767,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.315156,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.289825,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.26683,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.266691,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.259411,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.246068,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.24342,
+          "status": "matched"
+        }
+      ],
+      "LC-13": [
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.408949,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.368436,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.332933,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.332147,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.328685,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.322137,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.307285,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.305872,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.259182,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.246766,
+          "status": "matched"
+        }
+      ],
+      "LC-14": [
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.364522,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.236388,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.234709,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.200541,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.194397,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.171567,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.160758,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.142666,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.115256,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.110471,
+          "status": "matched"
+        }
+      ],
+      "LC-15": [
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.352079,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.35105,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.333139,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.318706,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.301393,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.292482,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.283142,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.243931,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.210939,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.19358,
+          "status": "matched"
+        }
+      ],
+      "LC-16": [
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.296996,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.292689,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.290782,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.275686,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.267799,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.242691,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.234349,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.228807,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.212137,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.198811,
+          "status": "matched"
+        }
+      ],
+      "LC-17": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.433416,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.420138,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.357833,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.347611,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.29804,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.293284,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.290577,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.244433,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.23408,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.200603,
+          "status": "matched"
+        }
+      ],
+      "LC-18": [
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.393697,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.298981,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.295086,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.277999,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.267932,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.236229,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.227826,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.217286,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.172743,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.116711,
+          "status": "matched"
+        }
+      ],
+      "LC-19": [
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.260725,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.22313,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.144247,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.142949,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.141343,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.130277,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.125677,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.124628,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.103467,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.053317,
+          "status": "matched"
+        }
+      ],
+      "LC-20": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.348258,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.323881,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.247725,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.229591,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.198838,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.165355,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.162792,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.161803,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.155299,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.129432,
+          "status": "matched"
+        }
+      ]
+    }
+  },
+  "population_scores": {
+    "population_counts": {
+      "normal_in_domain": 12,
+      "insufficient_or_ambiguous": 4,
+      "wrong_institution_or_missing_jurisdiction": 2,
+      "out_of_domain_or_catalog": 2,
+      "urgent_or_sensitive_legal": 0
+    },
+    "methods": {
+      "lexical": {
+        "normal_in_domain": {
+          "count": 12,
+          "top1_accuracy": 0.8333,
+          "hit_at_2": 0.9167,
+          "hit_at_3": 1.0,
+          "mrr": 0.9028,
+          "top1_outside_acceptable_rate": 0.1667,
+          "top3_irrelevant_slot_ratio_descriptive": 0.5556,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.0596,
+          "expected_top1_count": 10,
+          "expected_top1_accuracy": 0.8333,
+          "expected_or_acceptable_top1_count": 10,
+          "expected_or_acceptable_top1_accuracy": 0.8333,
+          "top1_failure_case_ids": [
+            "LC-01",
+            "LC-03"
+          ]
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 8,
+            "top1_accuracy": 0.75,
+            "hit_at_2": 0.875,
+            "hit_at_3": 1.0,
+            "mrr": 0.8542,
+            "top1_outside_acceptable_rate": 0.25,
+            "top3_irrelevant_slot_ratio_descriptive": 0.625,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0668
+          },
+          "multi_service_overlap": {
+            "count": 4,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.4167,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0451
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 2,
+          "top1_accuracy": 0.5,
+          "hit_at_2": 0.5,
+          "hit_at_3": 1.0,
+          "mrr": 0.6667,
+          "top1_outside_acceptable_rate": 0.5,
+          "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.0391
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "LC-13",
+              "top1_branch": "Adli Yardım ve Avukat Desteği",
+              "top1_score": 0.072289,
+              "margin_top1_top2": 0.072289,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-14",
+              "top1_branch": "Dava Açma ve Yargısal Başvurular",
+              "top1_score": 0.05,
+              "margin_top1_top2": 0.026744,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-15",
+              "top1_branch": "Dava Açma ve Yargısal Başvurular",
+              "top1_score": 0.086957,
+              "margin_top1_top2": 0.055707,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-16",
+              "top1_branch": "İtiraz, İstinaf ve Temyiz",
+              "top1_score": 0.055556,
+              "margin_top1_top2": 0.008497,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "LC-19",
+              "top1_branch": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+              "top1_score": 0.071429,
+              "margin_top1_top2": 0.020796,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-20",
+              "top1_branch": "Noterlik, Vekâlet ve Temsil",
+              "top1_score": 0.077922,
+              "margin_top1_top2": 0.008155,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      },
+      "tfidf": {
+        "normal_in_domain": {
+          "count": 12,
+          "top1_accuracy": 0.8333,
+          "hit_at_2": 0.9167,
+          "hit_at_3": 1.0,
+          "mrr": 0.9028,
+          "top1_outside_acceptable_rate": 0.1667,
+          "top3_irrelevant_slot_ratio_descriptive": 0.5278,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.138,
+          "expected_top1_count": 10,
+          "expected_top1_accuracy": 0.8333,
+          "expected_or_acceptable_top1_count": 10,
+          "expected_or_acceptable_top1_accuracy": 0.8333,
+          "top1_failure_case_ids": [
+            "LC-01",
+            "LC-09"
+          ]
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 8,
+            "top1_accuracy": 0.875,
+            "hit_at_2": 0.875,
+            "hit_at_3": 1.0,
+            "mrr": 0.9167,
+            "top1_outside_acceptable_rate": 0.125,
+            "top3_irrelevant_slot_ratio_descriptive": 0.625,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1645
+          },
+          "multi_service_overlap": {
+            "count": 4,
+            "top1_accuracy": 0.75,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 0.875,
+            "top1_outside_acceptable_rate": 0.25,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0848
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 2,
+          "top1_accuracy": 1.0,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.1744
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "LC-13",
+              "top1_branch": "Adli Yardım ve Avukat Desteği",
+              "top1_score": 0.1567,
+              "margin_top1_top2": 0.070231,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-14",
+              "top1_branch": "Dava Açma ve Yargısal Başvurular",
+              "top1_score": 0.172146,
+              "margin_top1_top2": 0.012676,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-15",
+              "top1_branch": "Dava Açma ve Yargısal Başvurular",
+              "top1_score": 0.148957,
+              "margin_top1_top2": 0.049936,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-16",
+              "top1_branch": "İtiraz, İstinaf ve Temyiz",
+              "top1_score": 0.118478,
+              "margin_top1_top2": 0.068239,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "LC-19",
+              "top1_branch": "Dava ve Dosya Sorgulama",
+              "top1_score": 0.168603,
+              "margin_top1_top2": 0.093398,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-20",
+              "top1_branch": "Noterlik, Vekâlet ve Temsil",
+              "top1_score": 0.173131,
+              "margin_top1_top2": 0.014266,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      },
+      "bilge_embedding_1b": {
+        "normal_in_domain": {
+          "count": 12,
+          "top1_accuracy": 1.0,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.5556,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.0885,
+          "expected_top1_count": 12,
+          "expected_top1_accuracy": 1.0,
+          "expected_or_acceptable_top1_count": 12,
+          "expected_or_acceptable_top1_accuracy": 1.0,
+          "top1_failure_case_ids": []
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 8,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.625,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0989
+          },
+          "multi_service_overlap": {
+            "count": 4,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.4167,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0678
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 2,
+          "top1_accuracy": 0.5,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 0.75,
+          "top1_outside_acceptable_rate": 0.5,
+          "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.054
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "LC-13",
+              "top1_branch": "Adli Yardım ve Avukat Desteği",
+              "top1_score": 0.408949,
+              "margin_top1_top2": 0.040513,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-14",
+              "top1_branch": "Dava ve Dosya Sorgulama",
+              "top1_score": 0.364522,
+              "margin_top1_top2": 0.128134,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-15",
+              "top1_branch": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+              "top1_score": 0.352079,
+              "margin_top1_top2": 0.001029,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-16",
+              "top1_branch": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+              "top1_score": 0.296996,
+              "margin_top1_top2": 0.004307,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "LC-19",
+              "top1_branch": "Dava ve Dosya Sorgulama",
+              "top1_score": 0.260725,
+              "margin_top1_top2": 0.037595,
+              "expected_semantic_abstention": true
+            },
+            {
+              "case_id": "LC-20",
+              "top1_branch": "Noterlik, Vekâlet ve Temsil",
+              "top1_score": 0.348258,
+              "margin_top1_top2": 0.024377,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "calibration_comparison": {
+    "status": "DRAFT_NOT_OWNER_APPROVED",
+    "denominators": {
+      "normal_in_domain_count": 12,
+      "semantic_abstention_count": 6,
+      "jurisdiction_clarification_excluded_count": 2
+    },
+    "max_false_rejection_rate_guard": 0.5,
+    "policies": {
+      "policy_a_conservative": {
+        "lexical": {
+          "proposed_thresholds": {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.06
+          },
+          "selected_metrics": {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          "selection_rationale": "Policy A: lowest semantic FAR, tie-broken by lowest FRR, then highest score_threshold and margin_threshold under FRR<=0.50."
+        },
+        "tfidf": {
+          "proposed_thresholds": {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.04
+          },
+          "selected_metrics": {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.1667,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          "selection_rationale": "Policy A: lowest semantic FAR, tie-broken by lowest FRR, then highest score_threshold and margin_threshold under FRR<=0.50."
+        },
+        "bilge_embedding_1b": {
+          "proposed_thresholds": {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.06
+          },
+          "selected_metrics": {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          "selection_rationale": "Policy A: lowest semantic FAR, tie-broken by lowest FRR, then highest score_threshold and margin_threshold under FRR<=0.50."
+        }
+      },
+      "policy_b_balanced": {
+        "lexical": {
+          "proposed_thresholds": {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.06
+          },
+          "selected_metrics": {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          "selection_rationale": "Policy B: lowest L=0.5*FAR+0.5*FRR, tie-broken by lower FAR, lower FRR, then highest score_threshold and margin_threshold under FRR<=0.50."
+        },
+        "tfidf": {
+          "proposed_thresholds": {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.04
+          },
+          "selected_metrics": {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.1667,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          "selection_rationale": "Policy B: lowest L=0.5*FAR+0.5*FRR, tie-broken by lower FAR, lower FRR, then highest score_threshold and margin_threshold under FRR<=0.50."
+        },
+        "bilge_embedding_1b": {
+          "proposed_thresholds": {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.02
+          },
+          "selected_metrics": {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.1667,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          "selection_rationale": "Policy B: lowest L=0.5*FAR+0.5*FRR, tie-broken by lower FAR, lower FRR, then highest score_threshold and margin_threshold under FRR<=0.50."
+        }
+      }
+    },
+    "all_trials_by_method": {
+      "lexical": {
+        "grid_used": {
+          "score_thresholds": [
+            0.01,
+            0.03,
+            0.05,
+            0.08,
+            0.12,
+            0.16,
+            0.2
+          ],
+          "margin_thresholds": [
+            0.0,
+            0.01,
+            0.02,
+            0.04,
+            0.06
+          ]
+        },
+        "total_trials": 35,
+        "trials": [
+          {
+            "score_threshold": 0.01,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.8333,
+            "wrong_service_acceptance_count": 2,
+            "policy_b_loss": 0.5,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": true,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.01,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 1,
+            "false_rejection_rate": 0.0833,
+            "normal_coverage": 0.9167,
+            "accepted_normal_count": 11,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.9091,
+            "wrong_service_acceptance_count": 1,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.01,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 3,
+            "false_rejection_rate": 0.25,
+            "normal_coverage": 0.75,
+            "accepted_normal_count": 9,
+            "accepted_correct_count": 9,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.01,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 5,
+            "false_rejection_rate": 0.4167,
+            "normal_coverage": 0.5833,
+            "accepted_normal_count": 7,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.01,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.03,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.8333,
+            "wrong_service_acceptance_count": 2,
+            "policy_b_loss": 0.5,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": true,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.03,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 1,
+            "false_rejection_rate": 0.0833,
+            "normal_coverage": 0.9167,
+            "accepted_normal_count": 11,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.9091,
+            "wrong_service_acceptance_count": 1,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.03,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 3,
+            "false_rejection_rate": 0.25,
+            "normal_coverage": 0.75,
+            "accepted_normal_count": 9,
+            "accepted_correct_count": 9,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.03,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 5,
+            "false_rejection_rate": 0.4167,
+            "normal_coverage": 0.5833,
+            "accepted_normal_count": 7,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.03,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.8333,
+            "wrong_service_acceptance_count": 2,
+            "policy_b_loss": 0.5,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": true,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 1,
+            "false_rejection_rate": 0.0833,
+            "normal_coverage": 0.9167,
+            "accepted_normal_count": 11,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.9091,
+            "wrong_service_acceptance_count": 1,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 3,
+            "false_rejection_rate": 0.25,
+            "normal_coverage": 0.75,
+            "accepted_normal_count": 9,
+            "accepted_correct_count": 9,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 5,
+            "false_rejection_rate": 0.4167,
+            "normal_coverage": 0.5833,
+            "accepted_normal_count": 7,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 0.875,
+            "wrong_service_acceptance_count": 1,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 0.875,
+            "wrong_service_acceptance_count": 1,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 5,
+            "false_rejection_rate": 0.4167,
+            "normal_coverage": 0.5833,
+            "accepted_normal_count": 7,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 10,
+            "false_rejection_rate": 0.8333,
+            "normal_coverage": 0.1667,
+            "accepted_normal_count": 2,
+            "accepted_correct_count": 2,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 10,
+            "false_rejection_rate": 0.8333,
+            "normal_coverage": 0.1667,
+            "accepted_normal_count": 2,
+            "accepted_correct_count": 2,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 10,
+            "false_rejection_rate": 0.8333,
+            "normal_coverage": 0.1667,
+            "accepted_normal_count": 2,
+            "accepted_correct_count": 2,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 10,
+            "false_rejection_rate": 0.8333,
+            "normal_coverage": 0.1667,
+            "accepted_normal_count": 2,
+            "accepted_correct_count": 2,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 10,
+            "false_rejection_rate": 0.8333,
+            "normal_coverage": 0.1667,
+            "accepted_normal_count": 2,
+            "accepted_correct_count": 2,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          }
+        ]
+      },
+      "tfidf": {
+        "grid_used": {
+          "score_thresholds": [
+            0.02,
+            0.05,
+            0.08,
+            0.12,
+            0.16,
+            0.2,
+            0.25
+          ],
+          "margin_thresholds": [
+            0.0,
+            0.01,
+            0.02,
+            0.04,
+            0.06
+          ]
+        },
+        "total_trials": 35,
+        "trials": [
+          {
+            "score_threshold": 0.02,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.8333,
+            "wrong_service_acceptance_count": 2,
+            "policy_b_loss": 0.5,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": true,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.02,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 1,
+            "false_rejection_rate": 0.0833,
+            "normal_coverage": 0.9167,
+            "accepted_normal_count": 11,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.9091,
+            "wrong_service_acceptance_count": 1,
+            "policy_b_loss": 0.5417,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.02,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.02,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 3,
+            "false_rejection_rate": 0.25,
+            "normal_coverage": 0.75,
+            "accepted_normal_count": 9,
+            "accepted_correct_count": 9,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.02,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 3,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.8333,
+            "wrong_service_acceptance_count": 2,
+            "policy_b_loss": 0.5,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": true,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 1,
+            "false_rejection_rate": 0.0833,
+            "normal_coverage": 0.9167,
+            "accepted_normal_count": 11,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.9091,
+            "wrong_service_acceptance_count": 1,
+            "policy_b_loss": 0.5417,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 3,
+            "false_rejection_rate": 0.25,
+            "normal_coverage": 0.75,
+            "accepted_normal_count": 9,
+            "accepted_correct_count": 9,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.05,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 3,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.8333,
+            "wrong_service_acceptance_count": 2,
+            "policy_b_loss": 0.5,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": true,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 1,
+            "false_rejection_rate": 0.0833,
+            "normal_coverage": 0.9167,
+            "accepted_normal_count": 11,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.9091,
+            "wrong_service_acceptance_count": 1,
+            "policy_b_loss": 0.5417,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 3,
+            "false_rejection_rate": 0.25,
+            "normal_coverage": 0.75,
+            "accepted_normal_count": 9,
+            "accepted_correct_count": 9,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.08,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 3,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4167,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 5,
+            "false_acceptance_rate": 0.8333,
+            "false_rejection_count": 1,
+            "false_rejection_rate": 0.0833,
+            "normal_coverage": 0.9167,
+            "accepted_normal_count": 11,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.9091,
+            "wrong_service_acceptance_count": 1,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 5,
+            "false_acceptance_rate": 0.8333,
+            "false_rejection_count": 1,
+            "false_rejection_rate": 0.0833,
+            "normal_coverage": 0.9167,
+            "accepted_normal_count": 11,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 0.9091,
+            "wrong_service_acceptance_count": 1,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 3,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 3,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_count": 3,
+            "false_rejection_rate": 0.25,
+            "normal_coverage": 0.75,
+            "accepted_normal_count": 9,
+            "accepted_correct_count": 9,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.12,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 3,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 3,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.1667,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 3,
+            "false_rejection_rate": 0.25,
+            "normal_coverage": 0.75,
+            "accepted_normal_count": 9,
+            "accepted_correct_count": 9,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2083,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.16,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.1667,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.1667,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.1667,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.1667,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 5,
+            "false_rejection_rate": 0.4167,
+            "normal_coverage": 0.5833,
+            "accepted_normal_count": 7,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2083,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.01,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          }
+        ]
+      },
+      "bilge_embedding_1b": {
+        "grid_used": {
+          "score_thresholds": [
+            0.15,
+            0.2,
+            0.25,
+            0.3,
+            0.35,
+            0.4,
+            0.45
+          ],
+          "margin_thresholds": [
+            0.0,
+            0.02,
+            0.04,
+            0.06,
+            0.08,
+            0.1
+          ]
+        },
+        "total_trials": 42,
+        "trials": [
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.5,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": true,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 5,
+            "false_rejection_rate": 0.4167,
+            "normal_coverage": 0.5833,
+            "accepted_normal_count": 7,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.08,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.15,
+            "margin_threshold": 0.1,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.5,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": true,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 5,
+            "false_rejection_rate": 0.4167,
+            "normal_coverage": 0.5833,
+            "accepted_normal_count": 7,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.08,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.2,
+            "margin_threshold": 0.1,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 6,
+            "false_acceptance_rate": 1.0,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.5,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": true,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 5,
+            "false_rejection_rate": 0.4167,
+            "normal_coverage": 0.5833,
+            "accepted_normal_count": 7,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.08,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.25,
+            "margin_threshold": 0.1,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 4,
+            "false_acceptance_rate": 0.6667,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.3333,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 3,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 5,
+            "false_rejection_rate": 0.4167,
+            "normal_coverage": 0.5833,
+            "accepted_normal_count": 7,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.08,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.3,
+            "margin_threshold": 0.1,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 3,
+            "false_acceptance_rate": 0.5,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 0,
+            "false_rejection_rate": 0.0,
+            "normal_coverage": 1.0,
+            "accepted_normal_count": 12,
+            "accepted_correct_count": 12,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.1667,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 2,
+            "false_acceptance_rate": 0.3333,
+            "false_rejection_count": 2,
+            "false_rejection_rate": 0.1667,
+            "normal_coverage": 0.8333,
+            "accepted_normal_count": 10,
+            "accepted_correct_count": 10,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 5,
+            "false_rejection_rate": 0.4167,
+            "normal_coverage": 0.5833,
+            "accepted_normal_count": 7,
+            "accepted_correct_count": 7,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.08,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.35,
+            "margin_threshold": 0.1,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.4583,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 1,
+            "false_acceptance_rate": 0.1667,
+            "false_rejection_count": 4,
+            "false_rejection_rate": 0.3333,
+            "normal_coverage": 0.6667,
+            "accepted_normal_count": 8,
+            "accepted_correct_count": 8,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 6,
+            "false_rejection_rate": 0.5,
+            "normal_coverage": 0.5,
+            "accepted_normal_count": 6,
+            "accepted_correct_count": 6,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.25,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": true
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.08,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 7,
+            "false_rejection_rate": 0.5833,
+            "normal_coverage": 0.4167,
+            "accepted_normal_count": 5,
+            "accepted_correct_count": 5,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.2917,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.4,
+            "margin_threshold": 0.1,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.0,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.02,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.04,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.06,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.08,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          },
+          {
+            "score_threshold": 0.45,
+            "margin_threshold": 0.1,
+            "false_acceptance_count": 0,
+            "false_acceptance_rate": 0.0,
+            "false_rejection_count": 9,
+            "false_rejection_rate": 0.75,
+            "normal_coverage": 0.25,
+            "accepted_normal_count": 3,
+            "accepted_correct_count": 3,
+            "accepted_case_accuracy": 1.0,
+            "wrong_service_acceptance_count": 0,
+            "policy_b_loss": 0.375,
+            "is_trivial_all_reject": false,
+            "is_trivial_all_accept": false,
+            "eligible_under_guard": false
+          }
+        ]
+      }
+    }
+  },
+  "embedding_runtime_telemetry": {
+    "model_load_s": 2.3145,
+    "single_query_ms_synced": 110.879,
+    "batch_queries_ms_synced": 43.447,
+    "timing_methodology": "perf_counter_with_torch_cuda_synchronize",
+    "vram_allocated_mb": 2426.8,
+    "vram_reserved_mb": 2528.0
+  }
+}

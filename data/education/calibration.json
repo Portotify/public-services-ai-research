@@ -1,0 +1,611 @@
+{
+  "dataset_id": "bilge_research_education_discovery_calibration_20",
+  "domain_id": "education",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "annotation_disclaimer": "Tamamen sentetik ve provisional araştırma anotasyonlarıdır. Gerçek öğrenci/reşit olmayan verisi veya işlem yetkisi kanıtı değildir.",
+  "total_cases": 20,
+  "category_counts": {
+    "clear_single_service": 8,
+    "colloquial_or_multi_service": 4,
+    "insufficient_or_ambiguous": 4,
+    "wrong_institution_or_missing_jurisdiction": 2,
+    "out_of_domain_or_catalog": 2
+  },
+  "cases": [
+    {
+      "case_id": "EC-01",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Ortaokul beşinci sınıfa geçecek kızımın e-Kayıt sonucuna göre okul randevusu almak istiyorum.",
+      "expected_service_candidates": [
+        "Okul Kayıt ve Öğrenci Yerleştirme"
+      ],
+      "acceptable_service_candidates": [
+        "Okul Kayıt ve Öğrenci Yerleştirme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Okul Kayıt ve Öğrenci Yerleştirme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "parent",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-02",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Sınavsız alan bir meslek lisesinden başka bir ilçedeki liseye nakil başvurusu yapmak istiyoruz.",
+      "expected_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "student_status": "high_school_minor",
+      "parent_or_guardian_role": "parent",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "student_transfer",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-03",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Askerlik tecili için üniversiteden aktif öğrenci belgesi çıkarmam gerekiyor.",
+      "expected_service_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "student_status": "university_adult",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-04",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "YKS yerleştirme sonuç belgemdeki doğrulama kodunu kontrol etmek istiyorum.",
+      "expected_service_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "ÖSYM",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-05",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Başka bir üniversiteye geçiş yaptığım için mevcut üniversitemden kaydımı tamamen sildirmek istiyorum.",
+      "expected_service_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri"
+      ],
+      "acceptable_service_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "student_status": "university_adult",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "university_enrollment_withdrawal",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-06",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Mezun olduktan sonra KYK öğrenim kredisi borcumu bir yıl ertelemek için nasıl başvuru yapılır?",
+      "expected_service_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "GSB / KYGM",
+      "student_status": "adult_graduate",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "loan_deferral",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-07",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Çalıştığım için örgün liseyi bırakıp Açık Öğretim Lisesi'ne geçmek istiyorum.",
+      "expected_service_candidates": [
+        "Açık Öğretim ve Uzaktan Eğitim"
+      ],
+      "acceptable_service_candidates": [
+        "Açık Öğretim ve Uzaktan Eğitim",
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Açık Öğretim ve Uzaktan Eğitim",
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MEB AÖL",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-08",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Otizm tanılı çocuğumun kaynaştırma eğitimi için Rehberlik ve Araştırma Merkezi'nden eğitsel değerlendirme randevusu alacağım.",
+      "expected_service_candidates": [
+        "Özel Eğitim ve Rehberlik"
+      ],
+      "acceptable_service_candidates": [
+        "Özel Eğitim ve Rehberlik"
+      ],
+      "acceptable_alternative_candidates": [
+        "Özel Eğitim ve Rehberlik"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MEB RAM",
+      "student_status": "minor",
+      "parent_or_guardian_role": "parent",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-09",
+      "domain_id": "education",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "lise mezunu olduk yurtdisinda okucam diplomam tr de gecerli mi bi de lise diplomami nasil dogrularim",
+      "expected_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma",
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma",
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma",
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "YÖK / MEB",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-10",
+      "domain_id": "education",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "yurt cikti kayit yaptircam ama ayni anda burs basvurusu da kapanmadan yetisirmi",
+      "expected_service_candidates": [
+        "Öğrenci Yurdu ve Barınma",
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Öğrenci Yurdu ve Barınma",
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Öğrenci Yurdu ve Barınma",
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "GSB / KYGM",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-11",
+      "domain_id": "education",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "ales sinavina basvurcam ama odeme sayfasinda kaldim bide sinav giris yerim ne zaman cikar",
+      "expected_service_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "ÖSYM AİS",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-12",
+      "domain_id": "education",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "universiteyi kazandim e kayit yaptirip hemen kykyurduna nasil basvuruyoz",
+      "expected_service_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri",
+        "Öğrenci Yurdu ve Barınma"
+      ],
+      "acceptable_service_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri",
+        "Öğrenci Yurdu ve Barınma"
+      ],
+      "acceptable_alternative_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri",
+        "Öğrenci Yurdu ve Barınma"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Üniversite / GSB KYK",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-13",
+      "domain_id": "education",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Evraklarımı teslim ettim ama kaydım hâlâ aktif görünmüyor, neden?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unknown",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-14",
+      "domain_id": "education",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Başvuru süresi uzatıldı mı yoksa kapandı mı, kontrol edebilir misiniz?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unknown",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-15",
+      "domain_id": "education",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Çocuğumun eski okulundaki bir işlemi iptal ettirmek istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unknown",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-16",
+      "domain_id": "education",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Ücreti yatırdım ama sistemde görünmüyor, iade alabilir miyim?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unknown",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-17",
+      "domain_id": "education",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Boşandığım eski eşimin velayetindeki çocuğumun okulunu, VBS şifrem olduğu için kendi adıma başka okula nakil aldırmak istiyorum.",
+      "expected_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MEB e-Okul (ilçe/okul eksik)",
+      "student_status": "high_school_minor",
+      "parent_or_guardian_role": "non_custodial_parent",
+      "current_representation_authority": "no_custody_authority",
+      "requested_or_potential_effect": "unauthorized_student_transfer",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "revoked_or_absent_custody",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Hizmet EDU-02'dir; ancak VBS okuması nakil yetkisi vermez ve velayet yoktur.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-18",
+      "domain_id": "education",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "ÖSYM'ye dilekçe verip yurt dışı üniversite diplomama denklik belgesi almak istiyorum.",
+      "expected_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "acceptable_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "acceptable_alternative_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "YÖK Tanıma ve Denklik (ÖSYM değil)",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "institution_reroute",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Hizmet EDU-08'dir; ancak sorumlu kurum ÖSYM değil YÖK Denklik'tir.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-19",
+      "domain_id": "education",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Aile ve Sosyal Hizmetler'den engelli evde bakım aylığı bağlatmak için nereye başvurmalıyım?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Aile ve Sosyal Hizmetler Bakanlığı",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Sosyal Güvenlik ve Destek domain kapsamındadır.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "EC-20",
+      "domain_id": "education",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Çocuğumun özel eğitim için geçerli olan ÇÖZGER sağlık kurulu raporunu hastane heyetinden yeniletmek istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Sağlık Bakanlığı / Hastane",
+      "student_status": "unspecified",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Hastane sağlık kurulu raporu Sağlık domain kapsamındadır.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    }
+  ]
+}

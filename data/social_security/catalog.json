@@ -1,0 +1,121 @@
+{
+  "catalog_id": "bilge_research_social_security_service_catalog_v1",
+  "domain_id": "social_security",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "purpose": "BİLGE Embedding 1B ile doğal Türkçe sosyal güvenlik ve kamu destekleri hizmeti keşfi için 10 hizmet ailesinden oluşan sentetik araştırma kataloğu.",
+  "disclaimer": "Tamamen sentetik araştırma kataloğudur. Hizmet keşfi; sigortalılık statüsü, yasal hak sahipliği, gelir testi uygunluğu veya ödeme yetkilendirmesi değildir.",
+  "retrieval_text_fields": [
+    "branch_name",
+    "service_description_tr"
+  ],
+  "excluded_from_embedding_fields": [
+    "stable_service_id",
+    "domain_id",
+    "official_source_references",
+    "responsible_institutions",
+    "authentication_requirements",
+    "governance_notes"
+  ],
+  "branches": [
+    {
+      "stable_service_id": "SOC-01",
+      "domain_id": "social_security",
+      "branch_name": "Sigortalılık ve Hizmet Dökümü",
+      "service_description_tr": "4A, 4B ve 4C kapsamındaki sigortalılık tescil kaydını, çalışma sürelerini ve prim gün sayılarını sorgulama, barkodlu hizmet dökümü belgesi alma ve eksik veya hatalı prim günü bildirimi için düzeltme başvurusu işlemleri.",
+      "official_source_references": ["SSRC-01"],
+      "responsible_institutions": ["Sosyal Güvenlik Kurumu (SGK)", "e-Devlet Kapısı"],
+      "authentication_requirements": "e-Devlet şifresi / mobil imza / e-imza",
+      "governance_notes": "Hizmet dökümü sorgulama salt okunurdur; hizmet tespiti ve prim düzeltme idari inceleme veya yargı süreci gerektirir."
+    },
+    {
+      "stable_service_id": "SOC-02",
+      "domain_id": "social_security",
+      "branch_name": "Emeklilik ve Aylık İşlemleri",
+      "service_description_tr": "Yaşlılık ve malullük aylığı bağlanması için tahsis talep belgesi verme, emeklilik başvuru durumunu takip etme ve bağlanan emekli aylığının ödeme ile kesinti detaylarını görüntüleme işlemleri.",
+      "official_source_references": ["SSRC-02", "SSRC-07"],
+      "responsible_institutions": ["Sosyal Güvenlik Kurumu (SGK)", "e-Devlet Kapısı"],
+      "authentication_requirements": "e-Devlet / SGK ünitesi",
+      "governance_notes": "Emeklilik aylığı bağlanması sigortalılık süresi, prim günü ve yaş şartlarının SGK tarafından doğrulanmasına tabidir."
+    },
+    {
+      "stable_service_id": "SOC-03",
+      "domain_id": "social_security",
+      "branch_name": "SGK Prim, Borç ve Ödeme",
+      "service_description_tr": "4B Bağ-Kur prim borcu ve işveren prim tahakkuklarını sorgulama, askerlik veya doğum borçlanması başvurusu yapma, prim borçlarını yapılandırma veya tecil etme ve aylıklardan prim borcu kesintisi işlemleri.",
+      "official_source_references": ["SSRC-05"],
+      "responsible_institutions": ["Sosyal Güvenlik Kurumu (SGK)"],
+      "authentication_requirements": "e-Devlet / SGK ödeme kanalları",
+      "governance_notes": "Borçlanma, yapılandırma ve ödeme işlemleri tutar bağlama ve mükerrer tahsilat önleme kontrolü gerektirir."
+    },
+    {
+      "stable_service_id": "SOC-04",
+      "domain_id": "social_security",
+      "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+      "service_description_tr": "Zorunlu Genel Sağlık Sigortası (GSS) tescil ve prim borcu durumunu sorgulama, hane gelir testi başvurusunda bulunma ve bakmakla yükümlü olunan aile bireyleri için sağlık güvencesi aktivasyon işlemleri.",
+      "official_source_references": ["SSRC-05"],
+      "responsible_institutions": ["Sosyal Güvenlik Kurumu (SGK)", "Sosyal Yardımlaşma ve Dayanışma Vakıfları (SYDV)"],
+      "authentication_requirements": "e-Devlet / SGK / Kaymakamlık SYDV",
+      "governance_notes": "GSS gelir testi hane kişi başı gelirinin asgari ücretin üçte birine göre değerlendirilmesine bağlıdır."
+    },
+    {
+      "stable_service_id": "SOC-05",
+      "domain_id": "social_security",
+      "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+      "service_description_tr": "Vefat eden sigortalının hak sahibi eş, çocuk ve ana-babasına dul veya yetim aylığı bağlanması, hak sahibi kız çocukları için evlenme ödeneği başvurusu, ölüm toptan ödemesi ve hak sahipliği durum değişikliği işlemleri.",
+      "official_source_references": ["SSRC-03", "SSRC-10"],
+      "responsible_institutions": ["Sosyal Güvenlik Kurumu (SGK)", "e-Devlet Kapısı"],
+      "authentication_requirements": "e-Devlet / SGK ünitesi",
+      "governance_notes": "5510 m.34 ve m.56 uyarınca evlenme, yaş/öğrenim bitişi, kendi sigortalılığı veya boşanılan eşle eylemli birliktelik halinde aylık kesilir."
+    },
+    {
+      "stable_service_id": "SOC-06",
+      "domain_id": "social_security",
+      "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+      "service_description_tr": "Kendi istek ve kusuru dışında işsiz kalanlar için İŞKUR işsizlik ödeneği başvurusu ve ödeme sorgulama, işverenlerce yapılan kısa çalışma ödeneği başvuruları ve aktif işgücü ile mesleki eğitim programları.",
+      "official_source_references": ["SSRC-08"],
+      "responsible_institutions": ["Türkiye İş Kurumu (İŞKUR)", "e-Devlet Kapısı"],
+      "authentication_requirements": "e-Devlet / İŞKUR e-Şube / İŞKUR birimi",
+      "governance_notes": "İşsizlik ödeneği son 120 gün kesintisiz çalışma, son 3 yılda en az 600 gün prim ve 30 gün başvuru şartına; kısa çalışma ise işveren başvurusuna tabidir."
+    },
+    {
+      "stable_service_id": "SOC-07",
+      "domain_id": "social_security",
+      "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+      "service_description_tr": "Hastalık, analık, iş kazası veya meslek hastalığı nedeniyle alınan istirahat raporlarına bağlı geçici iş göremezlik ödeneği (rapor parası) ile emzirme ve cenaze ödeneği tahakkuk ve ödeme durumu sorgulama işlemleri.",
+      "official_source_references": ["SSRC-06"],
+      "responsible_institutions": ["Sosyal Güvenlik Kurumu (SGK)", "e-Devlet Kapısı"],
+      "authentication_requirements": "e-Devlet / PTT / banka hesabı",
+      "governance_notes": "Ödeme uygunluğu geçerli hekim raporu ve işveren çalışmazlık bildirimine tabidir."
+    },
+    {
+      "stable_service_id": "SOC-08",
+      "domain_id": "social_security",
+      "branch_name": "Sosyal Yardım ve Gelir Desteği",
+      "service_description_tr": "Aile ve Sosyal Hizmetler Bakanlığı ile ilçe Sosyal Yardımlaşma ve Dayanışma Vakıfları üzerinden sunulan 3294 sayılı Kanun kapsamındaki nakdi ve ayni sosyal yardımlar, hane muhtaçlık değerlendirmesi ve sosyo-ekonomik destek başvuruları.",
+      "official_source_references": ["SSRC-09", "SSRC-10"],
+      "responsible_institutions": ["Aile ve Sosyal Hizmetler Bakanlığı (ASHB)", "Sosyal Yardımlaşma ve Dayanışma Vakıfları (SYDV)"],
+      "authentication_requirements": "e-Devlet / Kaymakamlık SYDV şahsen başvuru",
+      "governance_notes": "Hane kişi başı gelir kriteri ve 5510 aylıklarının hane gelirine dahil edilmesi kurallarına tabidir."
+    },
+    {
+      "stable_service_id": "SOC-09",
+      "domain_id": "social_security",
+      "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+      "service_description_tr": "2022 sayılı Kanun kapsamındaki engelli ve 65 yaş aylığı başvuruları ile ağır engelli veya özel koşul gereksinimli bireyler için evde bakım yardımı ön başvurusu ve bakım desteği takip işlemleri.",
+      "official_source_references": ["SSRC-09"],
+      "responsible_institutions": ["Aile ve Sosyal Hizmetler Bakanlığı İl Müdürlüğü / SHM", "Sosyal Yardımlaşma ve Dayanışma Vakıfları (SYDV)"],
+      "authentication_requirements": "e-Devlet ön başvuru / İl Müdürlüğü-SHM / Kaymakamlık SYDV",
+      "governance_notes": "Sağlık kurulu raporu oranı, 65+ yaş veya bakım gereksinimi ve hane gelir sınırı (2/3 veya 1/3) ile bakıcı yetkisi doğrulaması gerektirir."
+    },
+    {
+      "stable_service_id": "SOC-10",
+      "domain_id": "social_security",
+      "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+      "service_description_tr": "Bağlı emekli aylığının yatırıldığı banka şubesini değiştirme, şahıs ödemeleri için e-Devlet üzerinden IBAN tanımlama, emeklilik şartını sağlayamayanlar için yaşlılık toptan ödemesi ve prim tavanını aşan kesintilerin iadesi işlemleri.",
+      "official_source_references": ["SSRC-04", "SSRC-06", "SSRC-07"],
+      "responsible_institutions": ["Sosyal Güvenlik Kurumu (SGK)", "e-Devlet Kapısı"],
+      "authentication_requirements": "e-Devlet / SGK ünitesi",
+      "governance_notes": "Aktif haciz/bloke/kredi taahhüdü kontrolü, hak sahibi TCKN-IBAN eşleşmesi ve mükerrer iade/ödeme engeli gerektirir."
+    }
+  ]
+}

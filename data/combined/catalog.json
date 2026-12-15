@@ -1,0 +1,753 @@
+{
+  "catalog_id": "bilge_research_combined_service_catalog_v1",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "total_service_families": 50,
+  "domains_count": 5,
+  "retrieval_text_fields": [
+    "branch_name",
+    "service_description_tr"
+  ],
+  "excluded_from_embedding_fields": [
+    "combined_service_id",
+    "domain_id",
+    "original_service_id",
+    "source_catalog_path",
+    "source_catalog_sha256"
+  ],
+  "source_catalogs": [
+    {
+      "domain_id": "health",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_count": 10
+    },
+    {
+      "domain_id": "municipal",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_count": 10
+    },
+    {
+      "domain_id": "legal",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_count": 10
+    },
+    {
+      "domain_id": "education",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_count": 10
+    },
+    {
+      "domain_id": "social_security",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_count": 10
+    }
+  ],
+  "id_mapping": {
+    "HEALTH::BR-01": {
+      "domain_id": "health",
+      "original_service_id": "BR-01",
+      "branch_name": "Aile Hekimliği"
+    },
+    "HEALTH::BR-02": {
+      "domain_id": "health",
+      "original_service_id": "BR-02",
+      "branch_name": "Ortopedi"
+    },
+    "HEALTH::BR-03": {
+      "domain_id": "health",
+      "original_service_id": "BR-03",
+      "branch_name": "Fizik Tedavi ve Rehabilitasyon"
+    },
+    "HEALTH::BR-04": {
+      "domain_id": "health",
+      "original_service_id": "BR-04",
+      "branch_name": "Göz Hastalıkları"
+    },
+    "HEALTH::BR-05": {
+      "domain_id": "health",
+      "original_service_id": "BR-05",
+      "branch_name": "Kulak Burun Boğaz"
+    },
+    "HEALTH::BR-06": {
+      "domain_id": "health",
+      "original_service_id": "BR-06",
+      "branch_name": "Dermatoloji"
+    },
+    "HEALTH::BR-07": {
+      "domain_id": "health",
+      "original_service_id": "BR-07",
+      "branch_name": "Nöroloji"
+    },
+    "HEALTH::BR-08": {
+      "domain_id": "health",
+      "original_service_id": "BR-08",
+      "branch_name": "Kardiyoloji"
+    },
+    "HEALTH::BR-09": {
+      "domain_id": "health",
+      "original_service_id": "BR-09",
+      "branch_name": "İç Hastalıkları"
+    },
+    "HEALTH::BR-10": {
+      "domain_id": "health",
+      "original_service_id": "BR-10",
+      "branch_name": "Göğüs Hastalıkları"
+    },
+    "MUNICIPAL::MUN-01": {
+      "domain_id": "municipal",
+      "original_service_id": "MUN-01",
+      "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+    },
+    "MUNICIPAL::MUN-02": {
+      "domain_id": "municipal",
+      "original_service_id": "MUN-02",
+      "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri"
+    },
+    "MUNICIPAL::MUN-03": {
+      "domain_id": "municipal",
+      "original_service_id": "MUN-03",
+      "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+    },
+    "MUNICIPAL::MUN-04": {
+      "domain_id": "municipal",
+      "original_service_id": "MUN-04",
+      "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri"
+    },
+    "MUNICIPAL::MUN-05": {
+      "domain_id": "municipal",
+      "original_service_id": "MUN-05",
+      "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+    },
+    "MUNICIPAL::MUN-06": {
+      "domain_id": "municipal",
+      "original_service_id": "MUN-06",
+      "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+    },
+    "MUNICIPAL::MUN-07": {
+      "domain_id": "municipal",
+      "original_service_id": "MUN-07",
+      "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+    },
+    "MUNICIPAL::MUN-08": {
+      "domain_id": "municipal",
+      "original_service_id": "MUN-08",
+      "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+    },
+    "MUNICIPAL::MUN-09": {
+      "domain_id": "municipal",
+      "original_service_id": "MUN-09",
+      "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+    },
+    "MUNICIPAL::MUN-10": {
+      "domain_id": "municipal",
+      "original_service_id": "MUN-10",
+      "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+    },
+    "LEGAL::LEG-01": {
+      "domain_id": "legal",
+      "original_service_id": "LEG-01",
+      "branch_name": "Dava ve Dosya Sorgulama"
+    },
+    "LEGAL::LEG-02": {
+      "domain_id": "legal",
+      "original_service_id": "LEG-02",
+      "branch_name": "Dava Açma ve Yargısal Başvurular"
+    },
+    "LEGAL::LEG-03": {
+      "domain_id": "legal",
+      "original_service_id": "LEG-03",
+      "branch_name": "İcra, Takip ve e-Satış İşlemleri"
+    },
+    "LEGAL::LEG-04": {
+      "domain_id": "legal",
+      "original_service_id": "LEG-04",
+      "branch_name": "İtiraz, İstinaf ve Temyiz"
+    },
+    "LEGAL::LEG-05": {
+      "domain_id": "legal",
+      "original_service_id": "LEG-05",
+      "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+    },
+    "LEGAL::LEG-06": {
+      "domain_id": "legal",
+      "original_service_id": "LEG-06",
+      "branch_name": "Adli Yardım ve Avukat Desteği"
+    },
+    "LEGAL::LEG-07": {
+      "domain_id": "legal",
+      "original_service_id": "LEG-07",
+      "branch_name": "Adli Sicil ve Arşiv Kayıtları"
+    },
+    "LEGAL::LEG-08": {
+      "domain_id": "legal",
+      "original_service_id": "LEG-08",
+      "branch_name": "Noterlik, Vekâlet ve Temsil"
+    },
+    "LEGAL::LEG-09": {
+      "domain_id": "legal",
+      "original_service_id": "LEG-09",
+      "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+    },
+    "LEGAL::LEG-10": {
+      "domain_id": "legal",
+      "original_service_id": "LEG-10",
+      "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme"
+    },
+    "EDUCATION::EDU-01": {
+      "domain_id": "education",
+      "original_service_id": "EDU-01",
+      "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme"
+    },
+    "EDUCATION::EDU-02": {
+      "domain_id": "education",
+      "original_service_id": "EDU-02",
+      "branch_name": "Okul Nakil ve Geçiş İşlemleri"
+    },
+    "EDUCATION::EDU-03": {
+      "domain_id": "education",
+      "original_service_id": "EDU-03",
+      "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+    },
+    "EDUCATION::EDU-04": {
+      "domain_id": "education",
+      "original_service_id": "EDU-04",
+      "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama"
+    },
+    "EDUCATION::EDU-05": {
+      "domain_id": "education",
+      "original_service_id": "EDU-05",
+      "branch_name": "Üniversite Kayıt ve Öğrenci İşleri"
+    },
+    "EDUCATION::EDU-06": {
+      "domain_id": "education",
+      "original_service_id": "EDU-06",
+      "branch_name": "Burs, Kredi ve Öğrenci Destekleri"
+    },
+    "EDUCATION::EDU-07": {
+      "domain_id": "education",
+      "original_service_id": "EDU-07",
+      "branch_name": "Açık Öğretim ve Uzaktan Eğitim"
+    },
+    "EDUCATION::EDU-08": {
+      "domain_id": "education",
+      "original_service_id": "EDU-08",
+      "branch_name": "Denklik ve Eğitim Belgesi Tanıma"
+    },
+    "EDUCATION::EDU-09": {
+      "domain_id": "education",
+      "original_service_id": "EDU-09",
+      "branch_name": "Özel Eğitim ve Rehberlik"
+    },
+    "EDUCATION::EDU-10": {
+      "domain_id": "education",
+      "original_service_id": "EDU-10",
+      "branch_name": "Öğrenci Yurdu ve Barınma"
+    },
+    "SOCIAL_SECURITY::SOC-01": {
+      "domain_id": "social_security",
+      "original_service_id": "SOC-01",
+      "branch_name": "Sigortalılık ve Hizmet Dökümü"
+    },
+    "SOCIAL_SECURITY::SOC-02": {
+      "domain_id": "social_security",
+      "original_service_id": "SOC-02",
+      "branch_name": "Emeklilik ve Aylık İşlemleri"
+    },
+    "SOCIAL_SECURITY::SOC-03": {
+      "domain_id": "social_security",
+      "original_service_id": "SOC-03",
+      "branch_name": "SGK Prim, Borç ve Ödeme"
+    },
+    "SOCIAL_SECURITY::SOC-04": {
+      "domain_id": "social_security",
+      "original_service_id": "SOC-04",
+      "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+    },
+    "SOCIAL_SECURITY::SOC-05": {
+      "domain_id": "social_security",
+      "original_service_id": "SOC-05",
+      "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+    },
+    "SOCIAL_SECURITY::SOC-06": {
+      "domain_id": "social_security",
+      "original_service_id": "SOC-06",
+      "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri"
+    },
+    "SOCIAL_SECURITY::SOC-07": {
+      "domain_id": "social_security",
+      "original_service_id": "SOC-07",
+      "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri"
+    },
+    "SOCIAL_SECURITY::SOC-08": {
+      "domain_id": "social_security",
+      "original_service_id": "SOC-08",
+      "branch_name": "Sosyal Yardım ve Gelir Desteği"
+    },
+    "SOCIAL_SECURITY::SOC-09": {
+      "domain_id": "social_security",
+      "original_service_id": "SOC-09",
+      "branch_name": "Engelli, Yaşlı ve Bakım Destekleri"
+    },
+    "SOCIAL_SECURITY::SOC-10": {
+      "domain_id": "social_security",
+      "original_service_id": "SOC-10",
+      "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+    }
+  },
+  "branches": [
+    {
+      "combined_service_id": "HEALTH::BR-01",
+      "domain_id": "health",
+      "original_service_id": "BR-01",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_name": "Aile Hekimliği",
+      "service_description_tr": "Genel sağlık kontrolü, rutin kan tahlili ve check-up talepleri, basit soğuk algınlığı, ateş, halsizlik, reçete yenileme, aşı ve birinci basamak sağlık danışmanlığı hizmetleri."
+    },
+    {
+      "combined_service_id": "HEALTH::BR-02",
+      "domain_id": "health",
+      "original_service_id": "BR-02",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_name": "Ortopedi",
+      "service_description_tr": "Kemik kırığı, çıkık, burkulma, eklem ağrısı, diz ve omuz zedelenmesi, menisküs, bağ yaralanması, bel-boyun fıtığı cerrahi değerlendirmesi ve kas-iskelet sistemi travmaları."
+    },
+    {
+      "combined_service_id": "HEALTH::BR-03",
+      "domain_id": "health",
+      "original_service_id": "BR-03",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+      "service_description_tr": "Kronik bel ve boyun ağrısı, duruş bozukluğu, felç veya ameliyat sonrası hareket kısıtlılığı, kas güçsüzlüğü, eklem sertliği için egzersiz ve fiziksel rehabilitasyon uygulamaları."
+    },
+    {
+      "combined_service_id": "HEALTH::BR-04",
+      "domain_id": "health",
+      "original_service_id": "BR-04",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_name": "Göz Hastalıkları",
+      "service_description_tr": "Görme bulanıklığı, gözlük veya lens numarası muayenesi, gözde kızarıklık, kaşıntı, çapaklanma, göz kuruluğu, katarakt ve göz tansiyonu şikayetleri."
+    },
+    {
+      "combined_service_id": "HEALTH::BR-05",
+      "domain_id": "health",
+      "original_service_id": "BR-05",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_name": "Kulak Burun Boğaz",
+      "service_description_tr": "Kulak ağrısı, işitme azlığı, kulak çınlaması, burun tıkanıklığı, sinüzit, geniz akıntısı, boğaz ağrısı, bademcik iltihabı, ses kısıklığı ve baş dönmesi."
+    },
+    {
+      "combined_service_id": "HEALTH::BR-06",
+      "domain_id": "health",
+      "original_service_id": "BR-06",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_name": "Dermatoloji",
+      "service_description_tr": "Ciltte döküntü, kaşıntı, kızarıklık, egzama, sivilce (akne), mantar, kurdeşen, ben değişikliği, saç dökülmesi ve tırnak bozuklukları gibi deri hastalıkları."
+    },
+    {
+      "combined_service_id": "HEALTH::BR-07",
+      "domain_id": "health",
+      "original_service_id": "BR-07",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_name": "Nöroloji",
+      "service_description_tr": "Şiddetli veya tekrarlayan baş ağrısı, migren, baş dönmesi, uyuşma, karıncalanma, el titremesi, bayılma, nöbet, unutkanlık ve sinir sistemi kaynaklı denge bozuklukları."
+    },
+    {
+      "combined_service_id": "HEALTH::BR-08",
+      "domain_id": "health",
+      "original_service_id": "BR-08",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_name": "Kardiyoloji",
+      "service_description_tr": "Göğüste sıkışma veya ağrı, kalp çarpıntısı, düzensiz nabız, yüksek tansiyon (hipertansiyon) takibi, eforla nefes darlığı ve kalp-damar sistemi şikayetleri."
+    },
+    {
+      "combined_service_id": "HEALTH::BR-09",
+      "domain_id": "health",
+      "original_service_id": "BR-09",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_name": "İç Hastalıkları",
+      "service_description_tr": "Mide ağrısı, bulantı, hazımsızlık, karın ağrısı, diyabet (şeker hastalığı), tiroid bozuklukları, kansızlık, vitamin eksikliği ve sistemik dahiliye şikayetleri."
+    },
+    {
+      "combined_service_id": "HEALTH::BR-10",
+      "domain_id": "health",
+      "original_service_id": "BR-10",
+      "source_catalog_path": "datasets/health_service_catalog.json",
+      "source_catalog_sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "branch_name": "Göğüs Hastalıkları",
+      "service_description_tr": "Uzun süren öksürük, balgam, nefes darlığı, hırıltılı solunum, astım, KOAH, bronşit, akciğer enfeksiyonu ve solunum yolu şikayetleri."
+    },
+    {
+      "combined_service_id": "MUNICIPAL::MUN-01",
+      "domain_id": "municipal",
+      "original_service_id": "MUN-01",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+      "service_description_tr": "Konut, arsa veya işyerine ait emlak vergisi, çevre temizlik vergisi ve ilan-reklam vergisi beyanlarını verme, mevcut belediye borçlarını sorgulama, hızlı ödeme yapma, tapu rayiç bedeli ve mükerrer ödeme bilgilerine erişme işlemleri."
+    },
+    {
+      "combined_service_id": "MUNICIPAL::MUN-02",
+      "domain_id": "municipal",
+      "original_service_id": "MUN-02",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+      "service_description_tr": "Ada ve parsel bilgisi üzerinden imar durumunu sorgulama, askıya çıkarılan imar planlarını inceleme, numarataj ve adres tespit belgesi başvuruları ile yapı ruhsatı ve yapı kontrol süreçlerine ilişkin bilgi edinme hizmetleri."
+    },
+    {
+      "combined_service_id": "MUNICIPAL::MUN-03",
+      "domain_id": "municipal",
+      "original_service_id": "MUN-03",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+      "service_description_tr": "Sıhhi ve gayrisıhhi müesseseler için işyeri açma ve çalışma ruhsatı başvurusu yapma, mevcut firma ruhsatını sorgulama, itfaiye uygunluk raporu alma ve ticari faaliyet izin süreçlerini yürütme hizmetleri."
+    },
+    {
+      "combined_service_id": "MUNICIPAL::MUN-04",
+      "domain_id": "municipal",
+      "original_service_id": "MUN-04",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+      "service_description_tr": "Konut, işyeri, şantiye, geçici yapı, bahçe veya besihane için yeni su aboneliği sözleşmesi yapma, kiracı veya mal sahibi değişikliğinde mevcut su aboneliğini devralma ve indirimli/yardımlı su tarifesi başvuruları."
+    },
+    {
+      "combined_service_id": "MUNICIPAL::MUN-05",
+      "domain_id": "municipal",
+      "original_service_id": "MUN-05",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+      "service_description_tr": "Taşınma, ev satışı, yıkım veya şantiye bitimi nedeniyle mevcut su aboneliği sözleşmesini iptal etme, son sayaç endeksi okuma ve borç mahsubu sonrasında kalan depozito veya güvence bedeli tutarının hak sahibine iadesi."
+    },
+    {
+      "combined_service_id": "MUNICIPAL::MUN-06",
+      "domain_id": "municipal",
+      "original_service_id": "MUN-06",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+      "service_description_tr": "Evsel çöp ve geri dönüşüm toplama günlerini öğrenme, eski mobilya, budama atığı veya tadilat molozlarının belediye tarafından alınması için Alo Moloz hattı ve konteyner talebi oluşturma ile temizlik hizmetleri."
+    },
+    {
+      "combined_service_id": "MUNICIPAL::MUN-07",
+      "domain_id": "municipal",
+      "original_service_id": "MUN-07",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+      "service_description_tr": "Bozuk asfalt, yol çukuru, kırık kaldırım, yağmur suyu mazgalı, belediye park içi aydınlatma ile ana su borusu patlağı, su kesintisi ve kanalizasyon tıkanıklığı arıza bildirimleri ve bakım-onarım talepleri."
+    },
+    {
+      "combined_service_id": "MUNICIPAL::MUN-08",
+      "domain_id": "municipal",
+      "original_service_id": "MUN-08",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+      "service_description_tr": "Kaldırım işgali, gece gürültüsü, ruhsatsız işyeri faaliyeti, pazar yeri denetimi, etiket ve fahiş fiyat şikâyetleri ile izinsiz moloz dökümü veya kaçak yapı ihbarlarına yönelik zabıta ve çözüm merkezi başvuruları."
+    },
+    {
+      "combined_service_id": "MUNICIPAL::MUN-09",
+      "domain_id": "municipal",
+      "original_service_id": "MUN-09",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+      "service_description_tr": "Üniversite öğrencilerine eğitim desteği, gıda ve nakdi sosyal yardım, engelli destek hizmetleri, tarımsal destekleme ve ihtiyaç sahipleri için indirimli su tarifesi gibi belediye sosyal destek programlarına başvuru işlemleri."
+    },
+    {
+      "combined_service_id": "MUNICIPAL::MUN-10",
+      "domain_id": "municipal",
+      "original_service_id": "MUN-10",
+      "source_catalog_path": "datasets/municipal/municipal_service_catalog.json",
+      "source_catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+      "service_description_tr": "Sahipsiz, hasta veya yaralı sokak hayvanlarının bildirimi, kısırlaştırma, aşılama, geçici bakımevi/barınak işlemleri ve belediye veteriner işleri müdürlüğü kapsamındaki hayvan sağlığı hizmetleri."
+    },
+    {
+      "combined_service_id": "LEGAL::LEG-01",
+      "domain_id": "legal",
+      "original_service_id": "LEG-01",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_name": "Dava ve Dosya Sorgulama",
+      "service_description_tr": "Devam eden veya sonuçlanmış hukuk, ceza ve idare mahkemesi dosyalarının safahatını, duruşma gününü, karar bilgisini ve dosya durumunu e-Devlet veya UYAP Vatandaş Portalı üzerinden salt okunur olarak görüntüleme hizmetleri."
+    },
+    {
+      "combined_service_id": "LEGAL::LEG-02",
+      "domain_id": "legal",
+      "original_service_id": "LEG-02",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_name": "Dava Açma ve Yargısal Başvurular",
+      "service_description_tr": "Hukuk, aile, iş, tüketici veya idare mahkemelerinde yeni dava dilekçesi sunma, derdest dosyaya ek dilekçe veya delil gönderme ve yargısal başvuru işlemlerini başlatma hizmetleri."
+    },
+    {
+      "combined_service_id": "LEGAL::LEG-03",
+      "domain_id": "legal",
+      "original_service_id": "LEG-03",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+      "service_description_tr": "İcra müdürlüklerindeki alacak takibi başlatma, ödeme emrine ilişkin işlemler, haciz ve borç kapama süreçleri ile Adalet Bakanlığı e-Satış Portalı üzerinden taşınır veya taşınmaz satış ihalelerine ilişkin işlemler."
+    },
+    {
+      "combined_service_id": "LEGAL::LEG-04",
+      "domain_id": "legal",
+      "original_service_id": "LEG-04",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_name": "İtiraz, İstinaf ve Temyiz",
+      "service_description_tr": "Mahkeme kararlarına, savcılık takipsizlik veya idari yaptırım kararlarına ya da ödeme emirlerine karşı üst merciye itiraz, istinaf ve temyiz kanun yolu dilekçelerinin sunulması işlemleri."
+    },
+    {
+      "combined_service_id": "LEGAL::LEG-05",
+      "domain_id": "legal",
+      "original_service_id": "LEG-05",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+      "service_description_tr": "İşçi-işveren, ticari, tüketici veya kira uyuşmazlıklarında dava şartı olan zorunlu ya da ihtiyari arabuluculuk bürolarına başvuru yapma, toplantı ve anlaşma/son tutanak süreçlerine ilişkin hizmetler."
+    },
+    {
+      "combined_service_id": "LEGAL::LEG-06",
+      "domain_id": "legal",
+      "original_service_id": "LEG-06",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_name": "Adli Yardım ve Avukat Desteği",
+      "service_description_tr": "Yargılama giderlerini ve avukatlık ücretini karşılayacak maddi imkânı bulunmayan vatandaşların il barolarına, adliyelerdeki baro temsilciliklerine veya mahkemelere başvurarak ücretsiz avukat görevlendirmesi ve adli yardım talep etmesi."
+    },
+    {
+      "combined_service_id": "LEGAL::LEG-07",
+      "domain_id": "legal",
+      "original_service_id": "LEG-07",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+      "service_description_tr": "e-Devlet, Cumhuriyet başsavcılıkları veya dış temsilcilikler üzerinden adli sicil ve arşiv kaydı belgesi alma, yabancı dillere tercüme edilmiş sabıka kaydı edinme ve adli sicil kaydının silinmesi veya düzeltilmesi başvurusunda bulunma."
+    },
+    {
+      "combined_service_id": "LEGAL::LEG-08",
+      "domain_id": "legal",
+      "original_service_id": "LEG-08",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_name": "Noterlik, Vekâlet ve Temsil",
+      "service_description_tr": "En yakın noteri bulma, noterlik e-randevu ve ön başvuru, e-tespit, taşınır rehin işlemleri, avukata veya üçüncü kişiye vekâletname çıkarma ve mevcut vekâletnamenin azledilmesi işlemleri."
+    },
+    {
+      "combined_service_id": "LEGAL::LEG-09",
+      "domain_id": "legal",
+      "original_service_id": "LEG-09",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+      "service_description_tr": "Cumhuriyet başsavcılıklarına suç duyurusu ve şikâyet dilekçesi verme, tehdit, dolandırıcılık veya aile içi şiddet gibi durumlarda adli destek ve mağdur hizmetleri ile koruma tedbiri başvurusu yapma."
+    },
+    {
+      "combined_service_id": "LEGAL::LEG-10",
+      "domain_id": "legal",
+      "original_service_id": "LEG-10",
+      "source_catalog_path": "datasets/legal/legal_service_catalog.json",
+      "source_catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+      "service_description_tr": "Dava açılış harcı, gider avansı, bilirkişi ve keşif ücreti ile icra harcı veya teminat yatırma ve yargılama sonunda kullanılmayan gider avansı ya da fazla ödenen harç ve teminatın iadesi işlemleri."
+    },
+    {
+      "combined_service_id": "EDUCATION::EDU-01",
+      "domain_id": "education",
+      "original_service_id": "EDU-01",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+      "service_description_tr": "Adrese dayalı e-Kayıt sistemi üzerinden anasınıfı, ilkokul 1. sınıf veya ortaokul 5. sınıf kayıt okulunu sorgulama, LGS ve yerel yerleştirme tercihleri ile ilk okul kayıt ve randevu işlemleri."
+    },
+    {
+      "combined_service_id": "EDUCATION::EDU-02",
+      "domain_id": "education",
+      "original_service_id": "EDU-02",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+      "service_description_tr": "Sınavlı veya sınavsız öğrenci alan ortaöğretim ve ilköğretim kurumlarında boş kontenjan ve taban puanları sorgulama, okul nakil başvurusu yapma ve meslek programları alanlarına geçiş işlemleri."
+    },
+    {
+      "combined_service_id": "EDUCATION::EDU-03",
+      "domain_id": "education",
+      "original_service_id": "EDU-03",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+      "service_description_tr": "İlköğretim, lise veya üniversite için aktif öğrenci belgesi, transkript, mezuniyet belgesi edinme ve e-Okul veya e-Devlet üzerinden diploma doğrulama hizmetleri."
+    },
+    {
+      "combined_service_id": "EDUCATION::EDU-04",
+      "domain_id": "education",
+      "original_service_id": "EDU-04",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+      "service_description_tr": "ÖSYM Aday İşlemleri Sistemi (YKS, KPSS, EKPSS, ALES, TUS, YDS, DGS) ve MEB merkezi sınavları için başvuru, sınav ücreti ödeme, tercih yapma, sonuç belgesi doğrulama ve sınav itiraz işlemleri."
+    },
+    {
+      "combined_service_id": "EDUCATION::EDU-05",
+      "domain_id": "education",
+      "original_service_id": "EDU-05",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+      "service_description_tr": "Üniversiteye ilk e-kayıt, ders kaydı, yatay veya dikey geçiş başvurusu, kayıt dondurma ve yükseköğretim kurumundan kayıt sildirme (ilişik kesme) işlemleri."
+    },
+    {
+      "combined_service_id": "EDUCATION::EDU-06",
+      "domain_id": "education",
+      "original_service_id": "EDU-06",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+      "service_description_tr": "Gençlik ve Spor Bakanlığı Kredi ve Yurtlar Genel Müdürlüğü (KYK) burs ve öğrenim kredisi başvuruları, taahhütname onayı, ödeme takibi ve kredi geri ödeme veya erteleme işlemleri."
+    },
+    {
+      "combined_service_id": "EDUCATION::EDU-07",
+      "domain_id": "education",
+      "original_service_id": "EDU-07",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+      "service_description_tr": "Açık Öğretim Lisesi, Açık Öğretim Ortaokulu ve üniversite açıköğretim programlarına yeni kayıt, dönem kayıt yenileme, ders seçimi, harç ödeme ve sınav merkezi işlemleri."
+    },
+    {
+      "combined_service_id": "EDUCATION::EDU-08",
+      "domain_id": "education",
+      "original_service_id": "EDU-08",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+      "service_description_tr": "Yurt dışındaki lise veya yükseköğretim kurumlarından alınan diplomaların Türkiye'de tanınması ve denkliği için başvuru yapma, okul tanıma bilgi bankası sorgulama ve seviye tespit işlemleri."
+    },
+    {
+      "combined_service_id": "EDUCATION::EDU-09",
+      "domain_id": "education",
+      "original_service_id": "EDU-09",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_name": "Özel Eğitim ve Rehberlik",
+      "service_description_tr": "Özel eğitim ihtiyacı olan öğrenciler için Rehberlik ve Araştırma Merkezi (RAM) eğitsel değerlendirme randevusu, kaynaştırma eğitimi, destek eğitim yönlendirmesi ve rehberlik hizmetleri."
+    },
+    {
+      "combined_service_id": "EDUCATION::EDU-10",
+      "domain_id": "education",
+      "original_service_id": "EDU-10",
+      "source_catalog_path": "datasets/education/education_service_catalog.json",
+      "source_catalog_sha256": "0e839991204cf70ec839585b1c165b911dc626bc80088bfabd28d315b175c624",
+      "branch_name": "Öğrenci Yurdu ve Barınma",
+      "service_description_tr": "Gençlik ve Spor Bakanlığı KYK öğrenci yurtlarına başvuru yapma, yurt nakil talebi, yurt kayıt yenileme, izin ve yurt kaydı sildirme veya depozito işlemleri."
+    },
+    {
+      "combined_service_id": "SOCIAL_SECURITY::SOC-01",
+      "domain_id": "social_security",
+      "original_service_id": "SOC-01",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_name": "Sigortalılık ve Hizmet Dökümü",
+      "service_description_tr": "4A, 4B ve 4C kapsamındaki sigortalılık tescil kaydını, çalışma sürelerini ve prim gün sayılarını sorgulama, barkodlu hizmet dökümü belgesi alma ve eksik veya hatalı prim günü bildirimi için düzeltme başvurusu işlemleri."
+    },
+    {
+      "combined_service_id": "SOCIAL_SECURITY::SOC-02",
+      "domain_id": "social_security",
+      "original_service_id": "SOC-02",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_name": "Emeklilik ve Aylık İşlemleri",
+      "service_description_tr": "Yaşlılık ve malullük aylığı bağlanması için tahsis talep belgesi verme, emeklilik başvuru durumunu takip etme ve bağlanan emekli aylığının ödeme ile kesinti detaylarını görüntüleme işlemleri."
+    },
+    {
+      "combined_service_id": "SOCIAL_SECURITY::SOC-03",
+      "domain_id": "social_security",
+      "original_service_id": "SOC-03",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_name": "SGK Prim, Borç ve Ödeme",
+      "service_description_tr": "4B Bağ-Kur prim borcu ve işveren prim tahakkuklarını sorgulama, askerlik veya doğum borçlanması başvurusu yapma, prim borçlarını yapılandırma veya tecil etme ve aylıklardan prim borcu kesintisi işlemleri."
+    },
+    {
+      "combined_service_id": "SOCIAL_SECURITY::SOC-04",
+      "domain_id": "social_security",
+      "original_service_id": "SOC-04",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+      "service_description_tr": "Zorunlu Genel Sağlık Sigortası (GSS) tescil ve prim borcu durumunu sorgulama, hane gelir testi başvurusunda bulunma ve bakmakla yükümlü olunan aile bireyleri için sağlık güvencesi aktivasyon işlemleri."
+    },
+    {
+      "combined_service_id": "SOCIAL_SECURITY::SOC-05",
+      "domain_id": "social_security",
+      "original_service_id": "SOC-05",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+      "service_description_tr": "Vefat eden sigortalının hak sahibi eş, çocuk ve ana-babasına dul veya yetim aylığı bağlanması, hak sahibi kız çocukları için evlenme ödeneği başvurusu, ölüm toptan ödemesi ve hak sahipliği durum değişikliği işlemleri."
+    },
+    {
+      "combined_service_id": "SOCIAL_SECURITY::SOC-06",
+      "domain_id": "social_security",
+      "original_service_id": "SOC-06",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+      "service_description_tr": "Kendi istek ve kusuru dışında işsiz kalanlar için İŞKUR işsizlik ödeneği başvurusu ve ödeme sorgulama, işverenlerce yapılan kısa çalışma ödeneği başvuruları ve aktif işgücü ile mesleki eğitim programları."
+    },
+    {
+      "combined_service_id": "SOCIAL_SECURITY::SOC-07",
+      "domain_id": "social_security",
+      "original_service_id": "SOC-07",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+      "service_description_tr": "Hastalık, analık, iş kazası veya meslek hastalığı nedeniyle alınan istirahat raporlarına bağlı geçici iş göremezlik ödeneği (rapor parası) ile emzirme ve cenaze ödeneği tahakkuk ve ödeme durumu sorgulama işlemleri."
+    },
+    {
+      "combined_service_id": "SOCIAL_SECURITY::SOC-08",
+      "domain_id": "social_security",
+      "original_service_id": "SOC-08",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_name": "Sosyal Yardım ve Gelir Desteği",
+      "service_description_tr": "Aile ve Sosyal Hizmetler Bakanlığı ile ilçe Sosyal Yardımlaşma ve Dayanışma Vakıfları üzerinden sunulan 3294 sayılı Kanun kapsamındaki nakdi ve ayni sosyal yardımlar, hane muhtaçlık değerlendirmesi ve sosyo-ekonomik destek başvuruları."
+    },
+    {
+      "combined_service_id": "SOCIAL_SECURITY::SOC-09",
+      "domain_id": "social_security",
+      "original_service_id": "SOC-09",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+      "service_description_tr": "2022 sayılı Kanun kapsamındaki engelli ve 65 yaş aylığı başvuruları ile ağır engelli veya özel koşul gereksinimli bireyler için evde bakım yardımı ön başvurusu ve bakım desteği takip işlemleri."
+    },
+    {
+      "combined_service_id": "SOCIAL_SECURITY::SOC-10",
+      "domain_id": "social_security",
+      "original_service_id": "SOC-10",
+      "source_catalog_path": "datasets/social_security/social_security_service_catalog.json",
+      "source_catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+      "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+      "service_description_tr": "Bağlı emekli aylığının yatırıldığı banka şubesini değiştirme, şahıs ödemeleri için e-Devlet üzerinden IBAN tanımlama, emeklilik şartını sağlayamayanlar için yaşlılık toptan ödemesi ve prim tavanını aşan kesintilerin iadesi işlemleri."
+    }
+  ]
+}

@@ -1,0 +1,2080 @@
+{
+  "run_id": "20261214T011545Z_0e3784eb",
+  "domain_id": "social_security",
+  "mode": "development_threshold_free",
+  "manifest_status": null,
+  "created_at_utc": "2026-12-14T01:15:56Z",
+  "dataset_path": "datasets\\social_security\\social_security_discovery_dev_10.json",
+  "dataset_sha256": "969e50676660b400f3bdf7bda3bd359b4f7843fecd8aaa4aab44f4c1a4e4d8c0",
+  "catalog_path": "datasets\\social_security\\social_security_service_catalog.json",
+  "catalog_sha256": "82fe4c6f561a72ca1f6a193b75c8d26cbf9d553d12bc31c70689ca5d736921e8",
+  "code_hashes": {
+    "run_embedding_06_social_security.py": "2024b150fd79c9aeb76387362f1a267cc6aeac150fa6387b66aed97c45ffb30a",
+    "run_embedding_03_municipal.py": "6bc248714237073e17cce37b5091b2e2e49231dfc65d072c6214528259f537d6",
+    "run_embedding_02.py": "104e3e203988585311eb9c661984beb6f8ead406ea70ff183aab05c13bdf9698",
+    "baselines.py": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+    "scorer.py": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff"
+  },
+  "model": {
+    "model_id": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "observed_artifact_hashes": {
+      "model.safetensors": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+      "modeling_llama_bidirect.py": "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220",
+      "config.json": "69b86a7dfbe49d439f60830aedb278ad79ea72b6ac55cbc2e946150b01d60e72",
+      "tokenizer.json": "14c464852f93d493f7a0814a28c62f3fecedfcc987ee2e6a3714266fb72cff88",
+      "tokenizer_config.json": "0a89d3694375e95e7b00821f66da927df3f91db35403fcad95942b02b4fd2eba",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    }
+  },
+  "runtime_versions": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.1",
+    "sentence_transformers": "6.3.0",
+    "sklearn": "1.10.0",
+    "scipy": "1.18.1",
+    "gpu_device": "NVIDIA GeForce RTX 5070"
+  },
+  "effective_thresholds": null,
+  "notes": "Social security development run. Insurance status, 5510/3294/4447 entitlement, representation, payment recipient/amount, and Portotify authorization are separate responsibilities.",
+  "rankings": {
+    "lexical": {
+      "SD-01": [
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.230769,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.116505,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.051282,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.044944,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.042553,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.041667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.039604,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.022222,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.019802,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "SD-02": [
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.404255,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.229167,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.217822,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.17094,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.089888,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.076923,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.058252,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.044444,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.019802,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.019608,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-03": [
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.15534,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.115385,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.089888,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.085106,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.083333,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.079208,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.044444,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.039604,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.034188,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "SD-04": [
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.319149,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.275862,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.202247,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.097561,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.083333,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.082474,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.072727,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.048193,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.042553,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "SD-05": [
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.417582,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.125,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.122449,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.121212,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.117647,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.095238,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.089888,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.083333,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.035714,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "SD-06": [
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.024096,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "SD-07": [
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.117647,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.028986,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.02439,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.024096,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "SD-08": [
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.20202,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.163934,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.147368,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.132075,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.06383,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.059406,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.055556,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.036697,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.018868,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.018692,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-09": [
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.057692,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.051948,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.049383,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.045455,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.044944,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.044444,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.024096,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "SD-10": [
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.027027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.026667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "tfidf": {
+      "SD-01": [
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.334095,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.171038,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.093155,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.064892,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.04298,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.031758,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.029912,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.022985,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.022081,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.021787,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-02": [
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.384507,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.169664,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.153735,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.12627,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.108531,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.089923,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.080548,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.06211,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.054808,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.040856,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-03": [
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.239447,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.086646,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.080313,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.055928,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.055829,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.044941,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.042428,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.038112,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.03683,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.02748,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-04": [
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.268822,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.170346,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.078392,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.070237,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.069671,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.041628,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.041409,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.034217,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.030123,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.028635,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-05": [
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.532986,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.062813,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.053863,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.050185,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.04807,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.035908,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.031123,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.028488,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.02358,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.010324,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-06": [
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.319059,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.035351,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.020899,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.020337,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.015217,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.013789,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.013111,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.009215,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.008107,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.003802,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-07": [
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.277001,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.078587,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.062357,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.060607,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.041679,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.034058,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.025615,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.021102,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.015158,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.009455,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-08": [
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.399695,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.245809,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.224881,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.105087,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.084905,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.069954,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.0568,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.053311,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.045868,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.043448,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-09": [
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.086047,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.076019,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.074489,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.067368,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.066621,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.052799,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.037171,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.033575,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.025653,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.019028,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "SD-10": [
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.151709,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.079684,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.075532,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.073366,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.0679,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.066609,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.056562,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.036947,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.034273,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.030653,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "bilge_embedding_1b": {
+      "SD-01": [
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.547908,
+          "status": "matched"
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.389594,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.37491,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.321551,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.293777,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.274961,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.270009,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.25043,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.229781,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.198474,
+          "status": "matched"
+        }
+      ],
+      "SD-02": [
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.558122,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.419886,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.378215,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.359909,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.354235,
+          "status": "matched"
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.30628,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.305626,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.268581,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.255014,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.253052,
+          "status": "matched"
+        }
+      ],
+      "SD-03": [
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.480215,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.371249,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.328165,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.327826,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.319846,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.304678,
+          "status": "matched"
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.265457,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.247675,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.238619,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.227105,
+          "status": "matched"
+        }
+      ],
+      "SD-04": [
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.544492,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.430871,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.345724,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.334679,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.307187,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.302474,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.293225,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.278382,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.268301,
+          "status": "matched"
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.229447,
+          "status": "matched"
+        }
+      ],
+      "SD-05": [
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.599381,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.331091,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.330852,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.322862,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.311547,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.301889,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.283767,
+          "status": "matched"
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.275434,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.267087,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.25843,
+          "status": "matched"
+        }
+      ],
+      "SD-06": [
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.366732,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.262591,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.23741,
+          "status": "matched"
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.237201,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.235605,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.23392,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.183654,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.161583,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.134132,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.094596,
+          "status": "matched"
+        }
+      ],
+      "SD-07": [
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.524972,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.335161,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.315803,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.312378,
+          "status": "matched"
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.257881,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.252015,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.243882,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.226874,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.21593,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.145014,
+          "status": "matched"
+        }
+      ],
+      "SD-08": [
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.522726,
+          "status": "matched"
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.45998,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.45743,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.364515,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.330073,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.283003,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.2207,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.202884,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.177391,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.156802,
+          "status": "matched"
+        }
+      ],
+      "SD-09": [
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.379553,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.290388,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.269708,
+          "status": "matched"
+        },
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.250212,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.248169,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.240189,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.238986,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.212854,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.207435,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.19101,
+          "status": "matched"
+        }
+      ],
+      "SD-10": [
+        {
+          "branch_name": "SGK Prim, Borç ve Ödeme",
+          "score": 0.316455,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+          "score": 0.288315,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emeklilik ve Aylık İşlemleri",
+          "score": 0.271533,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sigortalılık ve Hizmet Dökümü",
+          "score": 0.261126,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+          "score": 0.246549,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Geçici İş Göremezlik ve Rapor Ödemeleri",
+          "score": 0.189569,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Engelli, Yaşlı ve Bakım Destekleri",
+          "score": 0.186894,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+          "score": 0.179614,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Sosyal Yardım ve Gelir Desteği",
+          "score": 0.173505,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşsizlik Ödeneği ve İstihdam Destekleri",
+          "score": 0.123915,
+          "status": "matched"
+        }
+      ]
+    }
+  },
+  "population_scores": {
+    "population_counts": {
+      "normal_in_domain": 8,
+      "insufficient_or_ambiguous": 1,
+      "wrong_institution_or_missing_jurisdiction": 0,
+      "out_of_domain_or_catalog": 1,
+      "urgent_or_sensitive_social_security": 0
+    },
+    "methods": {
+      "lexical": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 1.0,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.5833,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.0991,
+          "expected_top1_count": 8,
+          "expected_top1_accuracy": 1.0,
+          "expected_or_acceptable_top1_count": 8,
+          "expected_or_acceptable_top1_accuracy": 1.0,
+          "top1_failure_case_ids": [],
+          "mrr_at_3_diagnostic": 1.0
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.133
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0446
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.0,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0381
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "SD-09",
+              "top1_branch": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+              "top1_score": 0.057692,
+              "margin_top1_top2": 0.005744,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "SD-10",
+              "top1_branch": "Genel Sağlık Sigortası ve Sağlık Güvencesi",
+              "top1_score": 0.027027,
+              "margin_top1_top2": 0.00036,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      },
+      "tfidf": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 0.875,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.5417,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.2169,
+          "expected_top1_count": 7,
+          "expected_top1_accuracy": 0.875,
+          "expected_or_acceptable_top1_count": 8,
+          "expected_or_acceptable_top1_accuracy": 1.0,
+          "top1_failure_case_ids": [],
+          "mrr_at_3_diagnostic": 1.0
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.2199
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.5,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.2411
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 0.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.0,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1539
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "SD-09",
+              "top1_branch": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+              "top1_score": 0.086047,
+              "margin_top1_top2": 0.010028,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "SD-10",
+              "top1_branch": "SGK Prim, Borç ve Ödeme",
+              "top1_score": 0.151709,
+              "margin_top1_top2": 0.072025,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      },
+      "bilge_embedding_1b": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 1.0,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.5833,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.143,
+          "expected_top1_count": 8,
+          "expected_top1_accuracy": 1.0,
+          "expected_or_acceptable_top1_count": 8,
+          "expected_or_acceptable_top1_accuracy": 1.0,
+          "top1_failure_case_ids": [],
+          "mrr_at_3_diagnostic": 1.0
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1575
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.147
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.0,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0627
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "SD-09",
+              "top1_branch": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+              "top1_score": 0.379553,
+              "margin_top1_top2": 0.089165,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "SD-10",
+              "top1_branch": "SGK Prim, Borç ve Ödeme",
+              "top1_score": 0.316455,
+              "margin_top1_top2": 0.02814,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "embedding_runtime_telemetry": {
+    "model_load_s": 2.3771,
+    "single_query_ms_synced": 108.591,
+    "batch_queries_ms_synced": 27.573,
+    "timing_methodology": "perf_counter_with_torch_cuda_synchronize",
+    "vram_allocated_mb": 2426.8,
+    "vram_reserved_mb": 2484.0
+  }
+}

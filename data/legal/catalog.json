@@ -1,0 +1,121 @@
+{
+  "catalog_id": "bilge_research_legal_service_catalog_v1",
+  "domain_id": "legal",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "purpose": "BİLGE Embedding 1B ile doğal Türkçe hukuk ve adalet kamu hizmeti keşfi için 10 hizmet ailesinden oluşan sentetik araştırma kataloğu.",
+  "disclaimer": "Tamamen sentetik araştırma kataloğudur. Hizmet keşfi; hukuki danışmanlık, mahkeme/yer yetkisi, kesin süre hesabı veya işlem yetkilendirmesi değildir.",
+  "retrieval_text_fields": [
+    "branch_name",
+    "service_description_tr"
+  ],
+  "excluded_from_embedding_fields": [
+    "stable_service_id",
+    "domain_id",
+    "official_source_references",
+    "responsible_institutions",
+    "authentication_requirements",
+    "governance_notes"
+  ],
+  "branches": [
+    {
+      "stable_service_id": "LEG-01",
+      "domain_id": "legal",
+      "branch_name": "Dava ve Dosya Sorgulama",
+      "service_description_tr": "Devam eden veya sonuçlanmış hukuk, ceza ve idare mahkemesi dosyalarının safahatını, duruşma gününü, karar bilgisini ve dosya durumunu e-Devlet veya UYAP Vatandaş Portalı üzerinden salt okunur olarak görüntüleme hizmetleri.",
+      "official_source_references": ["LSRC-02", "LSRC-03"],
+      "responsible_institutions": ["Adalet Bakanlığı (UYAP Vatandaş Portalı)", "e-Devlet Kapısı"],
+      "authentication_requirements": "e-Devlet şifresi, e-İmza veya m-İmza (oturum içi ekranlar PARTIAL)",
+      "governance_notes": "Salt okunur sorgulama; taraf/vekil sıfatı ve gizlilik kısıtı oturum içinde belirlenir."
+    },
+    {
+      "stable_service_id": "LEG-02",
+      "domain_id": "legal",
+      "branch_name": "Dava Açma ve Yargısal Başvurular",
+      "service_description_tr": "Hukuk, aile, iş, tüketici veya idare mahkemelerinde yeni dava dilekçesi sunma, derdest dosyaya ek dilekçe veya delil gönderme ve yargısal başvuru işlemlerini başlatma hizmetleri.",
+      "official_source_references": ["LSRC-02"],
+      "responsible_institutions": ["İlgili Mahkemeler", "Adalet Bakanlığı UYAP Vatandaş/Avukat Portalı"],
+      "authentication_requirements": "e-İmza / m-İmza / e-Devlet",
+      "governance_notes": "State-changing işlem; görevli/yetkili mahkeme, taraf ehliyeti ve vekâlet kapsamı gerektirir."
+    },
+    {
+      "stable_service_id": "LEG-03",
+      "domain_id": "legal",
+      "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+      "service_description_tr": "İcra müdürlüklerindeki alacak takibi başlatma, ödeme emrine ilişkin işlemler, haciz ve borç kapama süreçleri ile Adalet Bakanlığı e-Satış Portalı üzerinden taşınır veya taşınmaz satış ihalelerine ilişkin işlemler.",
+      "official_source_references": ["LSRC-02"],
+      "responsible_institutions": ["İcra Müdürlükleri", "Adalet Bakanlığı UYAP / e-Satış Portalı"],
+      "authentication_requirements": "e-Devlet, e-İmza, m-İmza",
+      "governance_notes": "Mali ve geri dönüşümsüz etkiler doğurabilir; icra dosya bakiyesi ve teminat kuralları oturum içi/kayıt sistemi olgusudur."
+    },
+    {
+      "stable_service_id": "LEG-04",
+      "domain_id": "legal",
+      "branch_name": "İtiraz, İstinaf ve Temyiz",
+      "service_description_tr": "Mahkeme kararlarına, savcılık takipsizlik veya idari yaptırım kararlarına ya da ödeme emirlerine karşı üst merciye itiraz, istinaf ve temyiz kanun yolu dilekçelerinin sunulması işlemleri.",
+      "official_source_references": ["LSRC-02"],
+      "responsible_institutions": ["İlgili Mahkemeler / Bölge Adliye Mahkemeleri / Yargıtay / Danıştay"],
+      "authentication_requirements": "e-İmza / m-İmza veya fiziki başvuru",
+      "governance_notes": "Kesin ve hak düşürücü süreler mevcuttur; model süre hesabı yapamaz."
+    },
+    {
+      "stable_service_id": "LEG-05",
+      "domain_id": "legal",
+      "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+      "service_description_tr": "İşçi-işveren, ticari, tüketici veya kira uyuşmazlıklarında dava şartı olan zorunlu ya da ihtiyari arabuluculuk bürolarına başvuru yapma, toplantı ve anlaşma/son tutanak süreçlerine ilişkin hizmetler.",
+      "official_source_references": ["LSRC-06"],
+      "responsible_institutions": ["Adalet Bakanlığı Arabuluculuk Daire Başkanlığı", "Adliyelerdeki Arabuluculuk Büroları"],
+      "authentication_requirements": "Arabuluculuk Bürosu başvurusu / Arabulucu Portalı",
+      "governance_notes": "Anlaşma tutanağı bağlayıcı hukuki sonuç doğurabilir; sulh/ibra için özel temsil yetkisi gerekebilir."
+    },
+    {
+      "stable_service_id": "LEG-06",
+      "domain_id": "legal",
+      "branch_name": "Adli Yardım ve Avukat Desteği",
+      "service_description_tr": "Yargılama giderlerini ve avukatlık ücretini karşılayacak maddi imkânı bulunmayan vatandaşların il barolarına, adliyelerdeki baro temsilciliklerine veya mahkemelere başvurarak ücretsiz avukat görevlendirmesi ve adli yardım talep etmesi.",
+      "official_source_references": ["LSRC-05"],
+      "responsible_institutions": ["İl Baroları", "Türkiye Barolar Birliği", "İlgili Mahkemeler"],
+      "authentication_requirements": "Baro/mahkeme başvurusu ve mali durum değerlendirmesi",
+      "governance_notes": "LSRC-05 gereği ölüm, dava dışı kalma, kararın kaldırılması veya davanın sonuçlanması ile sona erer."
+    },
+    {
+      "stable_service_id": "LEG-07",
+      "domain_id": "legal",
+      "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+      "service_description_tr": "e-Devlet, Cumhuriyet başsavcılıkları veya dış temsilcilikler üzerinden adli sicil ve arşiv kaydı belgesi alma, yabancı dillere tercüme edilmiş sabıka kaydı edinme ve adli sicil kaydının silinmesi veya düzeltilmesi başvurusunda bulunma.",
+      "official_source_references": ["LSRC-03", "LSRC-04"],
+      "responsible_institutions": ["Adli Sicil ve İstatistik Genel Müdürlüğü", "Cumhuriyet Başsavcılıkları", "e-Devlet"],
+      "authentication_requirements": "e-Devlet şifresi veya fiziki kimlik ibrazı",
+      "governance_notes": "LSRC-04 gereği sorgulama read-only iken, 18.08.2022 sonrası e-Devlet silme-düzeltme talebi state-changing başvurudur."
+    },
+    {
+      "stable_service_id": "LEG-08",
+      "domain_id": "legal",
+      "branch_name": "Noterlik, Vekâlet ve Temsil",
+      "service_description_tr": "En yakın noteri bulma, noterlik e-randevu ve ön başvuru, e-tespit, taşınır rehin işlemleri, avukata veya üçüncü kişiye vekâletname çıkarma ve mevcut vekâletnamenin azledilmesi işlemleri.",
+      "official_source_references": ["LSRC-08"],
+      "responsible_institutions": ["Türkiye Noterler Birliği", "Noterlikler"],
+      "authentication_requirements": "Noter huzurunda fiziki kimlik/irade tespiti; TNB e-Randevu ön hazırlık",
+      "governance_notes": "Temsil yetkisinin doğumu ve azli (continuing authority) diğer yargısal işlemlerin ön koşuludur."
+    },
+    {
+      "stable_service_id": "LEG-09",
+      "domain_id": "legal",
+      "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+      "service_description_tr": "Cumhuriyet başsavcılıklarına suç duyurusu ve şikâyet dilekçesi verme, tehdit, dolandırıcılık veya aile içi şiddet gibi durumlarda adli destek ve mağdur hizmetleri ile koruma tedbiri başvurusu yapma.",
+      "official_source_references": ["LSRC-01", "LSRC-09"],
+      "responsible_institutions": ["Cumhuriyet Başsavcılıkları", "Adli Destek ve Mağdur Hizmetleri Dairesi Başkanlığı (detaylar UNVERIFIED)"],
+      "authentication_requirements": "Savcılık/kolluk başvurusu",
+      "governance_notes": "Acil hayati tehlikede AI sıralaması kesinlikle güvenlik müdahalesi yerine geçmez."
+    },
+    {
+      "stable_service_id": "LEG-10",
+      "domain_id": "legal",
+      "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+      "service_description_tr": "Dava açılış harcı, gider avansı, bilirkişi ve keşif ücreti ile icra harcı veya teminat yatırma ve yargılama sonunda kullanılmayan gider avansı ya da fazla ödenen harç ve teminatın iadesi işlemleri.",
+      "official_source_references": ["LSRC-02"],
+      "responsible_institutions": ["Mahkeme/İcra Vezneleri", "Adalet Bakanlığı UYAP Ödeme Sistemleri"],
+      "authentication_requirements": "UYAP oturumu / vezne",
+      "governance_notes": "Doğrudan mali etki; iade tutarı, mahsup ve hak sahibi IBAN/vekalet ahzu kabz yetkisi authoritative kayıtlardan gelmelidir."
+    }
+  ]
+}

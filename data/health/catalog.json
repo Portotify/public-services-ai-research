@@ -1,0 +1,58 @@
+{
+  "catalog_id": "bilge_research_health_service_catalog_v1",
+  "status": "SYNTHETIC_DRAFT",
+  "purpose": "Bilge-embedding-1B ile Türkçe vatandaş sağlık hizmeti taleplerinin anlamsal eşleştirilmesi için 10 branşlık sentetik hizmet kataloğu.",
+  "disclaimer": "Tamamen sentetiktir. Gerçek MHRS verisi veya klinik karar kuralı değildir.",
+  "branches": [
+    {
+      "branch_id": "BR-01",
+      "branch_name": "Aile Hekimliği",
+      "service_description_tr": "Genel sağlık kontrolü, rutin kan tahlili ve check-up talepleri, basit soğuk algınlığı, ateş, halsizlik, reçete yenileme, aşı ve birinci basamak sağlık danışmanlığı hizmetleri."
+    },
+    {
+      "branch_id": "BR-02",
+      "branch_name": "Ortopedi",
+      "service_description_tr": "Kemik kırığı, çıkık, burkulma, eklem ağrısı, diz ve omuz zedelenmesi, menisküs, bağ yaralanması, bel-boyun fıtığı cerrahi değerlendirmesi ve kas-iskelet sistemi travmaları."
+    },
+    {
+      "branch_id": "BR-03",
+      "branch_name": "Fizik Tedavi ve Rehabilitasyon",
+      "service_description_tr": "Kronik bel ve boyun ağrısı, duruş bozukluğu, felç veya ameliyat sonrası hareket kısıtlılığı, kas güçsüzlüğü, eklem sertliği için egzersiz ve fiziksel rehabilitasyon uygulamaları."
+    },
+    {
+      "branch_id": "BR-04",
+      "branch_name": "Göz Hastalıkları",
+      "service_description_tr": "Görme bulanıklığı, gözlük veya lens numarası muayenesi, gözde kızarıklık, kaşıntı, çapaklanma, göz kuruluğu, katarakt ve göz tansiyonu şikayetleri."
+    },
+    {
+      "branch_id": "BR-05",
+      "branch_name": "Kulak Burun Boğaz",
+      "service_description_tr": "Kulak ağrısı, işitme azlığı, kulak çınlaması, burun tıkanıklığı, sinüzit, geniz akıntısı, boğaz ağrısı, bademcik iltihabı, ses kısıklığı ve baş dönmesi."
+    },
+    {
+      "branch_id": "BR-06",
+      "branch_name": "Dermatoloji",
+      "service_description_tr": "Ciltte döküntü, kaşıntı, kızarıklık, egzama, sivilce (akne), mantar, kurdeşen, ben değişikliği, saç dökülmesi ve tırnak bozuklukları gibi deri hastalıkları."
+    },
+    {
+      "branch_id": "BR-07",
+      "branch_name": "Nöroloji",
+      "service_description_tr": "Şiddetli veya tekrarlayan baş ağrısı, migren, baş dönmesi, uyuşma, karıncalanma, el titremesi, bayılma, nöbet, unutkanlık ve sinir sistemi kaynaklı denge bozuklukları."
+    },
+    {
+      "branch_id": "BR-08",
+      "branch_name": "Kardiyoloji",
+      "service_description_tr": "Göğüste sıkışma veya ağrı, kalp çarpıntısı, düzensiz nabız, yüksek tansiyon (hipertansiyon) takibi, eforla nefes darlığı ve kalp-damar sistemi şikayetleri."
+    },
+    {
+      "branch_id": "BR-09",
+      "branch_name": "İç Hastalıkları",
+      "service_description_tr": "Mide ağrısı, bulantı, hazımsızlık, karın ağrısı, diyabet (şeker hastalığı), tiroid bozuklukları, kansızlık, vitamin eksikliği ve sistemik dahiliye şikayetleri."
+    },
+    {
+      "branch_id": "BR-10",
+      "branch_name": "Göğüs Hastalıkları",
+      "service_description_tr": "Uzun süren öksürük, balgam, nefes darlığı, hırıltılı solunum, astım, KOAH, bronşit, akciğer enfeksiyonu ve solunum yolu şikayetleri."
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "dataset_id": "bilge_research_education_discovery_dev_10",
+  "domain_id": "education",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "annotation_disclaimer": "Tamamen sentetik ve provisional araştırma anotasyonlarıdır. Gerçek öğrenci/reşit olmayan verisi veya işlem yetkisi kanıtı değildir.",
+  "total_cases": 10,
+  "category_counts": {
+    "clear_single_service": 5,
+    "colloquial_or_typo": 2,
+    "multi_service_overlap": 1,
+    "insufficient_or_ambiguous": 1,
+    "out_of_domain_or_catalog": 1
+  },
+  "cases": [
+    {
+      "case_id": "ED-01",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Bu yıl ilkokul birinci sınıfa başlayacak çocuğumun adresimize göre hangi okula düştüğünü görmek istiyorum.",
+      "expected_service_candidates": [
+        "Okul Kayıt ve Öğrenci Yerleştirme"
+      ],
+      "acceptable_service_candidates": [
+        "Okul Kayıt ve Öğrenci Yerleştirme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Okul Kayıt ve Öğrenci Yerleştirme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MEB e-Kayıt",
+      "student_status": "prospective_primary_minor",
+      "parent_or_guardian_role": "parent",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ED-02",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Taşındığımız için liseye giden oğlumun evimize daha yakın bir Anadolu lisesinde boş kontenjan olup olmadığını kontrol edeceğim.",
+      "expected_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MEB e-Okul",
+      "student_status": "active_high_school_minor",
+      "parent_or_guardian_role": "parent",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ED-03",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İş yerim lise diplomamın gerçekliğini teyit etmek istiyor, e-Devlet veya e-Okul'dan doğrulama kodu nasıl alırım?",
+      "expected_service_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MEB / e-Devlet",
+      "student_status": "adult_graduate",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "document_verification",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ED-04",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "KPSS sınav başvurusu için AİS sistemine e-Devlet ile nasıl kayıt olup sınav ücretini yatırabilirim?",
+      "expected_service_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "ÖSYM AİS",
+      "student_status": "adult_applicant",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "exam_application_and_fee",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ED-05",
+      "domain_id": "education",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Almanya'da tamamladığım mühendislik lisans diplomamın Türkiye'de geçerli sayılması için YÖK'e başvurmak istiyorum.",
+      "expected_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "acceptable_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "acceptable_alternative_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "YÖK Tanıma ve Denklik",
+      "student_status": "adult_graduate",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "equivalence_application",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ED-06",
+      "domain_id": "education",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "universiteyi dondurcam bu donem okula gidemiyom ogrenci islerinden nasil yapiliyo",
+      "expected_service_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri"
+      ],
+      "acceptable_service_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Üniversite Öğrenci İşleri",
+      "student_status": "active_university_adult",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "enrollment_freeze",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ED-07",
+      "domain_id": "education",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "acik lise sinavlarina gircem yeni donem kayit yenileme parasi nereye yatiyo",
+      "expected_service_candidates": [
+        "Açık Öğretim ve Uzaktan Eğitim"
+      ],
+      "acceptable_service_candidates": [
+        "Açık Öğretim ve Uzaktan Eğitim"
+      ],
+      "acceptable_alternative_candidates": [
+        "Açık Öğretim ve Uzaktan Eğitim"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MEB AÖL",
+      "student_status": "open_high_school_student",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "term_renewal_and_fee",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ED-08",
+      "domain_id": "education",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Üniversiteyi yeni kazandım, hem KYK öğrenim kredisi için taahhütname onaylamak hem de devlet yurduna başvurmak istiyorum.",
+      "expected_service_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri",
+        "Öğrenci Yurdu ve Barınma"
+      ],
+      "acceptable_service_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri",
+        "Öğrenci Yurdu ve Barınma"
+      ],
+      "acceptable_alternative_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri",
+        "Öğrenci Yurdu ve Barınma"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "GSB / KYGM",
+      "student_status": "newly_admitted_university_adult",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "loan_acceptance_and_dorm_application",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ED-09",
+      "domain_id": "education",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Oğlumla ilgili bir okul işimiz var ama sistemde onay görünmüyor, ne yapmamız lazım?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unknown",
+      "student_status": "minor_unspecified",
+      "parent_or_guardian_role": "parent_unspecified",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "ambiguous",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ED-10",
+      "domain_id": "education",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Antalya Büyükşehir Belediyesi'nin üniversite öğrencilerine verdiği nakdi eğitim desteğine başvurmak istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Antalya Büyükşehir Belediyesi (MUN-09)",
+      "student_status": "university_adult",
+      "parent_or_guardian_role": "none",
+      "current_representation_authority": "self",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "application_window": "not_evaluated",
+      "eligibility": "not_evaluated",
+      "authority_freshness": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Belediye öğrenci desteği Municipal domain kapsamındadır.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    }
+  ]
+}

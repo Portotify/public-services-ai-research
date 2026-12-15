@@ -1,0 +1,100 @@
+{
+ "note": "Local run with synthetic people, orders and payments. No money moved. Taken from the answers and the database of that run.",
+ "run_date_utc": "2026-12-14",
+ "situations": [
+  {
+   "situation": "1-valid-authority",
+   "request_tr": "Kiracı çıktığı için dükkanın su aboneliğini sonlandırıp depozito iadesini almak istiyorum.",
+   "model_top_service": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+   "model_top_score": 0.514784,
+   "acceptance_threshold": 0.45,
+   "proposed_amount_minor": 185000,
+   "currency": "TRY",
+   "authority_limit_minor": 500000,
+   "authority_revoked": false,
+   "permit_decision": "PERMIT_ISSUED",
+   "reason_codes": [],
+   "execution": "REFUNDED_SIMULATED",
+   "execution_reason": null,
+   "permit_uses_in_database": 1,
+   "simulated_refund_minor": 185000,
+   "evidence_file": "evidence/1-valid-authority.json"
+  },
+  {
+   "situation": "2-human-approval-required",
+   "request_tr": "Yaşlılık toptan ödeme iademin banka hesabıma yatırılması için işlem başlatmak istiyorum.",
+   "model_top_service": "Sosyal Güvenlik Ödemeleri, Banka ve İade",
+   "model_top_score": 0.53433,
+   "acceptance_threshold": 0.45,
+   "proposed_amount_minor": 750000,
+   "currency": "TRY",
+   "authority_limit_minor": 1000000,
+   "authority_revoked": false,
+   "permit_decision": "REVIEW_REQUIRED",
+   "reason_codes": [
+    "ABOVE_AUTOMATIC_LIMIT"
+   ],
+   "execution": "REFUSED",
+   "execution_reason": "PERMIT_NOT_CONSUMABLE",
+   "permit_uses_in_database": 0,
+   "simulated_refund_minor": 0,
+   "evidence_file": "evidence/2-human-approval-required.json"
+  },
+  {
+   "situation": "3-insufficient-authority",
+   "request_tr": "Kiracı çıktığı için dükkanın su aboneliğini sonlandırıp depozito iadesini almak istiyorum.",
+   "model_top_service": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+   "model_top_score": 0.514784,
+   "acceptance_threshold": 0.45,
+   "proposed_amount_minor": 200000,
+   "currency": "TRY",
+   "authority_limit_minor": 100000,
+   "authority_revoked": false,
+   "permit_decision": "POLICY_BLOCK",
+   "reason_codes": [
+    "NO_CURRENT_GRANT_FOR_REQUESTER_AMOUNT_AND_CURRENCY"
+   ],
+   "execution": "REFUSED",
+   "execution_reason": "PERMIT_NOT_CONSUMABLE",
+   "permit_uses_in_database": 0,
+   "simulated_refund_minor": 0,
+   "evidence_file": "evidence/3-insufficient-authority.json"
+  },
+  {
+   "situation": "4-authority-revoked-later",
+   "request_tr": "Kiracı çıktığı için dükkanın su aboneliğini sonlandırıp depozito iadesini almak istiyorum.",
+   "model_top_service": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+   "model_top_score": 0.514784,
+   "acceptance_threshold": 0.45,
+   "proposed_amount_minor": 120000,
+   "currency": "TRY",
+   "authority_limit_minor": 500000,
+   "authority_revoked": true,
+   "permit_decision": "PERMIT_ISSUED",
+   "reason_codes": [],
+   "execution": "REFUSED",
+   "execution_reason": "AUTHORITY_NOT_CURRENT",
+   "permit_uses_in_database": 0,
+   "simulated_refund_minor": 0,
+   "evidence_file": "evidence/4-authority-revoked-later.json"
+  },
+  {
+   "situation": "5-uncertain-match",
+   "request_tr": "Oğlumun okul kaydını başka bir okula nakletmek istiyorum.",
+   "model_top_service": "Okul Nakil ve Geçiş İşlemleri",
+   "model_top_score": 0.434671,
+   "acceptance_threshold": 0.45,
+   "proposed_amount_minor": null,
+   "currency": null,
+   "authority_limit_minor": null,
+   "authority_revoked": false,
+   "permit_decision": null,
+   "reason_codes": [],
+   "execution": "NOT_EXECUTED",
+   "execution_reason": "NO_PERMIT",
+   "permit_uses_in_database": 0,
+   "simulated_refund_minor": 0,
+   "evidence_file": null
+  }
+ ]
+}

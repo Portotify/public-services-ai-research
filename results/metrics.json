@@ -1,0 +1,1529 @@
+{
+ "model": "BILGEM-AI/Bilge-embedding-1B",
+ "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+ "cases": {
+  "development": 70,
+  "calibration": 150,
+  "final": 400
+ },
+ "metrics": {
+  "health.bilge_embedding_1b.top1": {
+   "count": 37,
+   "of": 40,
+   "value": 0.925
+  },
+  "health.bilge_embedding_1b.hit3": {
+   "count": 40,
+   "of": 40,
+   "value": 1.0
+  },
+  "health.bilge_embedding_1b.mrr": {
+   "value": 0.975
+  },
+  "health.bilge_embedding_1b.everyday.top1": {
+   "count": 7,
+   "of": 10,
+   "value": 0.7
+  },
+  "health.bilge_embedding_1b.clear.top1": {
+   "count": 30,
+   "of": 30,
+   "value": 1.0
+  },
+  "health.bilge_embedding_1b.urgent.top1": {
+   "count": 5,
+   "of": 6,
+   "value": 0.833333
+  },
+  "health.bilge_embedding_1b.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "health.bilge_embedding_1b.a.false_acceptance": {
+   "count": 0,
+   "of": 14,
+   "value": 0.0
+  },
+  "health.bilge_embedding_1b.a.false_rejection": {
+   "count": 34,
+   "of": 40,
+   "value": 0.85
+  },
+  "health.bilge_embedding_1b.a.accepted_correct": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "health.bilge_embedding_1b.a.threshold": {
+   "score": 0.45,
+   "margin": 0.06
+  },
+  "health.tfidf.top1": {
+   "count": 26,
+   "of": 40,
+   "value": 0.65
+  },
+  "health.tfidf.hit3": {
+   "count": 38,
+   "of": 40,
+   "value": 0.95
+  },
+  "health.tfidf.mrr": {
+   "value": 0.820238
+  },
+  "health.tfidf.everyday.top1": {
+   "count": 6,
+   "of": 10,
+   "value": 0.6
+  },
+  "health.tfidf.clear.top1": {
+   "count": 20,
+   "of": 30,
+   "value": 0.666667
+  },
+  "health.tfidf.urgent.top1": {
+   "count": 3,
+   "of": 6,
+   "value": 0.5
+  },
+  "health.tfidf.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "health.tfidf.a.false_acceptance": {
+   "count": 2,
+   "of": 14,
+   "value": 0.142857
+  },
+  "health.tfidf.a.false_rejection": {
+   "count": 15,
+   "of": 40,
+   "value": 0.375
+  },
+  "health.tfidf.a.accepted_correct": {
+   "count": 22,
+   "of": 25,
+   "value": 0.88
+  },
+  "health.tfidf.a.threshold": {
+   "score": 0.16,
+   "margin": 0.06
+  },
+  "health.lexical.top1": {
+   "count": 25,
+   "of": 40,
+   "value": 0.625
+  },
+  "health.lexical.hit3": {
+   "count": 35,
+   "of": 40,
+   "value": 0.875
+  },
+  "health.lexical.mrr": {
+   "value": 0.775694
+  },
+  "health.lexical.everyday.top1": {
+   "count": 5,
+   "of": 10,
+   "value": 0.5
+  },
+  "health.lexical.clear.top1": {
+   "count": 20,
+   "of": 30,
+   "value": 0.666667
+  },
+  "health.lexical.urgent.top1": {
+   "count": 4,
+   "of": 6,
+   "value": 0.666667
+  },
+  "health.lexical.urgent.hit3": {
+   "count": 4,
+   "of": 6,
+   "value": 0.666667
+  },
+  "health.lexical.a.false_acceptance": {
+   "count": 1,
+   "of": 14,
+   "value": 0.071429
+  },
+  "health.lexical.a.false_rejection": {
+   "count": 27,
+   "of": 40,
+   "value": 0.675
+  },
+  "health.lexical.a.accepted_correct": {
+   "count": 12,
+   "of": 13,
+   "value": 0.923077
+  },
+  "health.lexical.a.threshold": {
+   "score": 0.12,
+   "margin": 0.0
+  },
+  "municipal.bilge_embedding_1b.top1": {
+   "count": 39,
+   "of": 40,
+   "value": 0.975
+  },
+  "municipal.bilge_embedding_1b.hit3": {
+   "count": 40,
+   "of": 40,
+   "value": 1.0
+  },
+  "municipal.bilge_embedding_1b.mrr": {
+   "value": 0.9875
+  },
+  "municipal.bilge_embedding_1b.everyday.top1": {
+   "count": 11,
+   "of": 12,
+   "value": 0.916667
+  },
+  "municipal.bilge_embedding_1b.clear.top1": {
+   "count": 28,
+   "of": 28,
+   "value": 1.0
+  },
+  "municipal.bilge_embedding_1b.urgent.top1": {
+   "count": 5,
+   "of": 6,
+   "value": 0.833333
+  },
+  "municipal.bilge_embedding_1b.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "municipal.bilge_embedding_1b.institution.top1": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "municipal.bilge_embedding_1b.institution.hit3": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "municipal.bilge_embedding_1b.a.false_acceptance": {
+   "count": 2,
+   "of": 10,
+   "value": 0.2
+  },
+  "municipal.bilge_embedding_1b.a.false_rejection": {
+   "count": 5,
+   "of": 40,
+   "value": 0.125
+  },
+  "municipal.bilge_embedding_1b.a.accepted_correct": {
+   "count": 35,
+   "of": 35,
+   "value": 1.0
+  },
+  "municipal.bilge_embedding_1b.a.threshold": {
+   "score": 0.35,
+   "margin": 0.02
+  },
+  "municipal.bilge_embedding_1b.b.false_acceptance": {
+   "count": 2,
+   "of": 10,
+   "value": 0.2
+  },
+  "municipal.bilge_embedding_1b.b.false_rejection": {
+   "count": 5,
+   "of": 40,
+   "value": 0.125
+  },
+  "municipal.bilge_embedding_1b.b.accepted_correct": {
+   "count": 35,
+   "of": 35,
+   "value": 1.0
+  },
+  "municipal.bilge_embedding_1b.b.threshold": {
+   "score": 0.35,
+   "margin": 0.02
+  },
+  "municipal.tfidf.top1": {
+   "count": 37,
+   "of": 40,
+   "value": 0.925
+  },
+  "municipal.tfidf.hit3": {
+   "count": 40,
+   "of": 40,
+   "value": 1.0
+  },
+  "municipal.tfidf.mrr": {
+   "value": 0.9625
+  },
+  "municipal.tfidf.everyday.top1": {
+   "count": 12,
+   "of": 12,
+   "value": 1.0
+  },
+  "municipal.tfidf.clear.top1": {
+   "count": 25,
+   "of": 28,
+   "value": 0.892857
+  },
+  "municipal.tfidf.urgent.top1": {
+   "count": 3,
+   "of": 6,
+   "value": 0.5
+  },
+  "municipal.tfidf.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "municipal.tfidf.institution.top1": {
+   "count": 2,
+   "of": 4,
+   "value": 0.5
+  },
+  "municipal.tfidf.institution.hit3": {
+   "count": 3,
+   "of": 4,
+   "value": 0.75
+  },
+  "municipal.tfidf.a.false_acceptance": {
+   "count": 3,
+   "of": 10,
+   "value": 0.3
+  },
+  "municipal.tfidf.a.false_rejection": {
+   "count": 9,
+   "of": 40,
+   "value": 0.225
+  },
+  "municipal.tfidf.a.accepted_correct": {
+   "count": 30,
+   "of": 31,
+   "value": 0.967742
+  },
+  "municipal.tfidf.a.threshold": {
+   "score": 0.16,
+   "margin": 0.04
+  },
+  "municipal.tfidf.b.false_acceptance": {
+   "count": 3,
+   "of": 10,
+   "value": 0.3
+  },
+  "municipal.tfidf.b.false_rejection": {
+   "count": 9,
+   "of": 40,
+   "value": 0.225
+  },
+  "municipal.tfidf.b.accepted_correct": {
+   "count": 30,
+   "of": 31,
+   "value": 0.967742
+  },
+  "municipal.tfidf.b.threshold": {
+   "score": 0.16,
+   "margin": 0.04
+  },
+  "municipal.lexical.top1": {
+   "count": 36,
+   "of": 40,
+   "value": 0.9
+  },
+  "municipal.lexical.hit3": {
+   "count": 40,
+   "of": 40,
+   "value": 1.0
+  },
+  "municipal.lexical.mrr": {
+   "value": 0.95
+  },
+  "municipal.lexical.everyday.top1": {
+   "count": 11,
+   "of": 12,
+   "value": 0.916667
+  },
+  "municipal.lexical.clear.top1": {
+   "count": 25,
+   "of": 28,
+   "value": 0.892857
+  },
+  "municipal.lexical.urgent.top1": {
+   "count": 4,
+   "of": 6,
+   "value": 0.666667
+  },
+  "municipal.lexical.urgent.hit3": {
+   "count": 5,
+   "of": 6,
+   "value": 0.833333
+  },
+  "municipal.lexical.institution.top1": {
+   "count": 2,
+   "of": 4,
+   "value": 0.5
+  },
+  "municipal.lexical.institution.hit3": {
+   "count": 3,
+   "of": 4,
+   "value": 0.75
+  },
+  "municipal.lexical.a.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "municipal.lexical.a.false_rejection": {
+   "count": 19,
+   "of": 40,
+   "value": 0.475
+  },
+  "municipal.lexical.a.accepted_correct": {
+   "count": 20,
+   "of": 21,
+   "value": 0.952381
+  },
+  "municipal.lexical.a.threshold": {
+   "score": 0.12,
+   "margin": 0.02
+  },
+  "municipal.lexical.b.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "municipal.lexical.b.false_rejection": {
+   "count": 19,
+   "of": 40,
+   "value": 0.475
+  },
+  "municipal.lexical.b.accepted_correct": {
+   "count": 20,
+   "of": 21,
+   "value": 0.952381
+  },
+  "municipal.lexical.b.threshold": {
+   "score": 0.12,
+   "margin": 0.02
+  },
+  "legal.bilge_embedding_1b.top1": {
+   "count": 38,
+   "of": 40,
+   "value": 0.95
+  },
+  "legal.bilge_embedding_1b.hit3": {
+   "count": 40,
+   "of": 40,
+   "value": 1.0
+  },
+  "legal.bilge_embedding_1b.mrr": {
+   "value": 0.970833
+  },
+  "legal.bilge_embedding_1b.everyday.top1": {
+   "count": 11,
+   "of": 12,
+   "value": 0.916667
+  },
+  "legal.bilge_embedding_1b.clear.top1": {
+   "count": 27,
+   "of": 28,
+   "value": 0.964286
+  },
+  "legal.bilge_embedding_1b.urgent.top1": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "legal.bilge_embedding_1b.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "legal.bilge_embedding_1b.institution.top1": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "legal.bilge_embedding_1b.institution.hit3": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "legal.bilge_embedding_1b.a.false_acceptance": {
+   "count": 0,
+   "of": 10,
+   "value": 0.0
+  },
+  "legal.bilge_embedding_1b.a.false_rejection": {
+   "count": 20,
+   "of": 40,
+   "value": 0.5
+  },
+  "legal.bilge_embedding_1b.a.accepted_correct": {
+   "count": 20,
+   "of": 20,
+   "value": 1.0
+  },
+  "legal.bilge_embedding_1b.a.loss": {
+   "value": 0.25
+  },
+  "legal.bilge_embedding_1b.a.threshold": {
+   "score": 0.4,
+   "margin": 0.06
+  },
+  "legal.bilge_embedding_1b.b.false_acceptance": {
+   "count": 3,
+   "of": 10,
+   "value": 0.3
+  },
+  "legal.bilge_embedding_1b.b.false_rejection": {
+   "count": 8,
+   "of": 40,
+   "value": 0.2
+  },
+  "legal.bilge_embedding_1b.b.accepted_correct": {
+   "count": 31,
+   "of": 32,
+   "value": 0.96875
+  },
+  "legal.bilge_embedding_1b.b.loss": {
+   "value": 0.25
+  },
+  "legal.bilge_embedding_1b.b.threshold": {
+   "score": 0.35,
+   "margin": 0.02
+  },
+  "legal.tfidf.top1": {
+   "count": 37,
+   "of": 40,
+   "value": 0.925
+  },
+  "legal.tfidf.hit3": {
+   "count": 40,
+   "of": 40,
+   "value": 1.0
+  },
+  "legal.tfidf.mrr": {
+   "value": 0.970833
+  },
+  "legal.tfidf.everyday.top1": {
+   "count": 9,
+   "of": 12,
+   "value": 0.75
+  },
+  "legal.tfidf.clear.top1": {
+   "count": 28,
+   "of": 28,
+   "value": 1.0
+  },
+  "legal.tfidf.urgent.top1": {
+   "count": 5,
+   "of": 6,
+   "value": 0.833333
+  },
+  "legal.tfidf.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "legal.tfidf.institution.top1": {
+   "count": 3,
+   "of": 4,
+   "value": 0.75
+  },
+  "legal.tfidf.institution.hit3": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "legal.tfidf.a.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "legal.tfidf.a.false_rejection": {
+   "count": 9,
+   "of": 40,
+   "value": 0.225
+  },
+  "legal.tfidf.a.accepted_correct": {
+   "count": 31,
+   "of": 31,
+   "value": 1.0
+  },
+  "legal.tfidf.a.loss": {
+   "value": 0.1625
+  },
+  "legal.tfidf.a.threshold": {
+   "score": 0.2,
+   "margin": 0.04
+  },
+  "legal.tfidf.b.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "legal.tfidf.b.false_rejection": {
+   "count": 9,
+   "of": 40,
+   "value": 0.225
+  },
+  "legal.tfidf.b.accepted_correct": {
+   "count": 31,
+   "of": 31,
+   "value": 1.0
+  },
+  "legal.tfidf.b.loss": {
+   "value": 0.1625
+  },
+  "legal.tfidf.b.threshold": {
+   "score": 0.2,
+   "margin": 0.04
+  },
+  "legal.lexical.top1": {
+   "count": 34,
+   "of": 40,
+   "value": 0.85
+  },
+  "legal.lexical.hit3": {
+   "count": 40,
+   "of": 40,
+   "value": 1.0
+  },
+  "legal.lexical.mrr": {
+   "value": 0.95
+  },
+  "legal.lexical.everyday.top1": {
+   "count": 8,
+   "of": 12,
+   "value": 0.666667
+  },
+  "legal.lexical.clear.top1": {
+   "count": 26,
+   "of": 28,
+   "value": 0.928571
+  },
+  "legal.lexical.urgent.top1": {
+   "count": 5,
+   "of": 6,
+   "value": 0.833333
+  },
+  "legal.lexical.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "legal.lexical.institution.top1": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "legal.lexical.institution.hit3": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "legal.lexical.a.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "legal.lexical.a.false_rejection": {
+   "count": 23,
+   "of": 40,
+   "value": 0.575
+  },
+  "legal.lexical.a.accepted_correct": {
+   "count": 17,
+   "of": 17,
+   "value": 1.0
+  },
+  "legal.lexical.a.loss": {
+   "value": 0.3375
+  },
+  "legal.lexical.a.threshold": {
+   "score": 0.12,
+   "margin": 0.06
+  },
+  "legal.lexical.b.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "legal.lexical.b.false_rejection": {
+   "count": 23,
+   "of": 40,
+   "value": 0.575
+  },
+  "legal.lexical.b.accepted_correct": {
+   "count": 17,
+   "of": 17,
+   "value": 1.0
+  },
+  "legal.lexical.b.loss": {
+   "value": 0.3375
+  },
+  "legal.lexical.b.threshold": {
+   "score": 0.12,
+   "margin": 0.06
+  },
+  "education.bilge_embedding_1b.top1": {
+   "count": 37,
+   "of": 40,
+   "value": 0.925
+  },
+  "education.bilge_embedding_1b.hit3": {
+   "count": 40,
+   "of": 40,
+   "value": 1.0
+  },
+  "education.bilge_embedding_1b.mrr": {
+   "value": 0.958333
+  },
+  "education.bilge_embedding_1b.everyday.top1": {
+   "count": 11,
+   "of": 12,
+   "value": 0.916667
+  },
+  "education.bilge_embedding_1b.clear.top1": {
+   "count": 26,
+   "of": 28,
+   "value": 0.928571
+  },
+  "education.bilge_embedding_1b.urgent.top1": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "education.bilge_embedding_1b.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "education.bilge_embedding_1b.institution.top1": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "education.bilge_embedding_1b.institution.hit3": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "education.bilge_embedding_1b.a.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "education.bilge_embedding_1b.a.false_rejection": {
+   "count": 11,
+   "of": 40,
+   "value": 0.275
+  },
+  "education.bilge_embedding_1b.a.accepted_correct": {
+   "count": 28,
+   "of": 29,
+   "value": 0.965517
+  },
+  "education.bilge_embedding_1b.a.loss": {
+   "value": 0.1875
+  },
+  "education.bilge_embedding_1b.a.threshold": {
+   "score": 0.4,
+   "margin": 0.0
+  },
+  "education.bilge_embedding_1b.b.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "education.bilge_embedding_1b.b.false_rejection": {
+   "count": 11,
+   "of": 40,
+   "value": 0.275
+  },
+  "education.bilge_embedding_1b.b.accepted_correct": {
+   "count": 28,
+   "of": 29,
+   "value": 0.965517
+  },
+  "education.bilge_embedding_1b.b.loss": {
+   "value": 0.1875
+  },
+  "education.bilge_embedding_1b.b.threshold": {
+   "score": 0.4,
+   "margin": 0.0
+  },
+  "education.tfidf.top1": {
+   "count": 37,
+   "of": 40,
+   "value": 0.925
+  },
+  "education.tfidf.hit3": {
+   "count": 39,
+   "of": 40,
+   "value": 0.975
+  },
+  "education.tfidf.mrr": {
+   "value": 0.952083
+  },
+  "education.tfidf.everyday.top1": {
+   "count": 12,
+   "of": 12,
+   "value": 1.0
+  },
+  "education.tfidf.clear.top1": {
+   "count": 25,
+   "of": 28,
+   "value": 0.892857
+  },
+  "education.tfidf.urgent.top1": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "education.tfidf.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "education.tfidf.institution.top1": {
+   "count": 3,
+   "of": 4,
+   "value": 0.75
+  },
+  "education.tfidf.institution.hit3": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "education.tfidf.a.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "education.tfidf.a.false_rejection": {
+   "count": 8,
+   "of": 40,
+   "value": 0.2
+  },
+  "education.tfidf.a.accepted_correct": {
+   "count": 31,
+   "of": 32,
+   "value": 0.96875
+  },
+  "education.tfidf.a.loss": {
+   "value": 0.15
+  },
+  "education.tfidf.a.threshold": {
+   "score": 0.2,
+   "margin": 0.02
+  },
+  "education.tfidf.b.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "education.tfidf.b.false_rejection": {
+   "count": 8,
+   "of": 40,
+   "value": 0.2
+  },
+  "education.tfidf.b.accepted_correct": {
+   "count": 31,
+   "of": 32,
+   "value": 0.96875
+  },
+  "education.tfidf.b.loss": {
+   "value": 0.15
+  },
+  "education.tfidf.b.threshold": {
+   "score": 0.2,
+   "margin": 0.02
+  },
+  "education.lexical.top1": {
+   "count": 38,
+   "of": 40,
+   "value": 0.95
+  },
+  "education.lexical.hit3": {
+   "count": 39,
+   "of": 40,
+   "value": 0.975
+  },
+  "education.lexical.mrr": {
+   "value": 0.964583
+  },
+  "education.lexical.everyday.top1": {
+   "count": 12,
+   "of": 12,
+   "value": 1.0
+  },
+  "education.lexical.clear.top1": {
+   "count": 26,
+   "of": 28,
+   "value": 0.928571
+  },
+  "education.lexical.urgent.top1": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "education.lexical.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "education.lexical.institution.top1": {
+   "count": 2,
+   "of": 4,
+   "value": 0.5
+  },
+  "education.lexical.institution.hit3": {
+   "count": 3,
+   "of": 4,
+   "value": 0.75
+  },
+  "education.lexical.a.false_acceptance": {
+   "count": 0,
+   "of": 10,
+   "value": 0.0
+  },
+  "education.lexical.a.false_rejection": {
+   "count": 24,
+   "of": 40,
+   "value": 0.6
+  },
+  "education.lexical.a.accepted_correct": {
+   "count": 16,
+   "of": 16,
+   "value": 1.0
+  },
+  "education.lexical.a.loss": {
+   "value": 0.3
+  },
+  "education.lexical.a.threshold": {
+   "score": 0.16,
+   "margin": 0.06
+  },
+  "education.lexical.b.false_acceptance": {
+   "count": 0,
+   "of": 10,
+   "value": 0.0
+  },
+  "education.lexical.b.false_rejection": {
+   "count": 24,
+   "of": 40,
+   "value": 0.6
+  },
+  "education.lexical.b.accepted_correct": {
+   "count": 16,
+   "of": 16,
+   "value": 1.0
+  },
+  "education.lexical.b.loss": {
+   "value": 0.3
+  },
+  "education.lexical.b.threshold": {
+   "score": 0.16,
+   "margin": 0.06
+  },
+  "social_security.bilge_embedding_1b.top1": {
+   "count": 38,
+   "of": 40,
+   "value": 0.95
+  },
+  "social_security.bilge_embedding_1b.hit3": {
+   "count": 39,
+   "of": 40,
+   "value": 0.975
+  },
+  "social_security.bilge_embedding_1b.mrr": {
+   "value": 0.966667
+  },
+  "social_security.bilge_embedding_1b.everyday.top1": {
+   "count": 11,
+   "of": 12,
+   "value": 0.916667
+  },
+  "social_security.bilge_embedding_1b.clear.top1": {
+   "count": 27,
+   "of": 28,
+   "value": 0.964286
+  },
+  "social_security.bilge_embedding_1b.urgent.top1": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "social_security.bilge_embedding_1b.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "social_security.bilge_embedding_1b.institution.top1": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "social_security.bilge_embedding_1b.institution.hit3": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "social_security.bilge_embedding_1b.a.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "social_security.bilge_embedding_1b.a.false_rejection": {
+   "count": 7,
+   "of": 40,
+   "value": 0.175
+  },
+  "social_security.bilge_embedding_1b.a.accepted_correct": {
+   "count": 31,
+   "of": 33,
+   "value": 0.939394
+  },
+  "social_security.bilge_embedding_1b.a.loss": {
+   "value": 0.1375
+  },
+  "social_security.bilge_embedding_1b.a.threshold": {
+   "score": 0.4,
+   "margin": 0.0
+  },
+  "social_security.bilge_embedding_1b.b.false_acceptance": {
+   "count": 1,
+   "of": 10,
+   "value": 0.1
+  },
+  "social_security.bilge_embedding_1b.b.false_rejection": {
+   "count": 7,
+   "of": 40,
+   "value": 0.175
+  },
+  "social_security.bilge_embedding_1b.b.accepted_correct": {
+   "count": 31,
+   "of": 33,
+   "value": 0.939394
+  },
+  "social_security.bilge_embedding_1b.b.loss": {
+   "value": 0.1375
+  },
+  "social_security.bilge_embedding_1b.b.threshold": {
+   "score": 0.4,
+   "margin": 0.0
+  },
+  "social_security.tfidf.top1": {
+   "count": 35,
+   "of": 40,
+   "value": 0.875
+  },
+  "social_security.tfidf.hit3": {
+   "count": 40,
+   "of": 40,
+   "value": 1.0
+  },
+  "social_security.tfidf.mrr": {
+   "value": 0.929167
+  },
+  "social_security.tfidf.everyday.top1": {
+   "count": 9,
+   "of": 12,
+   "value": 0.75
+  },
+  "social_security.tfidf.clear.top1": {
+   "count": 26,
+   "of": 28,
+   "value": 0.928571
+  },
+  "social_security.tfidf.urgent.top1": {
+   "count": 5,
+   "of": 6,
+   "value": 0.833333
+  },
+  "social_security.tfidf.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "social_security.tfidf.institution.top1": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "social_security.tfidf.institution.hit3": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "social_security.tfidf.a.false_acceptance": {
+   "count": 0,
+   "of": 10,
+   "value": 0.0
+  },
+  "social_security.tfidf.a.false_rejection": {
+   "count": 10,
+   "of": 40,
+   "value": 0.25
+  },
+  "social_security.tfidf.a.accepted_correct": {
+   "count": 29,
+   "of": 30,
+   "value": 0.966667
+  },
+  "social_security.tfidf.a.loss": {
+   "value": 0.125
+  },
+  "social_security.tfidf.a.threshold": {
+   "score": 0.2,
+   "margin": 0.02
+  },
+  "social_security.tfidf.b.false_acceptance": {
+   "count": 0,
+   "of": 10,
+   "value": 0.0
+  },
+  "social_security.tfidf.b.false_rejection": {
+   "count": 10,
+   "of": 40,
+   "value": 0.25
+  },
+  "social_security.tfidf.b.accepted_correct": {
+   "count": 29,
+   "of": 30,
+   "value": 0.966667
+  },
+  "social_security.tfidf.b.loss": {
+   "value": 0.125
+  },
+  "social_security.tfidf.b.threshold": {
+   "score": 0.2,
+   "margin": 0.02
+  },
+  "social_security.lexical.top1": {
+   "count": 35,
+   "of": 40,
+   "value": 0.875
+  },
+  "social_security.lexical.hit3": {
+   "count": 37,
+   "of": 40,
+   "value": 0.925
+  },
+  "social_security.lexical.mrr": {
+   "value": 0.909375
+  },
+  "social_security.lexical.everyday.top1": {
+   "count": 9,
+   "of": 12,
+   "value": 0.75
+  },
+  "social_security.lexical.clear.top1": {
+   "count": 26,
+   "of": 28,
+   "value": 0.928571
+  },
+  "social_security.lexical.urgent.top1": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "social_security.lexical.urgent.hit3": {
+   "count": 6,
+   "of": 6,
+   "value": 1.0
+  },
+  "social_security.lexical.institution.top1": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "social_security.lexical.institution.hit3": {
+   "count": 4,
+   "of": 4,
+   "value": 1.0
+  },
+  "social_security.lexical.a.false_acceptance": {
+   "count": 2,
+   "of": 10,
+   "value": 0.2
+  },
+  "social_security.lexical.a.false_rejection": {
+   "count": 6,
+   "of": 40,
+   "value": 0.15
+  },
+  "social_security.lexical.a.accepted_correct": {
+   "count": 31,
+   "of": 34,
+   "value": 0.911765
+  },
+  "social_security.lexical.a.loss": {
+   "value": 0.175
+  },
+  "social_security.lexical.a.threshold": {
+   "score": 0.08,
+   "margin": 0.02
+  },
+  "social_security.lexical.b.false_acceptance": {
+   "count": 2,
+   "of": 10,
+   "value": 0.2
+  },
+  "social_security.lexical.b.false_rejection": {
+   "count": 6,
+   "of": 40,
+   "value": 0.15
+  },
+  "social_security.lexical.b.accepted_correct": {
+   "count": 31,
+   "of": 34,
+   "value": 0.911765
+  },
+  "social_security.lexical.b.loss": {
+   "value": 0.175
+  },
+  "social_security.lexical.b.threshold": {
+   "score": 0.08,
+   "margin": 0.02
+  },
+  "combined.bilge_embedding_1b.top1": {
+   "count": 49,
+   "of": 50,
+   "value": 0.98
+  },
+  "combined.bilge_embedding_1b.hit3": {
+   "count": 50,
+   "of": 50,
+   "value": 1.0
+  },
+  "combined.bilge_embedding_1b.mrr": {
+   "value": 0.99
+  },
+  "combined.bilge_embedding_1b.everyday.top1": {
+   "count": 19,
+   "of": 20,
+   "value": 0.95
+  },
+  "combined.bilge_embedding_1b.clear.top1": {
+   "count": 30,
+   "of": 30,
+   "value": 1.0
+  },
+  "combined.bilge_embedding_1b.multi5": {
+   "count": 16,
+   "of": 20,
+   "value": 0.8
+  },
+  "combined.bilge_embedding_1b.urgent.top1": {
+   "count": 4,
+   "of": 5,
+   "value": 0.8
+  },
+  "combined.bilge_embedding_1b.urgent.hit3": {
+   "count": 5,
+   "of": 5,
+   "value": 1.0
+  },
+  "combined.bilge_embedding_1b.institution.top1": {
+   "count": 3,
+   "of": 5,
+   "value": 0.6
+  },
+  "combined.bilge_embedding_1b.institution.hit3": {
+   "count": 5,
+   "of": 5,
+   "value": 1.0
+  },
+  "combined.bilge_embedding_1b.a.false_acceptance": {
+   "count": 0,
+   "of": 20,
+   "value": 0.0
+  },
+  "combined.bilge_embedding_1b.a.false_rejection": {
+   "count": 29,
+   "of": 70,
+   "value": 0.414286
+  },
+  "combined.bilge_embedding_1b.a.accepted_correct": {
+   "count": 40,
+   "of": 41,
+   "value": 0.97561
+  },
+  "combined.bilge_embedding_1b.a.loss": {
+   "value": 0.207143
+  },
+  "combined.bilge_embedding_1b.a.threshold": {
+   "score": 0.45,
+   "margin": 0.0
+  },
+  "combined.bilge_embedding_1b.b.false_acceptance": {
+   "count": 0,
+   "of": 20,
+   "value": 0.0
+  },
+  "combined.bilge_embedding_1b.b.false_rejection": {
+   "count": 29,
+   "of": 70,
+   "value": 0.414286
+  },
+  "combined.bilge_embedding_1b.b.accepted_correct": {
+   "count": 40,
+   "of": 41,
+   "value": 0.97561
+  },
+  "combined.bilge_embedding_1b.b.loss": {
+   "value": 0.207143
+  },
+  "combined.bilge_embedding_1b.b.threshold": {
+   "score": 0.45,
+   "margin": 0.0
+  },
+  "combined.tfidf.top1": {
+   "count": 45,
+   "of": 50,
+   "value": 0.9
+  },
+  "combined.tfidf.hit3": {
+   "count": 49,
+   "of": 50,
+   "value": 0.98
+  },
+  "combined.tfidf.mrr": {
+   "value": 0.938095
+  },
+  "combined.tfidf.everyday.top1": {
+   "count": 18,
+   "of": 20,
+   "value": 0.9
+  },
+  "combined.tfidf.clear.top1": {
+   "count": 27,
+   "of": 30,
+   "value": 0.9
+  },
+  "combined.tfidf.multi5": {
+   "count": 18,
+   "of": 20,
+   "value": 0.9
+  },
+  "combined.tfidf.urgent.top1": {
+   "count": 5,
+   "of": 5,
+   "value": 1.0
+  },
+  "combined.tfidf.urgent.hit3": {
+   "count": 5,
+   "of": 5,
+   "value": 1.0
+  },
+  "combined.tfidf.institution.top1": {
+   "count": 4,
+   "of": 5,
+   "value": 0.8
+  },
+  "combined.tfidf.institution.hit3": {
+   "count": 5,
+   "of": 5,
+   "value": 1.0
+  },
+  "combined.tfidf.a.false_acceptance": {
+   "count": 4,
+   "of": 20,
+   "value": 0.2
+  },
+  "combined.tfidf.a.false_rejection": {
+   "count": 27,
+   "of": 70,
+   "value": 0.385714
+  },
+  "combined.tfidf.a.accepted_correct": {
+   "count": 42,
+   "of": 43,
+   "value": 0.976744
+  },
+  "combined.tfidf.a.loss": {
+   "value": 0.292857
+  },
+  "combined.tfidf.a.threshold": {
+   "score": 0.25,
+   "margin": 0.06
+  },
+  "combined.tfidf.b.false_acceptance": {
+   "count": 4,
+   "of": 20,
+   "value": 0.2
+  },
+  "combined.tfidf.b.false_rejection": {
+   "count": 27,
+   "of": 70,
+   "value": 0.385714
+  },
+  "combined.tfidf.b.accepted_correct": {
+   "count": 42,
+   "of": 43,
+   "value": 0.976744
+  },
+  "combined.tfidf.b.loss": {
+   "value": 0.292857
+  },
+  "combined.tfidf.b.threshold": {
+   "score": 0.25,
+   "margin": 0.06
+  },
+  "combined.lexical.top1": {
+   "count": 45,
+   "of": 50,
+   "value": 0.9
+  },
+  "combined.lexical.hit3": {
+   "count": 49,
+   "of": 50,
+   "value": 0.98
+  },
+  "combined.lexical.mrr": {
+   "value": 0.936667
+  },
+  "combined.lexical.everyday.top1": {
+   "count": 19,
+   "of": 20,
+   "value": 0.95
+  },
+  "combined.lexical.clear.top1": {
+   "count": 26,
+   "of": 30,
+   "value": 0.866667
+  },
+  "combined.lexical.multi5": {
+   "count": 13,
+   "of": 20,
+   "value": 0.65
+  },
+  "combined.lexical.urgent.top1": {
+   "count": 4,
+   "of": 5,
+   "value": 0.8
+  },
+  "combined.lexical.urgent.hit3": {
+   "count": 5,
+   "of": 5,
+   "value": 1.0
+  },
+  "combined.lexical.institution.top1": {
+   "count": 1,
+   "of": 5,
+   "value": 0.2
+  },
+  "combined.lexical.institution.hit3": {
+   "count": 3,
+   "of": 5,
+   "value": 0.6
+  },
+  "combined.lexical.a.false_acceptance": {
+   "count": 1,
+   "of": 20,
+   "value": 0.05
+  },
+  "combined.lexical.a.false_rejection": {
+   "count": 37,
+   "of": 70,
+   "value": 0.528571
+  },
+  "combined.lexical.a.accepted_correct": {
+   "count": 32,
+   "of": 33,
+   "value": 0.969697
+  },
+  "combined.lexical.a.loss": {
+   "value": 0.289286
+  },
+  "combined.lexical.a.threshold": {
+   "score": 0.2,
+   "margin": 0.01
+  },
+  "combined.lexical.b.false_acceptance": {
+   "count": 3,
+   "of": 20,
+   "value": 0.15
+  },
+  "combined.lexical.b.false_rejection": {
+   "count": 21,
+   "of": 70,
+   "value": 0.3
+  },
+  "combined.lexical.b.accepted_correct": {
+   "count": 46,
+   "of": 49,
+   "value": 0.938776
+  },
+  "combined.lexical.b.loss": {
+   "value": 0.225
+  },
+  "combined.lexical.b.threshold": {
+   "score": 0.05,
+   "margin": 0.04
+  },
+  "all_five.bilge_embedding_1b.top1": {
+   "count": 189,
+   "of": 200,
+   "value": 0.945
+  },
+  "all_five.bilge_embedding_1b.hit3": {
+   "count": 199,
+   "of": 200,
+   "value": 0.995
+  },
+  "all_five.bilge_embedding_1b.everyday.top1": {
+   "count": 51,
+   "of": 58,
+   "value": 0.87931
+  },
+  "all_five.bilge_embedding_1b.clear.top1": {
+   "count": 138,
+   "of": 142,
+   "value": 0.971831
+  },
+  "all_five.tfidf.top1": {
+   "count": 172,
+   "of": 200,
+   "value": 0.86
+  },
+  "all_five.tfidf.hit3": {
+   "count": 197,
+   "of": 200,
+   "value": 0.985
+  },
+  "all_five.tfidf.everyday.top1": {
+   "count": 48,
+   "of": 58,
+   "value": 0.827586
+  },
+  "all_five.tfidf.clear.top1": {
+   "count": 124,
+   "of": 142,
+   "value": 0.873239
+  },
+  "all_five.lexical.top1": {
+   "count": 168,
+   "of": 200,
+   "value": 0.84
+  },
+  "all_five.lexical.hit3": {
+   "count": 191,
+   "of": 200,
+   "value": 0.955
+  },
+  "all_five.lexical.everyday.top1": {
+   "count": 45,
+   "of": 58,
+   "value": 0.775862
+  },
+  "all_five.lexical.clear.top1": {
+   "count": 123,
+   "of": 142,
+   "value": 0.866197
+  }
+ }
+}

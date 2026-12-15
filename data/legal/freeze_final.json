@@ -1,0 +1,89 @@
+{
+  "status": "OWNER_APPROVED",
+  "domain_id": "legal",
+  "approved_by": "research owner",
+  "approved_scope": "LEGAL_FINAL_EVALUATION_60",
+  "approved_at_utc": "2026-12-14T00:17:50Z",
+  "note": "PHASE EMBEDDING-04E FINAL EVALUATION GO. Differing BİLGE Policy A/B thresholds are intentional and approved.",
+  "model": {
+    "model_id": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "model_safetensors_sha256": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+    "custom_code_sha256": "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220",
+    "config_sha256": "69b86a7dfbe49d439f60830aedb278ad79ea72b6ac55cbc2e946150b01d60e72"
+  },
+  "acceptance_criteria": {
+    "normal_in_domain_count": 40,
+    "top1_min_count": 30,
+    "hit3_min_count": 36,
+    "baseline_superiority_is_hard_gate": false
+  },
+  "artifacts": [
+    {
+      "name": "catalog",
+      "path": "datasets/legal/legal_service_catalog.json",
+      "sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+      "byte_length": 8587
+    },
+    {
+      "name": "eval_60",
+      "path": "datasets/legal/legal_discovery_eval_60.draft.json",
+      "sha256": "43002f6821c9ea38433f35904529a76635f255133ab8d948765d3ff0c850e794",
+      "byte_length": 78664
+    },
+    {
+      "name": "calibration_evidence",
+      "path": "evidence/embedding_runs/health_discovery_legal_calibration_20261214T001454Z_4babe39d.json",
+      "sha256": "3e0f7f7873447eec3ff32844c00ea5fec5f78a85ba381d4ebcdb40d8de458ed4",
+      "byte_length": 201497
+    },
+    {
+      "name": "calibration_config_policy_a",
+      "path": "datasets/legal/LEGAL_CALIBRATION_CONFIG_POLICY_A.owner_approved.json",
+      "sha256": "e57c465d819ed63617f1c741b946a894386f5af8540e27078c0fb53551f23c83",
+      "byte_length": 1002
+    },
+    {
+      "name": "calibration_config_policy_b",
+      "path": "datasets/legal/LEGAL_CALIBRATION_CONFIG_POLICY_B.owner_approved.json",
+      "sha256": "903e81e786bb8f4fc10324affac4fa3737519e9c9f42ccdef9a883d0b0ff2992",
+      "byte_length": 999
+    },
+    {
+      "name": "legal_runner",
+      "path": "src/embedding_eval/run_embedding_04_legal.py",
+      "sha256": "c3d6fafd295bb7ba928bd7cce71ace3e298af38665ee4e062810e577fb59437a",
+      "byte_length": 19580
+    },
+    {
+      "name": "shared_calibration_logic",
+      "path": "src/embedding_eval/municipal_calibration.py",
+      "sha256": "03bed7c63c601ed5543b66f617c8370fa51bf090c3858d4a462fc7fd29cb09da",
+      "byte_length": 8209
+    },
+    {
+      "name": "shared_municipal_helpers",
+      "path": "src/embedding_eval/run_embedding_03_municipal.py",
+      "sha256": "6bc248714237073e17cce37b5091b2e2e49231dfc65d072c6214528259f537d6",
+      "byte_length": 23832
+    },
+    {
+      "name": "shared_runner_base",
+      "path": "src/embedding_eval/run_embedding_02.py",
+      "sha256": "104e3e203988585311eb9c661984beb6f8ead406ea70ff183aab05c13bdf9698",
+      "byte_length": 17005
+    },
+    {
+      "name": "shared_baselines",
+      "path": "src/embedding_eval/baselines.py",
+      "sha256": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+      "byte_length": 4025
+    },
+    {
+      "name": "shared_scorer",
+      "path": "src/embedding_eval/scorer.py",
+      "sha256": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff",
+      "byte_length": 6439
+    }
+  ]
+}

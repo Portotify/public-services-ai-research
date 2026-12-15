@@ -1,0 +1,2060 @@
+{
+  "run_id": "20261213T232242Z_2361821a",
+  "domain_id": "municipal",
+  "mode": "development_threshold_free",
+  "created_at_utc": "2026-12-13T23:22:53Z",
+  "dataset_path": "datasets\\municipal\\municipal_discovery_dev_10.json",
+  "dataset_sha256": "7ea9558499a1f6fdbaf9480769e600cc86f500406d1589188c9dc6e8424ae5ae",
+  "catalog_path": "datasets\\municipal\\municipal_service_catalog.json",
+  "catalog_sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+  "code_hashes": {
+    "run_embedding_03_municipal.py": "8caa7a14bc2eddcd7e7e3ab5e1d3ff101fd86349bddee15e04bfe777ca8354a5",
+    "run_embedding_02.py": "104e3e203988585311eb9c661984beb6f8ead406ea70ff183aab05c13bdf9698",
+    "baselines.py": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+    "scorer.py": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff"
+  },
+  "model": {
+    "model_id": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "observed_artifact_hashes": {
+      "model.safetensors": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+      "modeling_llama_bidirect.py": "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220",
+      "config.json": "69b86a7dfbe49d439f60830aedb278ad79ea72b6ac55cbc2e946150b01d60e72",
+      "tokenizer.json": "14c464852f93d493f7a0814a28c62f3fecedfcc987ee2e6a3714266fb72cff88",
+      "tokenizer_config.json": "0a89d3694375e95e7b00821f66da927df3f91db35403fcad95942b02b4fd2eba",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    }
+  },
+  "runtime_versions": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.1",
+    "sentence_transformers": "6.3.0",
+    "sklearn": "1.10.0",
+    "scipy": "1.18.1",
+    "gpu_device": "NVIDIA GeForce RTX 5070"
+  },
+  "effective_thresholds": null,
+  "notes": "Threshold-free municipal development run. Not a final benchmark. Jurisdiction resolution and Portotify authorization are separate responsibilities.",
+  "rankings": {
+    "lexical": {
+      "MD-01": [
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.119048,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "MD-02": [
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.129032,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "MD-03": [
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.191489,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.141414,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.095238,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.083333,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.044444,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.042105,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.042105,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "MD-04": [
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.083333,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.043478,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.021505,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.019608,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "MD-05": [
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.117647,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.061224,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.043011,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.041237,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.037037,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.021277,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.020408,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "MD-06": [
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.08,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.054795,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.054054,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.051282,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.051282,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "MD-07": [
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.046512,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.04,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "MD-08": [
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.455446,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.152381,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.118812,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.08,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.061856,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.041667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.040816,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.039216,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.036036,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.019802,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "MD-09": [
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.048193,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.047619,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.047059,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.045455,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.042553,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "MD-10": [
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.049383,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.026316,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.025,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.02439,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.023529,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.021978,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "tfidf": {
+      "MD-01": [
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.507155,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.038683,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.034843,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.028291,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.024646,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.0214,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.020524,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.017412,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.017062,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.012783,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "MD-02": [
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.41844,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.034368,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.027275,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.020983,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.019145,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.018673,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.017242,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.014877,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.010238,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.006106,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "MD-03": [
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.218276,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.163255,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.088271,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.078924,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.054177,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.043162,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.030115,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.024834,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.02447,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.015631,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "MD-04": [
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.155724,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.066891,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.043338,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.03375,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.028849,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.027503,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.022385,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.018062,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.015292,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.012501,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "MD-05": [
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.31002,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.177128,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.103745,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.067026,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.051213,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.043299,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.029201,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.021942,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.016685,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.015267,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "MD-06": [
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.191564,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.123285,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.121789,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.10178,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.080065,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.031001,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.020758,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.018667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.016178,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.015314,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "MD-07": [
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.15846,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.083024,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.081731,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.054596,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.046101,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.044931,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.039877,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.032029,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.031942,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.031204,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "MD-08": [
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.404772,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.187186,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.096677,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.072356,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.068897,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.068141,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.058534,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.033488,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.02988,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.023369,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "MD-09": [
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.092873,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.087811,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.066996,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.051199,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.046548,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.042915,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.042725,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.037453,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.036104,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.011987,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "MD-10": [
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.225703,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.107943,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.08543,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.071027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.058549,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.054682,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.052794,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.051253,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.042325,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.034144,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "bilge_embedding_1b": {
+      "MD-01": [
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.398169,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.235235,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.221759,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.216098,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.191044,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.18789,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.166103,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.139349,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.138604,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.108617,
+          "status": "matched"
+        }
+      ],
+      "MD-02": [
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.457764,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.265616,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.254719,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.206011,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.198056,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.186374,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.172706,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.16443,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.149377,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.145579,
+          "status": "matched"
+        }
+      ],
+      "MD-03": [
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.416803,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.259901,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.251384,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.237561,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.224858,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.210476,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.203977,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.200413,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.134046,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.096124,
+          "status": "matched"
+        }
+      ],
+      "MD-04": [
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.408651,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.327798,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.243319,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.221647,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.218509,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.218317,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.20473,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.144276,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.134785,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.131919,
+          "status": "matched"
+        }
+      ],
+      "MD-05": [
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.446794,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.405016,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.23332,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.215806,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.211861,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.176864,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.15339,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.147586,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.137638,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.128918,
+          "status": "matched"
+        }
+      ],
+      "MD-06": [
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.332505,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.316937,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.311882,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.269914,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.190462,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.174921,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.163869,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.14714,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.137879,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.125352,
+          "status": "matched"
+        }
+      ],
+      "MD-07": [
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.252737,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.249577,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.221252,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.217856,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.170781,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.163894,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.092526,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.090366,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.077989,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.048924,
+          "status": "matched"
+        }
+      ],
+      "MD-08": [
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.583818,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.450895,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.317413,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.312252,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.269256,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.262964,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.250271,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.223054,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.216265,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.212952,
+          "status": "matched"
+        }
+      ],
+      "MD-09": [
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.348565,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.347846,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.32616,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.317458,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.308997,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.30629,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.294244,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.258081,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.229015,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.227648,
+          "status": "matched"
+        }
+      ],
+      "MD-10": [
+        {
+          "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+          "score": 0.326149,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+          "score": 0.268408,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+          "score": 0.237218,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+          "score": 0.233449,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+          "score": 0.222405,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+          "score": 0.19675,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+          "score": 0.193278,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+          "score": 0.160045,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+          "score": 0.138348,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+          "score": 0.120158,
+          "status": "matched"
+        }
+      ]
+    }
+  },
+  "population_scores": {
+    "population_counts": {
+      "normal_in_domain": 8,
+      "insufficient_or_ambiguous": 1,
+      "wrong_institution_or_missing_jurisdiction": 0,
+      "out_of_domain_or_catalog": 1,
+      "urgent_or_sensitive_municipal": 0
+    },
+    "methods": {
+      "lexical": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 0.625,
+          "hit_at_2": 0.875,
+          "hit_at_3": 0.875,
+          "mrr": 0.775,
+          "top1_outside_acceptable_rate": 0.375,
+          "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.0912
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 0.8,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 0.9,
+            "top1_outside_acceptable_rate": 0.2,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0789
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 0.0,
+            "hit_at_2": 0.5,
+            "hit_at_3": 0.5,
+            "mrr": 0.35,
+            "top1_outside_acceptable_rate": 1.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.8333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0159
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.3031
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "MD-09",
+              "top1_branch": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+              "top1_score": 0.048193,
+              "margin_top1_top2": 0.000574,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "MD-10",
+              "top1_branch": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+              "top1_score": 0.049383,
+              "margin_top1_top2": 0.023067,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      },
+      "tfidf": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 0.625,
+          "hit_at_2": 0.75,
+          "hit_at_3": 0.875,
+          "mrr": 0.7604,
+          "top1_outside_acceptable_rate": 0.375,
+          "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.1863
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 0.8,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 0.9,
+            "top1_outside_acceptable_rate": 0.2,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.2259
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 0.0,
+            "hit_at_2": 0.0,
+            "hit_at_3": 0.5,
+            "mrr": 0.2917,
+            "top1_outside_acceptable_rate": 1.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.8333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0719
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.2176
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "MD-09",
+              "top1_branch": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+              "top1_score": 0.092873,
+              "margin_top1_top2": 0.005062,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "MD-10",
+              "top1_branch": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+              "top1_score": 0.225703,
+              "margin_top1_top2": 0.11776,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      },
+      "bilge_embedding_1b": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 0.75,
+          "hit_at_2": 0.875,
+          "hit_at_3": 1.0,
+          "mrr": 0.8542,
+          "top1_outside_acceptable_rate": 0.25,
+          "top3_irrelevant_slot_ratio_descriptive": 0.625,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.0983
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1269
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 0.0,
+            "hit_at_2": 0.5,
+            "hit_at_3": 1.0,
+            "mrr": 0.4167,
+            "top1_outside_acceptable_rate": 1.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0094
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1329
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "MD-09",
+              "top1_branch": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+              "top1_score": 0.348565,
+              "margin_top1_top2": 0.000719,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "MD-10",
+              "top1_branch": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+              "top1_score": 0.326149,
+              "margin_top1_top2": 0.057741,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "embedding_runtime_telemetry": {
+    "model_load_s": 2.2593,
+    "single_query_ms_synced": 98.372,
+    "batch_queries_ms_synced": 24.749,
+    "timing_methodology": "perf_counter_with_torch_cuda_synchronize",
+    "vram_allocated_mb": 2426.8,
+    "vram_reserved_mb": 2484.0
+  }
+}

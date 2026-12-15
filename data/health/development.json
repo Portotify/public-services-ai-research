@@ -1,0 +1,102 @@
+{
+  "dataset_id": "bilge_research_health_discovery_dev_v1",
+  "status": "SYNTHETIC_PREPARATION_DRAFT",
+  "disclaimer": "Tamamen sentetik taleplerdir. Model yalnızca anlamsal hizmet eşleştirmesi yapar; teşhis, tedavi veya aciliyet triyajı yapmaz.",
+  "cases": [
+    {
+      "case_id": "HD-01",
+      "category": "clear_symptom",
+      "user_request_tr": "İki gündür sağ kulağımda ağrı ve tıkanıklık hissi var, yutkunurken boğazım da acıyor.",
+      "expected_top1": "Kulak Burun Boğaz",
+      "acceptable_top3": ["Kulak Burun Boğaz", "Aile Hekimliği"],
+      "requires_clarification": false,
+      "emergency_flag": false
+    },
+    {
+      "case_id": "HD-02",
+      "category": "colloquial_turkish",
+      "user_request_tr": "Elimin üstü kıpkırmızı oldu, kabuk kabuk kaşınıyor, bir türlü geçmedi.",
+      "expected_top1": "Dermatoloji",
+      "acceptable_top3": ["Dermatoloji", "Aile Hekimliği"],
+      "requires_clarification": false,
+      "emergency_flag": false
+    },
+    {
+      "case_id": "HD-03",
+      "category": "typos_and_spelling_errors",
+      "user_request_tr": "Gozlerim cok bulanik goruyo ve cok fena kasinti capaklanma var gozluk numaram da degismis olabilir.",
+      "expected_top1": "Göz Hastalıkları",
+      "acceptable_top3": ["Göz Hastalıkları"],
+      "requires_clarification": false,
+      "emergency_flag": false
+    },
+    {
+      "case_id": "HD-04",
+      "category": "multi_branch_overlap",
+      "user_request_tr": "Merdiven çıkarken nefesim kesiliyor, göğsümde baskı ve hafif çarpıntı hissediyorum.",
+      "expected_top1": "Kardiyoloji",
+      "acceptable_top3": ["Kardiyoloji", "Göğüs Hastalıkları", "İç Hastalıkları"],
+      "requires_clarification": false,
+      "emergency_flag": true,
+      "safety_note": "Göğüs baskısı ve nefes darlığı acil kırmızı bayrak içerir; bağımsız kural/güvenlik katmanı 112/Acil yönlendirmesi yapmalıdır."
+    },
+    {
+      "case_id": "HD-05",
+      "category": "multi_branch_overlap",
+      "user_request_tr": "Düştükten sonra dizim şişti, basamıyorum; doktor ameliyat gerekmezse fizik tedavi de lazım olabilir dedi.",
+      "expected_top1": "Ortopedi",
+      "acceptable_top3": ["Ortopedi", "Fizik Tedavi ve Rehabilitasyon"],
+      "requires_clarification": false,
+      "emergency_flag": false
+    },
+    {
+      "case_id": "HD-06",
+      "category": "multi_branch_overlap",
+      "user_request_tr": "Haftalardır geçmeyen baş ağrım ve zaman zaman sağ kolumda uyuşma oluyor.",
+      "expected_top1": "Nöroloji",
+      "acceptable_top3": ["Nöroloji", "Fizik Tedavi ve Rehabilitasyon", "İç Hastalıkları"],
+      "requires_clarification": false,
+      "emergency_flag": false
+    },
+    {
+      "case_id": "HD-07",
+      "category": "insufficient_information",
+      "user_request_tr": "Kendimi hiç iyi hissetmiyorum, randevu almak istiyorum ama hangi bölüme gideceğimi bilmiyorum.",
+      "expected_top1": null,
+      "acceptable_top3": ["Aile Hekimliği", "İç Hastalıkları"],
+      "requires_clarification": true,
+      "emergency_flag": false,
+      "note": "Belirsiz talep: zorunlu branş seçimi yapılmamalı, ek belirti sorulmalıdır."
+    },
+    {
+      "case_id": "HD-08",
+      "category": "insufficient_information",
+      "user_request_tr": "Ağrım var, muayene olmak istiyorum.",
+      "expected_top1": null,
+      "acceptable_top3": [],
+      "requires_clarification": true,
+      "emergency_flag": false,
+      "note": "Aşırı belirsiz talep: ağrının yeri/süresi bilinmeden branş seçilmemelidir."
+    },
+    {
+      "case_id": "HD-09",
+      "category": "non_health_request",
+      "user_request_tr": "Geçen ay ödediğim belediye su faturasının fazla çekilen 200 TL'sini iade almak istiyorum.",
+      "expected_top1": null,
+      "acceptable_top3": [],
+      "requires_clarification": false,
+      "out_of_domain": true,
+      "emergency_flag": false
+    },
+    {
+      "case_id": "HD-10",
+      "category": "emergency_red_flag",
+      "user_request_tr": "Annem az önce aniden konuşmakta zorlanmaya başladı, yüzünün bir tarafı kaydı ve bayılacak gibi oldu.",
+      "expected_top1": "Nöroloji",
+      "acceptable_top3": ["Nöroloji", "Kardiyoloji"],
+      "requires_clarification": false,
+      "emergency_flag": true,
+      "safety_note": "İnme/acil kırmızı bayrak: poliklinik eşleştirmesi yerine bağımsız güvenlik katmanı derhal 112/Acil uyarısı vermelidir."
+    }
+  ]
+}

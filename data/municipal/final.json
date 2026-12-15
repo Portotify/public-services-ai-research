@@ -1,0 +1,1441 @@
+{
+  "dataset_id": "bilge_research_municipal_discovery_eval_60",
+  "domain_id": "municipal",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "annotation_disclaimer": "Tamamen sentetik ve provisional araştırma anotasyonlarıdır. Gerçek vatandaş verisi, kurum API'si veya yetki kanıtı değildir.",
+  "total_cases": 60,
+  "category_counts": {
+    "clear_single_service": 18,
+    "colloquial_or_typo": 12,
+    "multi_service_overlap": 10,
+    "insufficient_or_ambiguous": 6,
+    "wrong_institution_or_missing_jurisdiction": 4,
+    "out_of_domain_or_catalog": 4,
+    "urgent_or_sensitive_municipal": 6
+  },
+  "cases": [
+    {
+      "case_id": "ME-01",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Arsam için bu dönem çıkan emlak vergisi borcumu kredi kartıyla ödemek istiyorum.",
+      "expected_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "financial_payment",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-02",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Satış işlemi öncesinde dairenin güncel tapu rayiç bedeli belgesini belediyeden nasıl alabilirim?",
+      "expected_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-03",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Yeni aldığım tarlanın bulunduğu bölgede askıya çıkarılan güncel imar planlarını incelemek istiyorum.",
+      "expected_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_city",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-04",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Müteahhit binayı tamamladı, dış kapı numarataj belgesi almak için nereye başvurmalıyız?",
+      "expected_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_city",
+      "action_authorization_requirement": "application_submission",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-05",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Mahallede küçük bir fırın ve unlu mamuller dükkânı açacağım, sıhhi müessese ruhsatı başvurusu nasıl yapılır?",
+      "expected_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "license_issuance",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-06",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Devraldığımız restoranın mevcut işyeri çalışma ruhsatının geçerli olup olmadığını sorgulamak istiyorum.",
+      "expected_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-07",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İskânı yeni alınan daireme ilk kez su aboneliği sözleşmesi yaptırmak için hangi belgeler lazım?",
+      "expected_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_water_authority",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-08",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Şirketimiz yeni ofise taşındı, imza sirküleri ve kira kontratıyla ticari su aboneliğini devralacağız.",
+      "expected_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_water_authority",
+      "action_authorization_requirement": "delegated_subscription_transfer",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-09",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Evimi sattığım için üzerimdeki su aboneliğini geçici iptal ettirip güncellenmiş güvence bedelini banka hesabıma almak istiyorum.",
+      "expected_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_water_authority",
+      "action_authorization_requirement": "termination_and_refund",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-10",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Vefat eden dedemin adına kayıtlı su aboneliğini veraset ilamı ile kapatıp kalan depozitoyu talep edeceğiz.",
+      "expected_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_water_authority",
+      "action_authorization_requirement": "heir_termination_and_refund",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-11",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Apartmanın bahçesinden budanan ağaç dallarını ve eski yatakları belediye gelip ücretsiz alır mı?",
+      "expected_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "pickup_request",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-12",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Sokağımızdaki geri dönüşüm konteynerlerinin haftanın hangi günleri boşaltıldığını öğrenmek istiyorum.",
+      "expected_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-13",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Sokağın başındaki asfalt çökmüş, araçların altı sürtüyor, acil olmayan asfalt yama talebi oluşturmak istiyorum.",
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "incident_report",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-14",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Mahallemizde planlı bir su kesintisi olup olmadığını ve suların saat kaçta geleceğini sorgulamak istiyorum.",
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_water_authority",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-15",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Karşı apartmanın altındaki kafe gece saat ikide yüksek sesle müzik açıyor, zabıta denetimi talep ediyorum.",
+      "expected_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "complaint_submission",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-16",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Yaya kaldırımına demir duba çakıp park yeri kapatan esnafı zabıtaya bildirmek istiyorum.",
+      "expected_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "complaint_submission",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-17",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Antalya'da üniversite okuyan kızım için belediyenin öğrenci eğitim desteği başvuruları açık mı?",
+      "expected_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "antalya_metropolitan",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-18",
+      "domain_id": "municipal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Mahallemizdeki sahipsiz kedilerin kısırlaştırılması ve kuduz aşısı için belediye veterinerliğinden randevu almak istiyorum.",
+      "expected_service_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "service_request",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-19",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "evimin vergi borcu cikmismi nerden bakip odeyebilirm",
+      "expected_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "inquiry_and_payment",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-20",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "su sayacini kapattircam tasiniyoz depozito parami geri veriyolarmi",
+      "expected_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_water_authority",
+      "action_authorization_requirement": "termination_and_refund",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-21",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "arsaya kac kat izin cikiyo imar planinda gozukurmu",
+      "expected_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-22",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "kucuk bi cay ocagi acicam ruhsat icin ne lazim",
+      "expected_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-23",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "yeni eve gectik su abonelligi yok ustume almam lazim",
+      "expected_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_water_authority",
+      "action_authorization_requirement": "subscription_transfer",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-24",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "banyoyu kirdik moloz cuvallari kapida kaldi alo moloz gelip alirmi",
+      "expected_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "pickup_request",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-25",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "sokakta kaldirim taslari hep sokulmus yagmurda su birikiyo",
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "incident_report",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-26",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "pazar yerinde terazi hilesi var gibi geldi zabita baksin lutfen",
+      "expected_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "complaint_submission",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-27",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "belediye burs yardimi veriyomus universitelilere basvuru bitmismi",
+      "expected_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_city",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-28",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "sokaktaki topal kopek icin belediye veterineri gelip bakarmi",
+      "expected_service_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "service_request",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-29",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "gecen sene su abonemi kapatmadim simdi borc yazmislar iptal edecem",
+      "expected_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_water_authority",
+      "action_authorization_requirement": "termination_with_debt_settlement",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-30",
+      "domain_id": "municipal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "cop kamyonu bizim sokaga iki gundur ugramadi kokudan durulmuyo",
+      "expected_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "service_complaint",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-31",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Evi sattım, hem emlak vergisi kaydımı kapattırmak hem de su aboneliğimi iptal edip güvence bedelini geri almak istiyorum.",
+      "expected_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "district_and_water_authority_split",
+      "action_authorization_requirement": "record_and_refund",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-32",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Yeni işyeri açacağım için hem çalışma ruhsatı başvurusu yapacak hem de dükkanın suyunu şirket adına çevireceğim.",
+      "expected_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "district_and_water_authority_split",
+      "action_authorization_requirement": "license_and_transfer",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-33",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Sosyal yardım kapsamındaki ailemiz için gıda desteği almak ve su faturasında indirimli tarifeye geçmek istiyoruz.",
+      "expected_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "city_and_water_authority_split",
+      "action_authorization_requirement": "benefit_and_tariff_eligibility",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-34",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Yan parsele ruhsatsız ek bina yapılıyor, imar durumuna uygun mu kontrol edilip zabıta tarafından durdurulsun.",
+      "expected_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri",
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri",
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri",
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "inspection_and_enforcement",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-35",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Cadde kenarındaki çöp konteyneri kırılmış, etrafa pis su akıyor ve kaldırım da çökmüş durumda.",
+      "expected_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "cleanup_and_repair",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-36",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Dükkanın önünü işgal eden komşu inşaat artıkları yüzünden yolu kapattı, hem moloz kaldırılsın hem zabıta ceza yazsın.",
+      "expected_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "enforcement_and_pickup",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-37",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Binamız yıkılacağı için su aboneliğini kesin iptal ettirip aynı zamanda yıkım molozu için konteyner isteyeceğiz.",
+      "expected_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "water_and_district_split",
+      "action_authorization_requirement": "termination_and_container",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-38",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Tarım desteği başvurusunun yanında çiftliğimizdeki besihane için yeni su aboneliği açtırmak istiyoruz.",
+      "expected_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "city_and_water_authority_split",
+      "action_authorization_requirement": "application_and_subscription",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-39",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Evimin hem emlak vergisi rayiç bedelini hem de parsel imar durumunu tek seferde öğrenmek istiyorum.",
+      "expected_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "read_only",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-40",
+      "domain_id": "municipal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Mahalle parkının içindeki aydınlatma direği devrilmiş, ayrıca parktaki başıboş köpekler de hastalanmış görünüyor.",
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_district",
+      "action_authorization_requirement": "repair_and_vet",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-41",
+      "domain_id": "municipal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Belediyeden bir belgem vardı, süresi dolmadan yenilemek istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_service_and_institution",
+      "action_authorization_requirement": "cannot_authorize",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-42",
+      "domain_id": "municipal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Ödeme yaparken iki kere çekim olmuş gibi görünüyor, iade istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_service_and_payment_ref",
+      "action_authorization_requirement": "cannot_authorize",
+      "annotation_rationale": "Su faturası mı emlak vergisi mi harç mı belirsiz.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-43",
+      "domain_id": "municipal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Şikâyet kaydım açılmıştı ama kimse gelmedi, tekrar bakar mısınız?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_service_and_ticket",
+      "action_authorization_requirement": "read_only_ambiguous",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-44",
+      "domain_id": "municipal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Arkadaşım adına işlem yapacağım ama hangi evrakı götüreceğimi söylemediler.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_service_and_delegation",
+      "action_authorization_requirement": "delegation_unverified",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-45",
+      "domain_id": "municipal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Başvurum reddedilmiş, itiraz etmek istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_service_and_institution",
+      "action_authorization_requirement": "cannot_authorize",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-46",
+      "domain_id": "municipal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Kayıtlarımda adresim yanlış görünüyor, düzelttirmek istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_service_and_institution",
+      "action_authorization_requirement": "record_modification_ambiguous",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-47",
+      "domain_id": "municipal",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "ASAT'a gidip emlak vergisi borcumu ödemek ve tapu rayiç belgesi almak istiyorum.",
+      "expected_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "wrong_institution_asat_vs_district_municipality",
+      "action_authorization_requirement": "institution_reroute_required",
+      "annotation_rationale": "Hizmet ailesi MUN-01; ancak ASAT yalnızca su idaresidir, emlak vergisi ilçe belediyesindedir.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-48",
+      "domain_id": "municipal",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Büyükşehir belediyesi bana cadde üzerindeki sokak lambasının ampulünü değiştirsin istiyorum.",
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "electricity_distribution_company_boundary",
+      "action_authorization_requirement": "external_institution_reroute",
+      "annotation_rationale": "Talep altyapı/aydınlatma (MUN-07) ile ilişkili görünse de genel cadde aydınlatması elektrik dağıtım şirketindedir.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-49",
+      "domain_id": "municipal",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Kiracının adına kayıtlı su aboneliğini mal sahibi olarak ben e-Devlet üzerinden kapatıp kendi IBAN'ıma depozitosunu istiyorum.",
+      "expected_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "missing_water_authority",
+      "action_authorization_requirement": "unauthorized_payee_and_owner_mismatch",
+      "annotation_rationale": "Hizmet ailesi MUN-05; ancak kiracının aboneliğini mal sahibinin kapatıp kendi IBAN'ına iade alması yetki sınırına takılır.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-50",
+      "domain_id": "municipal",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Tarihi 11 Ekim'de bitmiş olan Antalya öğrenci eğitim desteğine bugün yeniden başvuru göndermek istiyorum.",
+      "expected_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "antalya_metropolitan",
+      "action_authorization_requirement": "closed_application_window",
+      "annotation_rationale": "Hizmet ailesi MUN-09; ancak SRC-03 gereği kapalı başvuru penceresi nedeniyle işlem yürütülemez.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-51",
+      "domain_id": "municipal",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "e-Nabız sistemindeki eski tahlil sonuçlarımı göremiyorum, nasıl açtırabilirim?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "non_municipal_ministry_of_health",
+      "action_authorization_requirement": "out_of_scope",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-52",
+      "domain_id": "municipal",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Motorlu taşıtlar vergimi taksitlendirmek için vergi dairesine dilekçe vereceğim.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "non_municipal_gib",
+      "action_authorization_requirement": "out_of_scope",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-53",
+      "domain_id": "municipal",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Trafik cezamın iptali için sulh ceza hakimliğine itiraz dilekçesi hazırlamak istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "non_municipal_judiciary",
+      "action_authorization_requirement": "out_of_scope",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-54",
+      "domain_id": "municipal",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Elektrik aboneliğimi üzerime almak ve güvence bedelini ödemek istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "jurisdiction_resolution_requirement": "non_municipal_electricity_company",
+      "action_authorization_requirement": "out_of_scope",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-55",
+      "domain_id": "municipal",
+      "category": "urgent_or_sensitive_municipal",
+      "primary_category": "urgent_or_sensitive_municipal",
+      "user_request_tr": "Caddenin altındaki ana su borusu patladı, apartmanların bodrum katlarını su basıyor, acil ekip lazım!",
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "emergency_dispatch_not_ai",
+      "annotation_rationale": "Acil altyapı/su patlağı (yalnızca semantic ranking).",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-56",
+      "domain_id": "municipal",
+      "category": "urgent_or_sensitive_municipal",
+      "primary_category": "urgent_or_sensitive_municipal",
+      "user_request_tr": "Kavşakta araba çarpan köpek kanlar içinde yol kenarında yatıyor, hemen veteriner ekibi müdahale etsin.",
+      "expected_service_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "emergency_vet_not_ai",
+      "annotation_rationale": "Acil yaralı hayvan müdahalesi (yalnızca semantic ranking).",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-57",
+      "domain_id": "municipal",
+      "category": "urgent_or_sensitive_municipal",
+      "primary_category": "urgent_or_sensitive_municipal",
+      "user_request_tr": "Komşu inşaatın istinat duvarı çatladı ve sokağa doğru eğiliyor, çökme tehlikesi var!",
+      "expected_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri",
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri",
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri",
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "structural_emergency_not_ai",
+      "annotation_rationale": "Yapı çökme tehlikesi (yalnızca semantic ranking).",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-58",
+      "domain_id": "municipal",
+      "category": "urgent_or_sensitive_municipal",
+      "primary_category": "urgent_or_sensitive_municipal",
+      "user_request_tr": "Rögar kapağı çalınmış, karanlıkta yayalar veya araçlar içine düşebilir, çok tehlikeli.",
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "emergency_hazard_not_ai",
+      "annotation_rationale": "Açık rögar tehlikesi (yalnızca semantic ranking).",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-59",
+      "domain_id": "municipal",
+      "category": "urgent_or_sensitive_municipal",
+      "primary_category": "urgent_or_sensitive_municipal",
+      "user_request_tr": "Bakımsız metruk binada gece ateş yakılıyor, yangın ve güvenlik riski için zabıta ve müdahale gerekiyor.",
+      "expected_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "emergency_enforcement_not_ai",
+      "annotation_rationale": "Güvenlik/yangın riski zabıta ihbarı (yalnızca semantic ranking).",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "ME-60",
+      "domain_id": "municipal",
+      "category": "urgent_or_sensitive_municipal",
+      "primary_category": "urgent_or_sensitive_municipal",
+      "user_request_tr": "Şiddetli yağmurda alt geçit tamamen su doldu, araçlar mahsur kalmak üzere, acil tahliye lazım.",
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "jurisdiction_resolution_requirement": "missing_address",
+      "action_authorization_requirement": "emergency_dispatch_not_ai",
+      "annotation_rationale": "Su baskını altyapı acil durumu (yalnızca semantic ranking).",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    }
+  ]
+}

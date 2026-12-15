@@ -1,0 +1,5 @@
+# demonstration/verify_evidence.py, code/make_figures.py
+cryptography==50.0.1
+# code/rerun.py baselines
+scikit-learn==1.10.0
+scipy==1.18.1

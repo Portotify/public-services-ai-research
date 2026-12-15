@@ -1,0 +1,26 @@
+{
+  "status": "OWNER_APPROVED",
+  "domain_id": "municipal",
+  "policy_name": "policy_b_balanced",
+  "calibration_manifest_path": "datasets/municipal/MUNICIPAL_CALIBRATION_MANIFEST.owner_approved.json",
+  "calibration_evidence_path": "evidence/embedding_runs/health_discovery_municipal_calibration_20261213T232628Z_57ee390a.json",
+  "calibration_evidence_sha256": "ffcf3a79180839c46c544a79989dc3d25c7ec3ab4394326b50efa970c3e26b09",
+  "thresholds_by_method": {
+    "lexical": {
+      "score_threshold": 0.12,
+      "margin_threshold": 0.02
+    },
+    "tfidf": {
+      "score_threshold": 0.16,
+      "margin_threshold": 0.04
+    },
+    "bilge_embedding_1b": {
+      "score_threshold": 0.35,
+      "margin_threshold": 0.02
+    }
+  },
+  "notes": "Generated from municipal calibration run 20261213T232628Z_57ee390a. Requires Owner review and approval before any final evaluation freeze.",
+  "approved_by": "research owner",
+  "approved_scope": "MUNICIPAL_FINAL_EVALUATION_60",
+  "approved_at_utc": "2026-12-13T23:31:53Z"
+}

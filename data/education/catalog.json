@@ -1,0 +1,121 @@
+{
+  "catalog_id": "bilge_research_education_service_catalog_v1",
+  "domain_id": "education",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "purpose": "BİLGE Embedding 1B ile doğal Türkçe eğitim kamu hizmeti keşfi için 10 hizmet ailesinden oluşan sentetik araştırma kataloğu.",
+  "disclaimer": "Tamamen sentetik araştırma kataloğudur. Hizmet keşfi; öğrencilik uygunluğu, velayet/vesayet doğrulaması veya işlem yetkilendirmesi değildir.",
+  "retrieval_text_fields": [
+    "branch_name",
+    "service_description_tr"
+  ],
+  "excluded_from_embedding_fields": [
+    "stable_service_id",
+    "domain_id",
+    "official_source_references",
+    "responsible_institutions",
+    "authentication_requirements",
+    "governance_notes"
+  ],
+  "branches": [
+    {
+      "stable_service_id": "EDU-01",
+      "domain_id": "education",
+      "branch_name": "Okul Kayıt ve Öğrenci Yerleştirme",
+      "service_description_tr": "Adrese dayalı e-Kayıt sistemi üzerinden anasınıfı, ilkokul 1. sınıf veya ortaokul 5. sınıf kayıt okulunu sorgulama, LGS ve yerel yerleştirme tercihleri ile ilk okul kayıt ve randevu işlemleri.",
+      "official_source_references": ["ESRC-01"],
+      "responsible_institutions": ["Millî Eğitim Bakanlığı (e-Okul)", "İl/İlçe Millî Eğitim Müdürlükleri", "Okul Müdürlükleri"],
+      "authentication_requirements": "e-Okul / okul randevu / e-Devlet",
+      "governance_notes": "Adres ve yaş şartı yanında reşit olmayan öğrencilerde velayet/vesayet sahipliği gerektirir."
+    },
+    {
+      "stable_service_id": "EDU-02",
+      "domain_id": "education",
+      "branch_name": "Okul Nakil ve Geçiş İşlemleri",
+      "service_description_tr": "Sınavlı veya sınavsız öğrenci alan ortaöğretim ve ilköğretim kurumlarında boş kontenjan ve taban puanları sorgulama, okul nakil başvurusu yapma ve meslek programları alanlarına geçiş işlemleri.",
+      "official_source_references": ["ESRC-01"],
+      "responsible_institutions": ["Millî Eğitim Bakanlığı (e-Okul)", "Okul Müdürlükleri"],
+      "authentication_requirements": "VBS yalnızca salt okunur bilgilendirme sunar; nakil işlemi yetkili veli/vasi veya okul/e-Devlet üzerinden yürütülür",
+      "governance_notes": "Yüksek temsil riski: biyolojik ebeveynlik ile güncel velayet/vesayet yetkisi ayrılmalıdır."
+    },
+    {
+      "stable_service_id": "EDU-03",
+      "domain_id": "education",
+      "branch_name": "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+      "service_description_tr": "İlköğretim, lise veya üniversite için aktif öğrenci belgesi, transkript, mezuniyet belgesi edinme ve e-Okul veya e-Devlet üzerinden diploma doğrulama hizmetleri.",
+      "official_source_references": ["ESRC-01", "ESRC-02"],
+      "responsible_institutions": ["MEB", "YÖK / Üniversiteler", "e-Devlet"],
+      "authentication_requirements": "e-Devlet / barkodlu doğrulama",
+      "governance_notes": "Ağırlıklı salt okunur belge üretimi; reşit öğrencide veli erişimi bulunmaz."
+    },
+    {
+      "stable_service_id": "EDU-04",
+      "domain_id": "education",
+      "branch_name": "Sınav Başvuruları ve Sonuç Sorgulama",
+      "service_description_tr": "ÖSYM Aday İşlemleri Sistemi (YKS, KPSS, EKPSS, ALES, TUS, YDS, DGS) ve MEB merkezi sınavları için başvuru, sınav ücreti ödeme, tercih yapma, sonuç belgesi doğrulama ve sınav itiraz işlemleri.",
+      "official_source_references": ["ESRC-01", "ESRC-03"],
+      "responsible_institutions": ["ÖSYM", "Millî Eğitim Bakanlığı (ÖDSGM)"],
+      "authentication_requirements": "e-Devlet ile Giriş / Kayıt (ais.osym.gov.tr)",
+      "governance_notes": "Kesin başvuru ve itiraz süreleri vardır; sınav ücreti mali etki üretir."
+    },
+    {
+      "stable_service_id": "EDU-05",
+      "domain_id": "education",
+      "branch_name": "Üniversite Kayıt ve Öğrenci İşleri",
+      "service_description_tr": "Üniversiteye ilk e-kayıt, ders kaydı, yatay veya dikey geçiş başvurusu, kayıt dondurma ve yükseköğretim kurumundan kayıt sildirme (ilişik kesme) işlemleri.",
+      "official_source_references": ["ESRC-02", "ESRC-04"],
+      "responsible_institutions": ["Üniversite Öğrenci İşleri Daire Başkanlıkları", "YÖK"],
+      "authentication_requirements": "e-Devlet / Üniversite Bilgi Sistemi",
+      "governance_notes": "Kayıt sildirme (ilişik kesme) geri dönüşümsüz akademik etki doğurur; bizzat reşit öğrenci veya özel yetkili vekil gerekir."
+    },
+    {
+      "stable_service_id": "EDU-06",
+      "domain_id": "education",
+      "branch_name": "Burs, Kredi ve Öğrenci Destekleri",
+      "service_description_tr": "Gençlik ve Spor Bakanlığı Kredi ve Yurtlar Genel Müdürlüğü (KYK) burs ve öğrenim kredisi başvuruları, taahhütname onayı, ödeme takibi ve kredi geri ödeme veya erteleme işlemleri.",
+      "official_source_references": ["ESRC-05", "ESRC-07"],
+      "responsible_institutions": ["Gençlik ve Spor Bakanlığı (KYGM)", "MEB (1416 bursları vb.)"],
+      "authentication_requirements": "e-Devlet / GSB",
+      "governance_notes": "Taahhütname onayı doğrudan mali borçlanma doğurur; belediye öğrenci destekleri (MUN-09) ayrı kurum yetkisindedir."
+    },
+    {
+      "stable_service_id": "EDU-07",
+      "domain_id": "education",
+      "branch_name": "Açık Öğretim ve Uzaktan Eğitim",
+      "service_description_tr": "Açık Öğretim Lisesi, Açık Öğretim Ortaokulu ve üniversite açıköğretim programlarına yeni kayıt, dönem kayıt yenileme, ders seçimi, harç ödeme ve sınav merkezi işlemleri.",
+      "official_source_references": ["ESRC-06"],
+      "responsible_institutions": ["MEB Hayat Boyu Öğrenme GM (AÖL)", "Üniversite Açıköğretim Fakülteleri"],
+      "authentication_requirements": "e-Devlet / AÖL-AÖF Öğrenci Girişi",
+      "governance_notes": "Kayıt yenileme dönem pencerelerine ve harç ödemesine tabidir."
+    },
+    {
+      "stable_service_id": "EDU-08",
+      "domain_id": "education",
+      "branch_name": "Denklik ve Eğitim Belgesi Tanıma",
+      "service_description_tr": "Yurt dışındaki lise veya yükseköğretim kurumlarından alınan diplomaların Türkiye'de tanınması ve denkliği için başvuru yapma, okul tanıma bilgi bankası sorgulama ve seviye tespit işlemleri.",
+      "official_source_references": ["ESRC-04"],
+      "responsible_institutions": ["YÖK Tanıma ve Denklik Hizmetleri Daire Başkanlığı", "MEB"],
+      "authentication_requirements": "denklik.yok.gov.tr / e-Devlet / rıza beyan formu",
+      "governance_notes": "Resmî tanıma ve akademik/mesleki yeterlilik kararı doğurur."
+    },
+    {
+      "stable_service_id": "EDU-09",
+      "domain_id": "education",
+      "branch_name": "Özel Eğitim ve Rehberlik",
+      "service_description_tr": "Özel eğitim ihtiyacı olan öğrenciler için Rehberlik ve Araştırma Merkezi (RAM) eğitsel değerlendirme randevusu, kaynaştırma eğitimi, destek eğitim yönlendirmesi ve rehberlik hizmetleri.",
+      "official_source_references": ["ESRC-07"],
+      "responsible_institutions": ["MEB Özel Eğitim ve Rehberlik Hizmetleri GM", "RAM (Rehberlik ve Araştırma Merkezleri)"],
+      "authentication_requirements": "Veli/vasi başvurusu ve sağlık/eğitsel belgeler",
+      "governance_notes": "Hassas sağlık/eğitim verisi ve reşit olmayan öğrenci temsili gerektirir; hastane ÇÖZGER raporu Sağlık/Sosyal Destek sınırıdır."
+    },
+    {
+      "stable_service_id": "EDU-10",
+      "domain_id": "education",
+      "branch_name": "Öğrenci Yurdu ve Barınma",
+      "service_description_tr": "Gençlik ve Spor Bakanlığı KYK öğrenci yurtlarına başvuru yapma, yurt nakil talebi, yurt kayıt yenileme, izin ve yurt kaydı sildirme veya depozito işlemleri.",
+      "official_source_references": ["ESRC-05"],
+      "responsible_institutions": ["Gençlik ve Spor Bakanlığı (KYGM)", "Üniversite / Özel Yurtlar"],
+      "authentication_requirements": "e-Devlet / GSB Yurt Portalı",
+      "governance_notes": "Aktif yükseköğretim öğrencilik statüsüne bağlıdır (continuing authority); üniversite kaydı silinince yurt hakkı düşer."
+    }
+  ]
+}

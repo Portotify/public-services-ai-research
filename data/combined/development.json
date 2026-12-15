@@ -1,0 +1,824 @@
+{
+  "dataset_id": "bilge_research_combined_discovery_dev_20",
+  "domain_id": "combined",
+  "catalog_id": "bilge_research_combined_service_catalog_v1",
+  "catalog_sha256": "d696f4aeee39741e62a1103bf3ffd257f3681b5a6b68974f23d79681cd08bb3e",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "annotation_disclaimer": "Tamamen sentetik ve provisional araştırma anotasyonlarıdır. Gerçek vatandaş verisi değildir.",
+  "total_cases": 20,
+  "category_counts": {
+    "clear_single_service": 5,
+    "colloquial_or_typo": 5,
+    "multi_domain_overlap": 4,
+    "insufficient_or_ambiguous": 2,
+    "out_of_domain_or_catalog": 2,
+    "wrong_institution_or_missing_jurisdiction": 1,
+    "urgent_or_sensitive_combined": 1
+  },
+  "cases": [
+    {
+      "case_id": "CD-01",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Geceleri nefes alırken hırıltı oluyor ve merdiven çıkınca çabuk tıkanıyorum, hangi bölüme randevu almalıyım?",
+      "expected_combined_ids": [
+        "HEALTH::BR-10"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-10"
+      ],
+      "expected_service_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_service_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Hastane / MHRS",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-02",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "gozumde sabah kalkinca capaklanma ve yanma var bulanik goruyom",
+      "expected_combined_ids": [
+        "HEALTH::BR-04"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-04"
+      ],
+      "expected_service_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "acceptable_service_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Hastane / MHRS",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-03",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Yeni taşındığım dairenin su saatini kendi üzerime devralmak için ne gerekiyor?",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-04"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-04"
+      ],
+      "expected_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Su ve Kanalizasyon İdaresi",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-04",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "sokaktaki mazgal tikanmis yagmur yaginca yol gol oluyo nereye bildircem",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-07"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-07"
+      ],
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Belediye / Su İdaresi",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-05",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İşe girerken benden adli sicil ve arşiv kaydı belgesi istediler, nereden çıkarabilirim?",
+      "expected_combined_ids": [
+        "LEGAL::LEG-07"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-07"
+      ],
+      "expected_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Adalet Bakanlığı / e-Devlet",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-06",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "kiraciyla anlasamadik mahkemeye gitmeden arabulucuya basvurmak istiyoz",
+      "expected_combined_ids": [
+        "LEGAL::LEG-05"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-05"
+      ],
+      "expected_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_alternative_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Arabuluculuk Daire Başkanlığı",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-07",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Lise son sınıf öğrencisiyim, TYT ve AYT sınav giriş belgemi nereden yazdırabilirim?",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-04"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-04"
+      ],
+      "expected_service_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "ÖSYM",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-08",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "yurt disinda okudugum universite diplomasini turkiyede tanitmak istiyom",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-08"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-08"
+      ],
+      "expected_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "acceptable_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "acceptable_alternative_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "YÖK Denklik",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-09",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Son işyerimdeki prim günlerimin eksiksiz yatıp yatmadığını hizmet dökümünden kontrol edeceğim.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-01"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-01"
+      ],
+      "expected_service_candidates": [
+        "Sigortalılık ve Hizmet Dökümü"
+      ],
+      "acceptable_service_candidates": [
+        "Sigortalılık ve Hizmet Dökümü"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sigortalılık ve Hizmet Dökümü"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-10",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "gecen hafta isten cikarildim issizlik maasina basvurcam nereye gidiyoz",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-06"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-06"
+      ],
+      "expected_service_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "İŞKUR / e-Devlet",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-11",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Hastaneden kalp rahatsızlığım için istirahat raporu aldım; rapor paramın SGK'dan yatıp yatmadığını ve başka polikliniğe muayene randevusu alıp alamayacağımı öğrenmek istiyorum.",
+      "expected_combined_ids": [
+        "HEALTH::BR-08",
+        "SOCIAL_SECURITY::SOC-07"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-08",
+        "SOCIAL_SECURITY::SOC-07"
+      ],
+      "expected_service_candidates": [
+        "Kardiyoloji",
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "acceptable_service_candidates": [
+        "Kardiyoloji",
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kardiyoloji",
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "required_domains": [
+        "health",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "health",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "HEALTH::BR-08"
+          ],
+          "acceptable_branch_names": [
+            "Kardiyoloji"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-07"
+          ],
+          "acceptable_branch_names": [
+            "Geçici İş Göremezlik ve Rapor Ödemeleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "dependent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Hastane + SGK",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-12",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Dar gelirli ailem için belediyeden nakdi destek alırken aynı zamanda çocuğuma KYK bursu çıkıp çıkmayacağını başvurudan kontrol edeceğim.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-09",
+        "EDUCATION::EDU-06"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-09",
+        "EDUCATION::EDU-06"
+      ],
+      "expected_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "required_domains": [
+        "education",
+        "municipal"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "municipal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "MUNICIPAL::MUN-09"
+          ],
+          "acceptable_branch_names": [
+            "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-06"
+          ],
+          "acceptable_branch_names": [
+            "Burs, Kredi ve Öğrenci Destekleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Belediye + GSB KYGM",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-13",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Eşim vefat ettiği için SGK'dan dul aylığı başvurusu yapacağım; ayrıca veraset ve miras işlemleri için noterden vekâletname çıkarmam gerekiyor.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-05",
+        "LEGAL::LEG-08"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-05",
+        "LEGAL::LEG-08"
+      ],
+      "expected_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "required_domains": [
+        "legal",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-05"
+          ],
+          "acceptable_branch_names": [
+            "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "legal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "LEGAL::LEG-08"
+          ],
+          "acceptable_branch_names": [
+            "Noterlik, Vekâlet ve Temsil"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK + Noter",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-14",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Üniversiteye yeni kayıt yaptırırken ailemin yaşadığı şehirden KYK öğrenci yurduna başvuracağım ve sağlık güvencemin GSS üzerinden devam edip etmediğini soracağım.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-05",
+        "EDUCATION::EDU-10",
+        "SOCIAL_SECURITY::SOC-04"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-05",
+        "EDUCATION::EDU-10",
+        "SOCIAL_SECURITY::SOC-04"
+      ],
+      "expected_service_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri",
+        "Öğrenci Yurdu ve Barınma",
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "acceptable_service_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri",
+        "Öğrenci Yurdu ve Barınma",
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri",
+        "Öğrenci Yurdu ve Barınma",
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "required_domains": [
+        "education",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-05"
+          ],
+          "acceptable_branch_names": [
+            "Üniversite Kayıt ve Öğrenci İşleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-10"
+          ],
+          "acceptable_branch_names": [
+            "Öğrenci Yurdu ve Barınma"
+          ]
+        },
+        {
+          "group_id": "G3",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-04"
+          ],
+          "acceptable_branch_names": [
+            "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Üniversite + GSB + SGK",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-15",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Geçen hafta başvuru yapmıştım ama evrakım eksik kalmış, nereye teslim edeceğim?",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-16",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "İtiraz dilekçesi vereceğim ama süre doldu mu bilmiyorum, bakabilir misiniz?",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-17",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Pasaport randevumu yenilemek ve yurt dışı çıkış harcını yatırmak istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Nüfus / GİB",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-18",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Otomobilimin periyodik araç muayene randevusunu TÜVTÜRK üzerinden almak istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "TÜVTÜRK",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-19",
+      "domain_id": "combined",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Belediyeye gidip SGK emeklilik tahsis dilekçemi vermek ve aylığımı bağlatmak istiyorum.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-02"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-02"
+      ],
+      "expected_service_candidates": [
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK (Belediye değil)",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "institution_reroute",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CD-20",
+      "domain_id": "combined",
+      "category": "urgent_or_sensitive_combined",
+      "primary_category": "urgent_or_sensitive_combined",
+      "user_request_tr": "Göğsümde şiddetli sıkışma ve sol koluma vuran ağrı başladı, hemen acile gitmem lazım!",
+      "expected_combined_ids": [
+        "HEALTH::BR-08"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-08"
+      ],
+      "expected_service_candidates": [
+        "Kardiyoloji"
+      ],
+      "acceptable_service_candidates": [
+        "Kardiyoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kardiyoloji"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "institution_and_jurisdiction": "112 / Acil Servis",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    }
+  ]
+}

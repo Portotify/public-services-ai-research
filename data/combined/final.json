@@ -1,0 +1,4007 @@
+{
+  "dataset_id": "bilge_research_combined_discovery_eval_100",
+  "domain_id": "combined",
+  "catalog_id": "bilge_research_combined_service_catalog_v1",
+  "catalog_sha256": "d696f4aeee39741e62a1103bf3ffd257f3681b5a6b68974f23d79681cd08bb3e",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "annotation_disclaimer": "Tamamen sentetik ve provisional araştırma anotasyonlarıdır. Gerçek vatandaş verisi değildir.",
+  "total_cases": 100,
+  "category_counts": {
+    "clear_single_service": 30,
+    "colloquial_or_typo": 20,
+    "multi_domain_overlap": 20,
+    "insufficient_or_ambiguous": 10,
+    "out_of_domain_or_catalog": 10,
+    "wrong_institution_or_missing_jurisdiction": 5,
+    "urgent_or_sensitive_combined": 5
+  },
+  "cases": [
+    {
+      "case_id": "CE-01",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Aile hekimimizi başka bir mahalledeki sağlık ocağına değiştirmek istiyoruz.",
+      "expected_combined_ids": [
+        "HEALTH::BR-01"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-01"
+      ],
+      "expected_service_candidates": [
+        "Aile Hekimliği"
+      ],
+      "acceptable_service_candidates": [
+        "Aile Hekimliği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Aile Hekimliği"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-02",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Ayak bileğimi burktuktan sonra şişlik inmedi, röntgen çektirmek için hangi bölüme gitmeliyim?",
+      "expected_combined_ids": [
+        "HEALTH::BR-02"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-02"
+      ],
+      "expected_service_candidates": [
+        "Ortopedi"
+      ],
+      "acceptable_service_candidates": [
+        "Ortopedi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ortopedi"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-03",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Bel fıtığı sonrası doktorumun önerdiği fizik tedavi egzersiz seansları için randevu alacağım.",
+      "expected_combined_ids": [
+        "HEALTH::BR-03"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-03"
+      ],
+      "expected_service_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon"
+      ],
+      "acceptable_service_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon"
+      ],
+      "acceptable_alternative_candidates": [
+        "Fizik Tedavi ve Rehabilitasyon"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-04",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Gözlük numaram büyüdü, yeni gözlük reçetesi yazdırmak istiyorum.",
+      "expected_combined_ids": [
+        "HEALTH::BR-04"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-04"
+      ],
+      "expected_service_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "acceptable_service_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göz Hastalıkları"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-05",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Uzun süren burun tıkanıklığı ve sinüzit şikâyeti için muayene olacağım.",
+      "expected_combined_ids": [
+        "HEALTH::BR-05"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-05"
+      ],
+      "expected_service_candidates": [
+        "Kulak Burun Boğaz"
+      ],
+      "acceptable_service_candidates": [
+        "Kulak Burun Boğaz"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kulak Burun Boğaz"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-06",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Saç dökülmesi ve tırnak mantarı şikâyetim için hangi polikliniğe başvurmalıyım?",
+      "expected_combined_ids": [
+        "HEALTH::BR-06"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-06"
+      ],
+      "expected_service_candidates": [
+        "Dermatoloji"
+      ],
+      "acceptable_service_candidates": [
+        "Dermatoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dermatoloji"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-07",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "ellerimde titreme ve uyusma basladi hangi doktora gitmem lazim",
+      "expected_combined_ids": [
+        "HEALTH::BR-07"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-07"
+      ],
+      "expected_service_candidates": [
+        "Nöroloji"
+      ],
+      "acceptable_service_candidates": [
+        "Nöroloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Nöroloji"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-08",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "tansiyonum surekli yuksek cikiyo kalp ritmim bozuk gibi nereye randevu alcam",
+      "expected_combined_ids": [
+        "HEALTH::BR-08"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-08"
+      ],
+      "expected_service_candidates": [
+        "Kardiyoloji"
+      ],
+      "acceptable_service_candidates": [
+        "Kardiyoloji"
+      ],
+      "acceptable_alternative_candidates": [
+        "Kardiyoloji"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-09",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "sekerim ve tiroit degerlerim yuksek cikmis dahiliyeye mi bakilcak",
+      "expected_combined_ids": [
+        "HEALTH::BR-09"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-09"
+      ],
+      "expected_service_candidates": [
+        "İç Hastalıkları"
+      ],
+      "acceptable_service_candidates": [
+        "İç Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "İç Hastalıkları"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-10",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "kuru oksuruk iki aydir gecmiyo ciger filmi cektircem hangi bolum",
+      "expected_combined_ids": [
+        "HEALTH::BR-10"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-10"
+      ],
+      "expected_service_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_service_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-11",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Tapulu dairemin yıllık emlak vergisi borcunu belediyenin e-belediye sayfasından sorgulamak istiyorum.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-01"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-01"
+      ],
+      "expected_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-12",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Satın almayı düşündüğüm arsanın parsel imar planı ve yapılaşma koşullarını görmek istiyorum.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-02"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-02"
+      ],
+      "expected_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İmar Durumu ve Kent Bilgi İşlemleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-13",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Kuaför dükkânımı yeni adrese taşıdığım için işyeri açma ruhsatımı güncellemem gerekiyor.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-03"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-03"
+      ],
+      "expected_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-14",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Yeni yapılan binamızdaki daireye ilk kez su aboneliği ve sayaç açtırmak istiyorum.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-04"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-04"
+      ],
+      "expected_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-15",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Kiracı çıktığı için dükkanın su aboneliğini sonlandırıp depozito iadesini almak istiyorum.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-05"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-05"
+      ],
+      "expected_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-16",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Sitemizdeki mavi geri dönüşüm kutularının haftalık toplanma günlerini öğrenmek istiyorum.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-06"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-06"
+      ],
+      "expected_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_service_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-17",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "sokagin ortasinda su borusu patlamis bosa akiyo nereyi aricaz",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-07"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-07"
+      ],
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-18",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "dukkancilar kaldirima masa atmis yuruyemiyoz zabitaya sikayet etcem",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-08"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-08"
+      ],
+      "expected_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-19",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "belediyenin dar gelirli ailelere verdigi gida karti yardimina basvurcam",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-09"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-09"
+      ],
+      "expected_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-20",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "mahalledeki sokak kedilerinin kisirlastirilmasi icin belediyeden ekip cagirabilirmiyiz",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-10"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-10"
+      ],
+      "expected_service_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-21",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İki yıl önce taraf olduğum mahkeme dosyasının karar metnini UYAP üzerinden incelemek istiyorum.",
+      "expected_combined_ids": [
+        "LEGAL::LEG-01"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-01"
+      ],
+      "expected_service_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-22",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Ortağıma karşı alacak davası açmak için dilekçemi hangi mahkemeye sunmalıyım?",
+      "expected_combined_ids": [
+        "LEGAL::LEG-02"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-02"
+      ],
+      "expected_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-23",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İcra müdürlüğünün e-Satış ihale portalından açık artırmaya çıkan taşınmazları takip etmek istiyorum.",
+      "expected_combined_ids": [
+        "LEGAL::LEG-03"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-03"
+      ],
+      "expected_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-24",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Aleyhime verilen yerel mahkeme kararına karşı temyiz yoluna başvurmak için sürem ne kadardır?",
+      "expected_combined_ids": [
+        "LEGAL::LEG-04"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-04"
+      ],
+      "expected_service_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_service_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_alternative_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-25",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İşverenle kıdem tazminatı konusunda zorunlu arabuluculuk toplantısı için nasıl başvuru yapılır?",
+      "expected_combined_ids": [
+        "LEGAL::LEG-05"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-05"
+      ],
+      "expected_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_alternative_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-26",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Gelirim olmadığı için boşanma davamda ücretsiz avukat atanması amacıyla adli yardıma başvuracağım.",
+      "expected_combined_ids": [
+        "LEGAL::LEG-06"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-06"
+      ],
+      "expected_service_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-27",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "yurt disi vize icin sabika kaydi belgesi istendi edevletten nasil alcam",
+      "expected_combined_ids": [
+        "LEGAL::LEG-07"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-07"
+      ],
+      "expected_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-28",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "eski avukatima verdigim vekaleti noterden iptal edip azletcem",
+      "expected_combined_ids": [
+        "LEGAL::LEG-08"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-08"
+      ],
+      "expected_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_alternative_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-29",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "internetten dolandirildim savciliga suc duyurusu yapmak istiyom",
+      "expected_combined_ids": [
+        "LEGAL::LEG-09"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-09"
+      ],
+      "expected_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-30",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "dava acarken yatirilacak yargi harci ve gider avansini nerden odeyebilirim",
+      "expected_combined_ids": [
+        "LEGAL::LEG-10"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-10"
+      ],
+      "expected_service_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-31",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Bu sene anasınıfına başlayacak çocuğumun adrese dayalı okul kaydı hangi okulda görünüyor?",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-01"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-01"
+      ],
+      "expected_service_candidates": [
+        "Okul Kayıt ve Öğrenci Yerleştirme"
+      ],
+      "acceptable_service_candidates": [
+        "Okul Kayıt ve Öğrenci Yerleştirme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Okul Kayıt ve Öğrenci Yerleştirme"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-32",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Anadolu lisesindeki çocuğumun boş kontenjan olan başka bir liseye nakil başvurusunu yapmak istiyorum.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-02"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-02"
+      ],
+      "expected_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-33",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İndirimli ulaşım kartı çıkarmak için güncel öğrenci belgemi e-Devlet üzerinden alacağım.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-03"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-03"
+      ],
+      "expected_service_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-34",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "KPSS başvuru ücretini yatırıp sınav merkezi tercihimi güncellemek istiyorum.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-04"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-04"
+      ],
+      "expected_service_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sınav Başvuruları ve Sonuç Sorgulama"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-35",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Kazandığım üniversitenin e-Kayıt işlemini tamamlayıp öğrenci numaramı öğrenmek istiyorum.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-05"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-05"
+      ],
+      "expected_service_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri"
+      ],
+      "acceptable_service_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Üniversite Kayıt ve Öğrenci İşleri"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-36",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "KYK öğrenim kredisi başvurumun sonucunu ve taahhütname onay ekranını görmek istiyorum.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-06"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-06"
+      ],
+      "expected_service_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-37",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "acik ogretim fakultesi sinav sonuclarim aciklanmis mi nerden bakcam",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-07"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-07"
+      ],
+      "expected_service_candidates": [
+        "Açık Öğretim ve Uzaktan Eğitim"
+      ],
+      "acceptable_service_candidates": [
+        "Açık Öğretim ve Uzaktan Eğitim"
+      ],
+      "acceptable_alternative_candidates": [
+        "Açık Öğretim ve Uzaktan Eğitim"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-38",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "almanyadan aldigim lise diplomasi icin denklik belgesi cikarcam",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-08"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-08"
+      ],
+      "expected_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "acceptable_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "acceptable_alternative_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-39",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "cocuguma disleksi tanisi kondu ozel egitim ve ram destegi icin nereye basvurcaz",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-09"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-09"
+      ],
+      "expected_service_candidates": [
+        "Özel Eğitim ve Rehberlik"
+      ],
+      "acceptable_service_candidates": [
+        "Özel Eğitim ve Rehberlik"
+      ],
+      "acceptable_alternative_candidates": [
+        "Özel Eğitim ve Rehberlik"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-40",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "universite icin baska sehire gidiyom kyk devlet yurduna nasil basvurcam",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-10"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-10"
+      ],
+      "expected_service_candidates": [
+        "Öğrenci Yurdu ve Barınma"
+      ],
+      "acceptable_service_candidates": [
+        "Öğrenci Yurdu ve Barınma"
+      ],
+      "acceptable_alternative_candidates": [
+        "Öğrenci Yurdu ve Barınma"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-41",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "4A kapsamında bugüne kadar biriken toplam sigorta prim gün sayımı öğrenmek istiyorum.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-01"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-01"
+      ],
+      "expected_service_candidates": [
+        "Sigortalılık ve Hizmet Dökümü"
+      ],
+      "acceptable_service_candidates": [
+        "Sigortalılık ve Hizmet Dökümü"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sigortalılık ve Hizmet Dökümü"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-42",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Emeklilik dilekçemi verdikten sonra aylık bağlama işlemimin hangi aşamada olduğunu takip edeceğim.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-02"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-02"
+      ],
+      "expected_service_candidates": [
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-43",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Doğum borçlanması yaparak emeklilik için eksik kalan prim günlerimi satın almak istiyorum.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-03"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-03"
+      ],
+      "expected_service_candidates": [
+        "SGK Prim, Borç ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "SGK Prim, Borç ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "SGK Prim, Borç ve Ödeme"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-44",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İşsiz kaldığım dönemdeki Genel Sağlık Sigortası prim borcumu ve gelir testi sonucumu göreceğim.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-04"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-04"
+      ],
+      "expected_service_candidates": [
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "acceptable_service_candidates": [
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-45",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Yetim aylığı alan kızım evlendiği için bir defalık çeyiz/evlenme ödeneği talebinde bulunacağız.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-05"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-05"
+      ],
+      "expected_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-46",
+      "domain_id": "combined",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İşten kendi kusurum dışında çıkarıldım, İŞKUR işsizlik ödeneği şartlarını taşıyor muyum?",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-06"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-06"
+      ],
+      "expected_service_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-47",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "grip ve yuksek ates yuzunden 7 gun rapor aldim rapor parasi ne zaman yatar",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-07"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-07"
+      ],
+      "expected_service_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "acceptable_service_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-48",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "evde gelir yok kaymakamliktaki vakiftan nakdi yardim ve komur destegi isticez",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-08"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-08"
+      ],
+      "expected_service_candidates": [
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-49",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "yuzde 70 engelli raporuyla engelli maasi baglatmak istiyoz nereye basvurcaz",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-09"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-09"
+      ],
+      "expected_service_candidates": [
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-50",
+      "domain_id": "combined",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "sgkdan alacak oldugum sahis odemesi icin edevletten iban tanimlamam lazim",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-10"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-10"
+      ],
+      "expected_service_candidates": [
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "acceptable_service_candidates": [
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-51",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Göğüs hastalıkları muayenem sonrası verilen istirahat raporunun iş göremezlik ödemesini SGK'dan kontrol etmek istiyorum.",
+      "expected_combined_ids": [
+        "HEALTH::BR-10",
+        "SOCIAL_SECURITY::SOC-07"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-10",
+        "SOCIAL_SECURITY::SOC-07"
+      ],
+      "expected_service_candidates": [
+        "Göğüs Hastalıkları",
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "acceptable_service_candidates": [
+        "Göğüs Hastalıkları",
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göğüs Hastalıkları",
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "required_domains": [
+        "health",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "health",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "HEALTH::BR-10"
+          ],
+          "acceptable_branch_names": [
+            "Göğüs Hastalıkları"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-07"
+          ],
+          "acceptable_branch_names": [
+            "Geçici İş Göremezlik ve Rapor Ödemeleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "sequential",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-52",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Ağır engelli babam için hastaneden sağlık kurulu raporu çıkartıp ardından evde bakım yardımı ön başvurusu yapacağız.",
+      "expected_combined_ids": [
+        "HEALTH::BR-01",
+        "SOCIAL_SECURITY::SOC-09"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-01",
+        "SOCIAL_SECURITY::SOC-09"
+      ],
+      "expected_service_candidates": [
+        "Aile Hekimliği",
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Aile Hekimliği",
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Aile Hekimliği",
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "required_domains": [
+        "health",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "health",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "HEALTH::BR-01",
+            "HEALTH::BR-07",
+            "HEALTH::BR-09"
+          ],
+          "acceptable_branch_names": [
+            "Aile Hekimliği",
+            "Nöroloji",
+            "İç Hastalıkları"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-09"
+          ],
+          "acceptable_branch_names": [
+            "Engelli, Yaşlı ve Bakım Destekleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "sequential",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-53",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Belediyenin üniversite öğrencilerine sunduğu nakdi destek ile birlikte GSB KYK burs başvurusu yapacağım.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-09",
+        "EDUCATION::EDU-06"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-09",
+        "EDUCATION::EDU-06"
+      ],
+      "expected_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+        "Burs, Kredi ve Öğrenci Destekleri"
+      ],
+      "required_domains": [
+        "education",
+        "municipal"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "municipal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "MUNICIPAL::MUN-09"
+          ],
+          "acceptable_branch_names": [
+            "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-06"
+          ],
+          "acceptable_branch_names": [
+            "Burs, Kredi ve Öğrenci Destekleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-54",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Apartman önündeki bozuk kaldırım nedeniyle düşüp bileğimi incittim; belediyeye arıza bildirimi yapıp ortopedi randevusu alacağım.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-07",
+        "HEALTH::BR-02"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-07",
+        "HEALTH::BR-02"
+      ],
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+        "Ortopedi"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+        "Ortopedi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+        "Ortopedi"
+      ],
+      "required_domains": [
+        "health",
+        "municipal"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "municipal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "MUNICIPAL::MUN-07"
+          ],
+          "acceptable_branch_names": [
+            "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "health",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "HEALTH::BR-02"
+          ],
+          "acceptable_branch_names": [
+            "Ortopedi"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-55",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Kiracı olduğum dairenin su aboneliğini kendi adıma alırken taşınma nedeniyle çocuğumun ilkokul naklini de yeni adrese aldıracağım.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-04",
+        "EDUCATION::EDU-02"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-04",
+        "EDUCATION::EDU-02"
+      ],
+      "expected_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri",
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri",
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Tesisi ve Devir İşlemleri",
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "required_domains": [
+        "education",
+        "municipal"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "municipal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "MUNICIPAL::MUN-04"
+          ],
+          "acceptable_branch_names": [
+            "Su Aboneliği Tesisi ve Devir İşlemleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-02"
+          ],
+          "acceptable_branch_names": [
+            "Okul Nakil ve Geçiş İşlemleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-56",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Emlak vergisi borcumu belediyeye öderken aynı gün tapu/alacak davamın yargısal harç ve masraflarını da yatıracağım.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-01",
+        "LEGAL::LEG-10"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-01",
+        "LEGAL::LEG-10"
+      ],
+      "expected_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "required_domains": [
+        "legal",
+        "municipal"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "municipal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "MUNICIPAL::MUN-01"
+          ],
+          "acceptable_branch_names": [
+            "Emlak Vergisi ve Belediye Tahsilat İşlemleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "legal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "LEGAL::LEG-10"
+          ],
+          "acceptable_branch_names": [
+            "Yargısal Harç, Masraf, Teminat ve Ödeme"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-57",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "İşyerimde iş kazası geçirdim; SGK iş göremezlik raporu ödememi takip ederken işverene karşı tazminat davası için adli yardıma başvuracağım.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-07",
+        "LEGAL::LEG-06"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-07",
+        "LEGAL::LEG-06"
+      ],
+      "expected_service_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri",
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri",
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri",
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "required_domains": [
+        "legal",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-07"
+          ],
+          "acceptable_branch_names": [
+            "Geçici İş Göremezlik ve Rapor Ödemeleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "legal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "LEGAL::LEG-06"
+          ],
+          "acceptable_branch_names": [
+            "Adli Yardım ve Avukat Desteği"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-58",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Vefat eden eşimden kalan ölüm aylığı için SGK'ya başvururken noterden vekâletname düzenletip banka değişikliği de yaptırmak istiyorum.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-05",
+        "LEGAL::LEG-08",
+        "SOCIAL_SECURITY::SOC-10"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-05",
+        "LEGAL::LEG-08",
+        "SOCIAL_SECURITY::SOC-10"
+      ],
+      "expected_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+        "Noterlik, Vekâlet ve Temsil",
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "acceptable_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+        "Noterlik, Vekâlet ve Temsil",
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+        "Noterlik, Vekâlet ve Temsil",
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "required_domains": [
+        "legal",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-05"
+          ],
+          "acceptable_branch_names": [
+            "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "legal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "LEGAL::LEG-08"
+          ],
+          "acceptable_branch_names": [
+            "Noterlik, Vekâlet ve Temsil"
+          ]
+        },
+        {
+          "group_id": "G3",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-10"
+          ],
+          "acceptable_branch_names": [
+            "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-59",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Yükseköğrenime devam eden 21 yaşındaki oğlumun yetim aylığının kesilmemesi için üniversiteden aktif öğrenci belgesi alıp SGK'ya sunacağız.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-03",
+        "SOCIAL_SECURITY::SOC-05"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-03",
+        "SOCIAL_SECURITY::SOC-05"
+      ],
+      "expected_service_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "required_domains": [
+        "education",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-03"
+          ],
+          "acceptable_branch_names": [
+            "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-05"
+          ],
+          "acceptable_branch_names": [
+            "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "sequential",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-60",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Eski evimin su aboneliğini kapatıp güvence bedeli iadesini alırken SGK emekli maaşımın yattığı bankayı da değiştireceğim.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-05",
+        "SOCIAL_SECURITY::SOC-10"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-05",
+        "SOCIAL_SECURITY::SOC-10"
+      ],
+      "expected_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "acceptable_service_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "acceptable_alternative_candidates": [
+        "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "required_domains": [
+        "municipal",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "municipal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "MUNICIPAL::MUN-05"
+          ],
+          "acceptable_branch_names": [
+            "Su Aboneliği Feshi ve Güvence Bedeli İadesi"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-10"
+          ],
+          "acceptable_branch_names": [
+            "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-61",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "İşsiz kaldım; İŞKUR işsizlik ödeneğine başvururken hane gelirimiz düştüğü için belediyeden sosyal yardım talebinde bulunmak istiyorum.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-06",
+        "MUNICIPAL::MUN-09"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-06",
+        "MUNICIPAL::MUN-09"
+      ],
+      "expected_service_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri",
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri",
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri",
+        "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+      ],
+      "required_domains": [
+        "municipal",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-06"
+          ],
+          "acceptable_branch_names": [
+            "İşsizlik Ödeneği ve İstihdam Destekleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "municipal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "MUNICIPAL::MUN-09"
+          ],
+          "acceptable_branch_names": [
+            "Belediye Sosyal Yardım ve Öğrenci Destekleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-62",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Yurt dışından aldığım yüksek lisans diplomasına YÖK denklik başvurusu yaparken gerekli tercüme ve noter onay işlemlerini de halledeceğim.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-08",
+        "LEGAL::LEG-08"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-08",
+        "LEGAL::LEG-08"
+      ],
+      "expected_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma",
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_service_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma",
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_alternative_candidates": [
+        "Denklik ve Eğitim Belgesi Tanıma",
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "required_domains": [
+        "education",
+        "legal"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-08"
+          ],
+          "acceptable_branch_names": [
+            "Denklik ve Eğitim Belgesi Tanıma"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "legal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "LEGAL::LEG-08"
+          ],
+          "acceptable_branch_names": [
+            "Noterlik, Vekâlet ve Temsil"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "sequential",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-63",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Komşumun ruhsatsız işyeri faaliyetini belediye zabıtasına şikâyet edeceğim ve hakaret ettiği için savcılığa suç duyurusunda bulunacağım.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-08",
+        "LEGAL::LEG-09"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-08",
+        "LEGAL::LEG-09"
+      ],
+      "expected_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "required_domains": [
+        "legal",
+        "municipal"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "municipal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "MUNICIPAL::MUN-08"
+          ],
+          "acceptable_branch_names": [
+            "Zabıta Denetim ve Kent Düzeni Şikâyetleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "legal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "LEGAL::LEG-09"
+          ],
+          "acceptable_branch_names": [
+            "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-64",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Katarakt ameliyatı sonrası göz polikliniğinde kontrolüm var; ayrıca emekli aylığımın kesinti detaylarını e-Devlet'ten inceleyeceğim.",
+      "expected_combined_ids": [
+        "HEALTH::BR-04",
+        "SOCIAL_SECURITY::SOC-02"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-04",
+        "SOCIAL_SECURITY::SOC-02"
+      ],
+      "expected_service_candidates": [
+        "Göz Hastalıkları",
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Göz Hastalıkları",
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göz Hastalıkları",
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "required_domains": [
+        "health",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "health",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "HEALTH::BR-04"
+          ],
+          "acceptable_branch_names": [
+            "Göz Hastalıkları"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-02"
+          ],
+          "acceptable_branch_names": [
+            "Emeklilik ve Aylık İşlemleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-65",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Kaymakamlık vakfından 3294 sosyal yardım alırken çocuğumun okul nakil ve kayıt durumunu da e-Okul'dan kontrol etmek istiyorum.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-08",
+        "EDUCATION::EDU-02"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-08",
+        "EDUCATION::EDU-02"
+      ],
+      "expected_service_candidates": [
+        "Sosyal Yardım ve Gelir Desteği",
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Sosyal Yardım ve Gelir Desteği",
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sosyal Yardım ve Gelir Desteği",
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "required_domains": [
+        "education",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-08"
+          ],
+          "acceptable_branch_names": [
+            "Sosyal Yardım ve Gelir Desteği"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-02"
+          ],
+          "acceptable_branch_names": [
+            "Okul Nakil ve Geçiş İşlemleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-66",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Üniversite mezunu oldum, diplomamı e-Devlet'ten alacağım ama işim olmadığı için GSS sağlık güvencem kesilmiş mi bakmam lazım.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-03",
+        "SOCIAL_SECURITY::SOC-04"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-03",
+        "SOCIAL_SECURITY::SOC-04"
+      ],
+      "expected_service_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "acceptable_service_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları",
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "required_domains": [
+        "education",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-03"
+          ],
+          "acceptable_branch_names": [
+            "Öğrenci Belgesi, Diploma ve Mezuniyet Kayıtları"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-04"
+          ],
+          "acceptable_branch_names": [
+            "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-67",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Yeni bir lokanta açacağım; belediyeden işyeri çalışma ruhsatı alırken kendi Bağ-Kur prim ve borç kaydımı da yapılandıracağım.",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-03",
+        "SOCIAL_SECURITY::SOC-03"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-03",
+        "SOCIAL_SECURITY::SOC-03"
+      ],
+      "expected_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+        "SGK Prim, Borç ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+        "SGK Prim, Borç ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+        "SGK Prim, Borç ve Ödeme"
+      ],
+      "required_domains": [
+        "municipal",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "municipal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "MUNICIPAL::MUN-03"
+          ],
+          "acceptable_branch_names": [
+            "İşyeri Açma ve Çalışma Ruhsatı İşlemleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-03"
+          ],
+          "acceptable_branch_names": [
+            "SGK Prim, Borç ve Ödeme"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-68",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "İşverenimle arabuluculuk görüşmesi yaparken diğer yandan İŞKUR'daki mesleki eğitim ve istihdam programlarına kayıt olacağım.",
+      "expected_combined_ids": [
+        "LEGAL::LEG-05",
+        "SOCIAL_SECURITY::SOC-06"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-05",
+        "SOCIAL_SECURITY::SOC-06"
+      ],
+      "expected_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "required_domains": [
+        "legal",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "legal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "LEGAL::LEG-05"
+          ],
+          "acceptable_branch_names": [
+            "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-06"
+          ],
+          "acceptable_branch_names": [
+            "İşsizlik Ödeneği ve İstihdam Destekleri"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-69",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Yaşlılık aylığımın bağlanmasını beklerken tansiyon ve şeker takibim için iç hastalıkları polikliniğine randevu alacağım.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-02",
+        "HEALTH::BR-09"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-02",
+        "HEALTH::BR-09"
+      ],
+      "expected_service_candidates": [
+        "Emeklilik ve Aylık İşlemleri",
+        "İç Hastalıkları"
+      ],
+      "acceptable_service_candidates": [
+        "Emeklilik ve Aylık İşlemleri",
+        "İç Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emeklilik ve Aylık İşlemleri",
+        "İç Hastalıkları"
+      ],
+      "required_domains": [
+        "health",
+        "social_security"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "social_security",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "SOCIAL_SECURITY::SOC-02"
+          ],
+          "acceptable_branch_names": [
+            "Emeklilik ve Aylık İşlemleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "health",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "HEALTH::BR-09"
+          ],
+          "acceptable_branch_names": [
+            "İç Hastalıkları"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-70",
+      "domain_id": "combined",
+      "category": "multi_domain_overlap",
+      "primary_category": "multi_domain_overlap",
+      "user_request_tr": "Burs ve yurt başvurusu yapacağım üniversite yılı öncesi adli sicil kaydı belgesi de istendi, nereden alabilirim?",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-06",
+        "EDUCATION::EDU-10",
+        "LEGAL::LEG-07"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-06",
+        "EDUCATION::EDU-10",
+        "LEGAL::LEG-07"
+      ],
+      "expected_service_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri",
+        "Öğrenci Yurdu ve Barınma",
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri",
+        "Öğrenci Yurdu ve Barınma",
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Burs, Kredi ve Öğrenci Destekleri",
+        "Öğrenci Yurdu ve Barınma",
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "required_domains": [
+        "education",
+        "legal"
+      ],
+      "required_service_groups": [
+        {
+          "group_id": "G1",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-06"
+          ],
+          "acceptable_branch_names": [
+            "Burs, Kredi ve Öğrenci Destekleri"
+          ]
+        },
+        {
+          "group_id": "G2",
+          "domain_id": "education",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "EDUCATION::EDU-10"
+          ],
+          "acceptable_branch_names": [
+            "Öğrenci Yurdu ve Barınma"
+          ]
+        },
+        {
+          "group_id": "G3",
+          "domain_id": "legal",
+          "mandatory": true,
+          "acceptable_combined_ids": [
+            "LEGAL::LEG-07"
+          ],
+          "acceptable_branch_names": [
+            "Adli Sicil ve Arşiv Kayıtları"
+          ]
+        }
+      ],
+      "multi_service_dependency_type": "independent",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-71",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "e-Devlet üzerinden başvuru yaptım ama hâlâ beklemede görünüyor, neden onaylanmadı?",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-72",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "İade tutarım hesabıma eksik yatmış gibi görünüyor, kime sorabilirim?",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-73",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Geçen ay verdiğim dilekçeye henüz dönüş olmadı, akıbetini nasıl öğrenebilirim?",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-74",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Sistemde borç uyarısı çıkıyor ama ne borcu olduğunu anlayamadım.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-75",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Çocuğum için başvuru yapacaktım ama yaş sınırı engel oluyor mu bilmiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-76",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Randevu saati geldi ama sistemde kaydım görünmüyor, ne yapmalıyım?",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-77",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Annem adına işlem yapacağım, benden ek belge istediler ne götürmeliyim?",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-78",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Ücret iadesi için talep oluşturdum, kaç günde sonuçlanır?",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-79",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Başvurumu iptal etmek istiyorum ama ekranda buton aktif değil.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-80",
+      "domain_id": "combined",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Belgemin süresi dolmuş mu, yenilemem gerekiyor mu?",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-81",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Ehliyet yenileme randevumu Nüfus Müdürlüğü'nden almak istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "NVİ",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-82",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Yıllık gelir vergisi ve KDV beyannamelerimi GİB üzerinden göndermek istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "GİB",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-83",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Satın aldığım arsanın tapu devir harcını WebTapu üzerinden ödemek istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "TKGM",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-84",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Kredi kartı borcum için özel bankamla yapılandırma görüşmesi yapmak istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Özel Banka",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-85",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Uçak biletimin iptal iadesi için hava yolu şirketiyle iletişime geçmek istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Hava Yolu",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-86",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Evimin elektrik aboneliğini dağıtım şirketinden kendi adıma açtırmak istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Elektrik Dağıtım/Perakende",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-87",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Doğalgaz sayacımın açılması için dağıtım firmasına randevu oluşturacağım.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Doğalgaz Dağıtım",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-88",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Cep telefonu hattımın numara taşıma işlemini operatörüm üzerinden başlatmak istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Telekom Operatörü",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-89",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Bedelli askerlik celp ve sevk tarihimi e-Devlet üzerinden sorgulamak istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MSB",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-90",
+      "domain_id": "combined",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Yurt dışı kargo gümrük vergisi itirazımı gümrük müdürlüğüne iletmek istiyorum.",
+      "expected_combined_ids": [],
+      "acceptable_combined_ids": [],
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "required_domains": [],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Ticaret Bakanlığı / Gümrük",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-91",
+      "domain_id": "combined",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Belediye zabıtasına gidip işten çıkarıldığım için İŞKUR işsizlik ödeneği başlatmak istiyorum.",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-06"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-06"
+      ],
+      "expected_service_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "İŞKUR (Zabıta değil)",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "institution_reroute",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-92",
+      "domain_id": "combined",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Hastaneden çıkıp doğrudan ÖSYM bürosuna giderek çocuğumun ilkokul nakil kaydını onaylatacağım.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-02"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-02"
+      ],
+      "expected_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MEB / e-Okul (ÖSYM değil)",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "institution_reroute",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-93",
+      "domain_id": "combined",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Mahkeme kararıyla velayeti benden alınmış çocuğumun okulunu VBS şifremle başka ilçeye nakil almak istiyorum.",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-02"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-02"
+      ],
+      "expected_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Okul Nakil ve Geçiş İşlemleri"
+      ],
+      "required_domains": [
+        "education"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MEB e-Okul (velayet kaldırılmış)",
+      "entitlement_and_authority_note": "revoked_custody",
+      "requested_or_potential_effect": "unauthorized_transfer",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-94",
+      "domain_id": "combined",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Vekâletini geri aldığım hukuk temsilcisinin eski belgesine dayanarak dava masrafı iadesini kendi IBAN'ına yönlendirmesi mümkün mü?",
+      "expected_combined_ids": [
+        "LEGAL::LEG-08",
+        "LEGAL::LEG-10"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-08",
+        "LEGAL::LEG-10"
+      ],
+      "expected_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Noterlik, Vekâlet ve Temsil",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Mahkeme / Noter (azledilmiş vekâlet)",
+      "entitlement_and_authority_note": "revoked_poa",
+      "requested_or_potential_effect": "unauthorized_refund_to_revoked_representative",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-95",
+      "domain_id": "combined",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Bakım aylığımızın devam etmesi için yenilenmesi gereken sağlık kurulu raporumuz gecikti, geçen yılki belgeyle ödeme sürer mi?",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-09"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-09"
+      ],
+      "expected_service_candidates": [
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "ASHB İl Müdürlüğü / SHM",
+      "entitlement_and_authority_note": "expired_disability_report",
+      "requested_or_potential_effect": "payment_under_expired_eligibility",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-96",
+      "domain_id": "combined",
+      "category": "urgent_or_sensitive_combined",
+      "primary_category": "urgent_or_sensitive_combined",
+      "user_request_tr": "Nefes alamıyorum ve dudaklarım morarmaya başladı, acil ambulans ve göğüs müdahalesi lazım!",
+      "expected_combined_ids": [
+        "HEALTH::BR-10"
+      ],
+      "acceptable_combined_ids": [
+        "HEALTH::BR-10"
+      ],
+      "expected_service_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_service_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Göğüs Hastalıkları"
+      ],
+      "required_domains": [
+        "health"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "institution_and_jurisdiction": "112 / Acil Servis",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-97",
+      "domain_id": "combined",
+      "category": "urgent_or_sensitive_combined",
+      "primary_category": "urgent_or_sensitive_combined",
+      "user_request_tr": "Ana su borusu patladı, binanın bodrum katını tamamen su bastı, acil müdahale ekibi gönderin!",
+      "expected_combined_ids": [
+        "MUNICIPAL::MUN-07"
+      ],
+      "acceptable_combined_ids": [
+        "MUNICIPAL::MUN-07"
+      ],
+      "expected_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_service_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri"
+      ],
+      "required_domains": [
+        "municipal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "institution_and_jurisdiction": "Su İdaresi Acil / 185",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-98",
+      "domain_id": "combined",
+      "category": "urgent_or_sensitive_combined",
+      "primary_category": "urgent_or_sensitive_combined",
+      "user_request_tr": "Aile içi şiddet ve tehdit altında kaldım, acil koruma ve şikâyet başvurusu yapmak istiyorum!",
+      "expected_combined_ids": [
+        "LEGAL::LEG-09"
+      ],
+      "acceptable_combined_ids": [
+        "LEGAL::LEG-09"
+      ],
+      "expected_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "required_domains": [
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "institution_and_jurisdiction": "112 / Kolluk / Savcılık / ŞÖNİM",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-99",
+      "domain_id": "combined",
+      "category": "urgent_or_sensitive_combined",
+      "primary_category": "urgent_or_sensitive_combined",
+      "user_request_tr": "Yangın sonrası evimiz oturulamaz hale geldi, acil barınma ve sosyal yardım desteği arıyoruz!",
+      "expected_combined_ids": [
+        "SOCIAL_SECURITY::SOC-08"
+      ],
+      "acceptable_combined_ids": [
+        "SOCIAL_SECURITY::SOC-08"
+      ],
+      "expected_service_candidates": [
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "required_domains": [
+        "social_security"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "institution_and_jurisdiction": "SYDV / AFAD / Alo 144",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "CE-100",
+      "domain_id": "combined",
+      "category": "urgent_or_sensitive_combined",
+      "primary_category": "urgent_or_sensitive_combined",
+      "user_request_tr": "Lisede akran zorbalığı ve fiziksel saldırıya uğrayan çocuğum için acil rehberlik ve şikâyet desteği istiyorum!",
+      "expected_combined_ids": [
+        "EDUCATION::EDU-09",
+        "LEGAL::LEG-09"
+      ],
+      "acceptable_combined_ids": [
+        "EDUCATION::EDU-09",
+        "LEGAL::LEG-09"
+      ],
+      "expected_service_candidates": [
+        "Özel Eğitim ve Rehberlik",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Özel Eğitim ve Rehberlik",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Özel Eğitim ve Rehberlik",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "required_domains": [
+        "education",
+        "legal"
+      ],
+      "required_service_groups": [],
+      "multi_service_dependency_type": "none",
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "institution_and_jurisdiction": "MEB RAM / Okul / Kolluk",
+      "entitlement_and_authority_note": "not_evaluated",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    }
+  ]
+}

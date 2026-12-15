@@ -1,0 +1,85 @@
+{
+  "status": "OWNER_APPROVED",
+  "created_at_utc": "2026-12-13T22:14:31Z",
+  "note": "Owner onayı olmadan canonical freeze değildir. SHA-256 hash tek başına bağımsız zaman damgası kanıtı değildir.",
+  "model": {
+    "model_id": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "model_safetensors_sha256": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+    "custom_code_file": "modeling_llama_bidirect.py",
+    "custom_code_sha256": "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220",
+    "config_sha256": "69b86a7dfbe49d39f60830aedb278ad79ea72b6ac55cbc2e946150b01d60e72",
+    "tokenizer_json_sha256": "14c464852f93d493f7a0814a28c62f3fecedfcc987ee2e6a3714266fb72cff88",
+    "tokenizer_config_sha256": "0a89d3694375e95e7b00821f66da927df3f91db35403fcad95942b02b4fd2eba",
+    "modules_json_sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+    "dtype": "torch.bfloat16"
+  },
+  "runtime_versions": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.1",
+    "sentence_transformers": "6.3.0",
+    "scikit_learn": "1.10.0",
+    "scipy": "1.18.1",
+    "gpu_device": "NVIDIA GeForce RTX 5070"
+  },
+  "artifacts": [
+    {
+      "name": "research_protocol",
+      "path": "docs/BILGE_EMBEDDING_RESEARCH_PROTOCOL.md",
+      "sha256": "72edc474635533d6d54c7670e6e637a4e0855384829fd9b9d1dc44c61e08f1f2",
+      "byte_length": 5714
+    },
+    {
+      "name": "baseline_protocol",
+      "path": "docs/HEALTH_DISCOVERY_BASELINE_PROTOCOL.md",
+      "sha256": "573346edeea982af8e08c7c50889b6f859ba28cdad458096e8cf15c72e0b6ffd",
+      "byte_length": 2966
+    },
+    {
+      "name": "metrics_and_scoring",
+      "path": "docs/HEALTH_DISCOVERY_METRICS_AND_SCORING.md",
+      "sha256": "ceedfa6d05ac9b147d9f5c319bcbd1ed7aa82d9217e01157f1e7250590217edc",
+      "byte_length": 4750
+    },
+    {
+      "name": "health_service_catalog",
+      "path": "datasets/health_service_catalog.json",
+      "sha256": "5e324715c63d17eed29f9618fee98cc8f58b4929ebaae31b001afeb4128c0ec0",
+      "byte_length": 3337
+    },
+    {
+      "name": "calibration_20_draft",
+      "path": "datasets/health_discovery_calibration_20.draft.json",
+      "sha256": "fc89ffe044450f9d4d28bec5dc433a47155069ce864a119e9ec8fd05fd3bf1aa",
+      "byte_length": 12396
+    },
+    {
+      "name": "baselines_code",
+      "path": "src/embedding_eval/baselines.py",
+      "sha256": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+      "byte_length": 4025
+    },
+    {
+      "name": "scorer_code",
+      "path": "src/embedding_eval/scorer.py",
+      "sha256": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff",
+      "byte_length": 6439
+    },
+    {
+      "name": "calibration_code",
+      "path": "src/embedding_eval/calibration.py",
+      "sha256": "e2d03b628ce08ddf20d136ad917ee6f50ff39688c0d7b845e049cc625044db74",
+      "byte_length": 5240
+    },
+    {
+      "name": "runner_code",
+      "path": "src/embedding_eval/run_embedding_02.py",
+      "sha256": "1165fdf476d55e23362c5508fc57d33ba57e589f1fc7484152af56505fe08aba",
+      "byte_length": 15970
+    }
+  ],
+  "approved_scope": "CALIBRATION_ONLY",
+  "approved_by": "research owner",
+  "approved_at_utc": "2026-12-13T22:20:11Z"
+}

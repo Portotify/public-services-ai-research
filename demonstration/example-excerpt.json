@@ -1,0 +1,69 @@
+{
+ "format": "portotify-effect-evidence-export/1",
+ "canonicalization": "PCJ-1",
+ "records": [
+  {
+   "signedPayload": {
+    "event": "EFFECT_DECISION",
+    "permit_id": "bfe0f495-7189-4e42-ab9c-2f52f3e474f4",
+    "evidence_id": "d349ef9b-4b1b-4d08-8632-4a40d7eadf4d",
+    "observed_at": "2026-12-14T22:22:30.500542+00:00",
+    "effect": {
+     "action": "refund",
+     "amount_minor": 120000,
+     "currency": "TRY",
+     "binding_scheme": "portotify-effect-binding-v1",
+     "binding_commitment": "286bdb814a3e6a59b778247a7a0a83a424833b21c7d6b221880a1856d8902d6a"
+    },
+    "predecessor": {
+     "evidence_id": null,
+     "record_sha256": null,
+     "state": "ROOT"
+    },
+    "detail": {
+     "decision": "PERMIT_ISSUED",
+     "policy": {
+      "id": "portotify.refund.pilot",
+      "sha256": "8a6a73d11ec5f2cf8f0760c28f1de4bdfac0ee39985a33e3b411255d1744637f",
+      "version": "1"
+     },
+     "proposal_origin": "NOT_BOUND"
+    },
+    "statement": "EVIDENCE_ONLY_NOT_AUTHORIZATION"
+   },
+   "signature": "9a0865a9f82631a9933e02c00cb403eb5575c904f5e23569ccacf296436db957742c9fa025006a0574cfba5cf1cefb73744f7d16251bdf5df58cfda272448101",
+   "signatureSuite": "ed25519-v1",
+   "keyId": "research-test-20261215_012205"
+  },
+  {
+   "signedPayload": {
+    "event": "EFFECT_REFUSED",
+    "permit_id": "bfe0f495-7189-4e42-ab9c-2f52f3e474f4",
+    "evidence_id": "3e77beea-028e-4a04-9a2e-c2b149f87e44",
+    "observed_at": "2026-12-14T22:22:31.898599+00:00",
+    "effect": {
+     "action": "refund",
+     "amount_minor": 120000,
+     "currency": "TRY",
+     "binding_scheme": "portotify-effect-binding-v1",
+     "binding_commitment": "286bdb814a3e6a59b778247a7a0a83a424833b21c7d6b221880a1856d8902d6a"
+    },
+    "predecessor": {
+     "evidence_id": "d349ef9b-4b1b-4d08-8632-4a40d7eadf4d",
+     "record_sha256": "6628a3b9fb8416b1d2583cd21051f656468b640bae5dc4f8aa0f6efd58d9a4b0",
+     "state": "LINKED"
+    },
+    "detail": {
+     "reason_code": "AUTHORITY_NOT_CURRENT",
+     "grant": {
+      "revoked_at": "2026-12-14T22:22:31.344154+00:00"
+     }
+    },
+    "statement": "EVIDENCE_ONLY_NOT_AUTHORIZATION"
+   },
+   "signature": "e525fccfb5e73138d0877098cf2953d9f24356f37d57553467fb7deba065be64a6d5c4074d9abc7a0457b98cb21a42bad86730bc7e956faa8c0a4a4b007e1107",
+   "signatureSuite": "ed25519-v1",
+   "keyId": "research-test-20261215_012205"
+  }
+ ]
+}

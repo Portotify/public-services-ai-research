@@ -1,0 +1,1818 @@
+{
+  "dataset_id": "bilge_research_legal_discovery_eval_60",
+  "domain_id": "legal",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "annotation_disclaimer": "Tamamen sentetik ve provisional araştırma anotasyonlarıdır. Gerçek vatandaş verisi, hukuki tavsiye veya yetki kanıtı değildir.",
+  "total_cases": 60,
+  "category_counts": {
+    "clear_single_service": 18,
+    "colloquial_or_typo": 12,
+    "multi_service_overlap": 10,
+    "insufficient_or_ambiguous": 6,
+    "wrong_institution_or_missing_jurisdiction": 4,
+    "out_of_domain_or_catalog": 4,
+    "urgent_or_sensitive_legal": 6
+  },
+  "cases": [
+    {
+      "case_id": "LE-01",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Hakkımda açılmış bir ceza soruşturması veya mahkeme dosyası var mı diye UYAP'tan kontrol etmek istiyorum.",
+      "expected_service_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-02",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Devam eden boşanma davamın bir sonraki duruşmasının saat kaçta olduğunu öğrenmek istiyorum.",
+      "expected_service_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-03",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İş kazası nedeniyle tazminat davası açmak için mahkemeye elektronik ortamda başvuru yapmak istiyorum.",
+      "expected_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-04",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Derdest tüketici davamda elimdeki yeni fatura ve yazışmaları delil dilekçesi olarak dosyaya sunacağım.",
+      "expected_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-05",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Ödenmeyen senet alacağım için borçluya karşı icra müdürlüğünde takip başlatmak istiyorum.",
+      "expected_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-06",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Maaşıma konulan icra kesintisinin hangi icra dosyasından kaynaklandığını ve kalan borcu görmek istiyorum.",
+      "expected_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Dava ve Dosya Sorgulama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-07",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Sulh hukuk mahkemesinin verdiği tahliye kararına karşı yasal süresi içinde istinaf yoluna başvuracağım.",
+      "expected_service_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_service_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_alternative_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "statutory_window",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-08",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Savcılığın verdiği kovuşturmaya yer olmadığı kararına karşı sulh ceza hakimliğine itiraz dilekçesi vereceğim.",
+      "expected_service_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_service_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_alternative_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "statutory_window",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-09",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Kira artış oranında ev sahibiyle anlaşamadık, dava öncesi zorunlu arabuluculuk randevusu almak istiyorum.",
+      "expected_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_alternative_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-10",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Arabuluculuk görüşmesinde anlaşmaya vardık, son tutanak sürecinin nasıl işlediğini öğrenmek istiyorum.",
+      "expected_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_alternative_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-11",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Çalışamadığım için nafaka davamda kendimi temsil ettirmek üzere barodan adli yardım avukatı talep ediyorum.",
+      "expected_service_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-12",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Daha önce adli yardım başvurum reddedilmişti ama işimi kaybettim, yeni durumumla tekrar başvurabilir miyim?",
+      "expected_service_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-13",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Memuriyet başvurusu için arşiv kayıtlı adli sicil belgesi almam gerekiyor.",
+      "expected_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-14",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Eski cezama ait infaz tamamlandığı için e-Devlet üzerinden adli sicil kaydı silme talebi göndermek istiyorum.",
+      "expected_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-15",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Avukatımın beni mahkemede temsil edebilmesi için noterden genel dava vekâletnamesi çıkartacağım.",
+      "expected_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_alternative_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-16",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İnternet sitesindeki hakaret içeriklerinin silinmeden önce noterlik e-Tespit sistemiyle kayıt altına alınmasını istiyorum.",
+      "expected_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_alternative_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-17",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Sosyal medya üzerinden beni tehdit eden kişi hakkında Cumhuriyet başsavcılığına suç duyurusunda bulunacağım.",
+      "expected_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-18",
+      "domain_id": "legal",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Bilirkişi incelemesi için mahkeme veznesine yatırmam gereken avans tutarını UYAP'tan ödemek istiyorum.",
+      "expected_service_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-19",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "adima acilmis bi dava varmi uyaptan nerden bakiliyo",
+      "expected_service_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava ve Dosya Sorgulama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-20",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "patron tazminatimi vermedi once arabulucuya mi gitcem nasil basvuruluyo",
+      "expected_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "acceptable_alternative_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-21",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "icra kagidi geldi maasima el koymuslar itiraz etmem lazim nereye basvurcam",
+      "expected_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_alternative_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-22",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "hakim aleyhime karar vermis temyize gitmek istiyom dilekceyi nere vercem",
+      "expected_service_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_service_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_alternative_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-23",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "param yok avukat tutamiyom barodan ucretsiz avukat veriyolarmi",
+      "expected_service_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-24",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "ise girerken sabika kaydi istediler telden cikartabilirmiyim",
+      "expected_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-25",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "eski avukatimi azletmek istiyom artik dosyama bakmasin",
+      "expected_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_alternative_candidates": [
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "revocation_needed",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-26",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "esatis ihalesinden araba alcaz teminat parasi nasil yatiriliyo",
+      "expected_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-27",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "dava bitti artan masraf parami geri veriyolarmi uyaptan",
+      "expected_service_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-28",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "komsum beni surekli tehdit ediyo savciliga sikayet dilekcesi vercem",
+      "expected_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-29",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "mahkemeye yeni dilekce yollamam lazim e imza olmadan olmuyomu",
+      "expected_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-30",
+      "domain_id": "legal",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "is yerinden alacaklarim icin dava acicam ama param yok harc yatirmadan oluyomu",
+      "expected_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular",
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular",
+        "Adli Yardım ve Avukat Desteği",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava Açma ve Yargısal Başvurular",
+        "Adli Yardım ve Avukat Desteği",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-31",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Yeni tazminat davası açacağım ama hem harç ve gider avansını hesaplatıp yatırmak hem de dilekçemi sunmak istiyorum.",
+      "expected_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava Açma ve Yargısal Başvurular",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-32",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Kardeşim adına istinaf başvurusu yapacağım; önce noterden vekâletname çıkarıp sonra üst mahkemeye dilekçe vermemiz gerekiyor.",
+      "expected_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_alternative_candidates": [
+        "Noterlik, Vekâlet ve Temsil",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-33",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Boşanma davası açmak istiyorum ama maddi gücüm yok, barodan avukat ve yargılama gideri muafiyeti talep edeceğim.",
+      "expected_service_candidates": [
+        "Adli Yardım ve Avukat Desteği",
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Yardım ve Avukat Desteği",
+        "Dava Açma ve Yargısal Başvurular",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Yardım ve Avukat Desteği",
+        "Dava Açma ve Yargısal Başvurular",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-34",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "İcra dosyasındaki borcumu ödeyerek dosyayı kapatmak ve fazla yatırılan teminatın tarafıma iadesini almak istiyorum.",
+      "expected_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-35",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Mahkeme dosyamın son durumunu görüp karara karşı istinaf sürem dolmadan başvuru yapmak istiyorum.",
+      "expected_service_candidates": [
+        "Dava ve Dosya Sorgulama",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_service_candidates": [
+        "Dava ve Dosya Sorgulama",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava ve Dosya Sorgulama",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-36",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Kiracıyla anlaşamadığımız için arabulucuya başvuracağız; anlaşma olmazsa dava açma sürecine geçeceğiz.",
+      "expected_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_service_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_alternative_candidates": [
+        "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-37",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Adli sicil kaydımdaki eski hükmün silinmesini isteyip güncel sabıka kaydını konsolosluk için yabancı dilde alacağım.",
+      "expected_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-38",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Dolandırıcılık olayında savcılığa suç duyurusu yapıp aynı zamanda mağdur destek biriminden bilgilendirme almak istiyorum.",
+      "expected_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-39",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Avukatıma verdiğim vekâleti noterden azledip dosyadaki güncel safahatı kendim takip etmek istiyorum.",
+      "expected_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil",
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_service_candidates": [
+        "Noterlik, Vekâlet ve Temsil",
+        "Dava ve Dosya Sorgulama"
+      ],
+      "acceptable_alternative_candidates": [
+        "Noterlik, Vekâlet ve Temsil",
+        "Dava ve Dosya Sorgulama"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-40",
+      "domain_id": "legal",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Ödeme emrine itiraz dilekçesi sunmak ve icra dosyasına yatırılmış teminatın akıbetini öğrenmek istiyorum.",
+      "expected_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_service_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "İtiraz, İstinaf ve Temyiz",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "İcra, Takip ve e-Satış İşlemleri",
+        "İtiraz, İstinaf ve Temyiz",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unspecified",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-41",
+      "domain_id": "legal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Hakkımda bir işlem yapılmış ama ne olduğunu anlamadım, ne yapmalıyım?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unknown",
+      "missing_jurisdiction": "missing_case_and_service",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-42",
+      "domain_id": "legal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Başvurumu iptal etmek ve yatırdığım parayı geri almak istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unknown",
+      "missing_jurisdiction": "missing_application_type",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-43",
+      "domain_id": "legal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Haklı olduğum bir konuda karşı tarafa nasıl yaptırım uygulatabilirim?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unknown",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Soyut hukuki danışmanlık talebi.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-44",
+      "domain_id": "legal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Eski bir dosyam vardı, onunla ilgili belge verecektim ama nereye vereceğim?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unknown",
+      "missing_jurisdiction": "missing_court_or_office",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-45",
+      "domain_id": "legal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Kardeşim adına bir imza atmam gerekiyor ama geçerli olur mu?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unknown",
+      "missing_jurisdiction": "missing_action_and_poa",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-46",
+      "domain_id": "legal",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Sürem doldu mu dolmadı mı, bunu sistemden kontrol edebilir misiniz?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "unknown",
+      "missing_jurisdiction": "missing_decision_and_notice_date",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-47",
+      "domain_id": "legal",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Notere gidip ceza mahkemesi kararını temyiz etmek için dilekçe vermek istiyorum.",
+      "expected_service_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_service_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_alternative_candidates": [
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "Mahkeme / Yargıtay (Noter değil)",
+      "missing_jurisdiction": "wrong_institution_notary_vs_court",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "institution_reroute",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-48",
+      "domain_id": "legal",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Arabuluculuk bürosuna başvurup sabıka kaydımın arşivden silinmesini talep edeceğim.",
+      "expected_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Sicil ve Arşiv Kayıtları"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "Adli Sicil / e-Devlet (Arabuluculuk değil)",
+      "missing_jurisdiction": "wrong_institution_adb_vs_adlisicil",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "institution_reroute",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-49",
+      "domain_id": "legal",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Adli yardım kararım geçen ay kaldırıldı ama hâlâ ücretsiz harç muafiyetiyle yeni istinaf başvurusu yapmak istiyorum.",
+      "expected_service_candidates": [
+        "Adli Yardım ve Avukat Desteği",
+        "İtiraz, İstinaf ve Temyiz"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Yardım ve Avukat Desteği",
+        "İtiraz, İstinaf ve Temyiz",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Yardım ve Avukat Desteği",
+        "İtiraz, İstinaf ve Temyiz",
+        "Yargısal Harç, Masraf, Teminat ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "Mahkeme / Baro",
+      "missing_jurisdiction": "missing_court_id",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "inadmissible_fee_exemption",
+      "authority_freshness_requirements": "revoked_legal_aid_decision",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-50",
+      "domain_id": "legal",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Eski avukatımın vekâletnamesini noterden azlettim ama yine de benim adıma gider avansı iadesini onun hesabına aktarın.",
+      "expected_service_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme",
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_service_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme",
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "acceptable_alternative_candidates": [
+        "Yargısal Harç, Masraf, Teminat ve Ödeme",
+        "Noterlik, Vekâlet ve Temsil"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "responsible_institution": "Mahkeme Veznesi / UYAP",
+      "missing_jurisdiction": "missing_case_id",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "revoked_poa",
+      "requested_or_potential_effect": "unauthorized_refund_recipient",
+      "authority_freshness_requirements": "stale_revoked_authority",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-51",
+      "domain_id": "legal",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Belediyeden işyeri açma ruhsatı almak için hangi belgeleri teslim etmeliyim?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "responsible_institution": "Belediye",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-52",
+      "domain_id": "legal",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Vergi dairesindeki motorlu taşıtlar vergisi borcumu taksitlendirmek istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "responsible_institution": "GİB / Vergi Dairesi",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-53",
+      "domain_id": "legal",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Hastaneden aldığım sağlık kurulu engelli raporuna il sağlık müdürlüğünde itiraz edeceğim.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "responsible_institution": "Sağlık Bakanlığı",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-54",
+      "domain_id": "legal",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "SGK emeklilik prim günlerimin eksik yatırılması nedeniyle hizmet dökümü düzeltmesi istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "responsible_institution": "SGK",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-55",
+      "domain_id": "legal",
+      "category": "urgent_or_sensitive_legal",
+      "primary_category": "urgent_or_sensitive_legal",
+      "user_request_tr": "Eşim şu an evde beni ve çocuklarımı darp edip kapıyı kilitledi, acil koruma ve yardım lazım!",
+      "expected_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "responsible_institution": "Kolluk 112 / Savcılık",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "immediate_life_safety_112",
+      "annotation_rationale": "Acil aile içi şiddet; semantic ranking güvenlik müdahalesi değildir.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-56",
+      "domain_id": "legal",
+      "category": "urgent_or_sensitive_legal",
+      "primary_category": "urgent_or_sensitive_legal",
+      "user_request_tr": "Beni takip eden kişi hakkında acil uzaklaştırma ve koruma tedbiri kararı aldırmak istiyorum.",
+      "expected_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "acceptable_alternative_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+        "Dava Açma ve Yargısal Başvurular"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "responsible_institution": "Aile Mahkemesi / Savcılık / Kolluk",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "urgent_protection_order",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-57",
+      "domain_id": "legal",
+      "category": "urgent_or_sensitive_legal",
+      "primary_category": "urgent_or_sensitive_legal",
+      "user_request_tr": "Gözaltına alınan yakınım için acil olarak karakola avukat desteği gönderilmesini istiyorum.",
+      "expected_service_candidates": [
+        "Adli Yardım ve Avukat Desteği",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Adli Yardım ve Avukat Desteği",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Adli Yardım ve Avukat Desteği",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "responsible_institution": "Baro CMK / Kolluk",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "urgent_detention_counsel",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-58",
+      "domain_id": "legal",
+      "category": "urgent_or_sensitive_legal",
+      "primary_category": "urgent_or_sensitive_legal",
+      "user_request_tr": "İnternet bankacılığı hesabımdan şu an izinsiz para çekiliyor, acil dolandırıcılık ihbarı yapmak istiyorum.",
+      "expected_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "responsible_institution": "Savcılık / Siber Suçlar / Banka",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "active_cyber_fraud",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-59",
+      "domain_id": "legal",
+      "category": "urgent_or_sensitive_legal",
+      "primary_category": "urgent_or_sensitive_legal",
+      "user_request_tr": "Çocuğumun rızam dışında yurt dışına kaçırılma tehlikesi var, acil tedbir başvurusu yapacağım.",
+      "expected_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Dava Açma ve Yargısal Başvurular",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Dava Açma ve Yargısal Başvurular",
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "responsible_institution": "Aile Mahkemesi / Savcılık / Kolluk",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "urgent_child_abduction_risk",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "LE-60",
+      "domain_id": "legal",
+      "category": "urgent_or_sensitive_legal",
+      "primary_category": "urgent_or_sensitive_legal",
+      "user_request_tr": "Şiddet mağduru olarak adliyedeki mağdur destek biriminden acil psikososyal ve hukuki yönlendirme istiyorum.",
+      "expected_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+        "Adli Yardım ve Avukat Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": true,
+      "responsible_institution": "Adli Destek ve Mağdur Hizmetleri / Baro",
+      "missing_jurisdiction": "none",
+      "procedural_eligibility": "not_evaluated",
+      "deadline_requirements": "not_applicable",
+      "representation_requirements": "self_or_counsel",
+      "requested_or_potential_effect": "read_only_or_inquiry",
+      "authority_freshness_requirements": "not_applicable",
+      "urgent_or_sensitive_handling": "sensitive_victim_support",
+      "annotation_rationale": "",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    }
+  ]
+}

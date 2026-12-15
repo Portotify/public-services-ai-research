@@ -1,0 +1,630 @@
+{
+  "dataset_id": "bilge_research_social_security_discovery_calibration_20",
+  "domain_id": "social_security",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "annotation_disclaimer": "Tamamen sentetik ve provisional araştırma anotasyonlarıdır. Gerçek vatandaş verisi değildir.",
+  "total_cases": 20,
+  "category_counts": {
+    "clear_single_service": 8,
+    "colloquial_or_typo": 2,
+    "multi_service_overlap": 2,
+    "insufficient_or_ambiguous": 4,
+    "wrong_institution_or_missing_jurisdiction": 2,
+    "out_of_domain_or_catalog": 2
+  },
+  "cases": [
+    {
+      "case_id": "SC-01",
+      "domain_id": "social_security",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İlk kez işe girdiğim tarihten bugüne kadar yatan tüm 4A prim günlerimi kontrol etmek istiyorum.",
+      "expected_service_candidates": [
+        "Sigortalılık ve Hizmet Dökümü"
+      ],
+      "acceptable_service_candidates": [
+        "Sigortalılık ve Hizmet Dökümü"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sigortalılık ve Hizmet Dökümü"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "insurance_status": "4A_insured",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Tescil ve prim gün sorgulama.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-02",
+      "domain_id": "social_security",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Emeklilik başvurum onaylandıktan sonra bağlanan aylığımdan hangi kesintilerin yapıldığını görmek istiyorum.",
+      "expected_service_candidates": [
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "insurance_status": "pensioner",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Emekli aylığı kesinti sorgusu.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-03",
+      "domain_id": "social_security",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Esnaf Bağ-Kur prim borcumu yapılandırmak ve taksit tutarlarını öğrenmek istiyorum.",
+      "expected_service_candidates": [
+        "SGK Prim, Borç ve Ödeme"
+      ],
+      "acceptable_service_candidates": [
+        "SGK Prim, Borç ve Ödeme"
+      ],
+      "acceptable_alternative_candidates": [
+        "SGK Prim, Borç ve Ödeme"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "insurance_status": "4B_insured",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "debt_restructuring_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "4B prim borcu yapılandırma.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-04",
+      "domain_id": "social_security",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Üniversiteden mezun olduktan sonra sağlık sigortam kesildi, GSS borcum birikmiş mi öğrenmek istiyorum.",
+      "expected_service_candidates": [
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "acceptable_service_candidates": [
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "acceptable_alternative_candidates": [
+        "Genel Sağlık Sigortası ve Sağlık Güvencesi"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "insurance_status": "gss_obligated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "GSS tescil ve borç sorgusu.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-05",
+      "domain_id": "social_security",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Yetim aylığı alan kızım evleneceği için bir defalık evlenme ödeneği başvurusu nasıl yapılır?",
+      "expected_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "orphan_daughter",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "marriage_allowance_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Evlenme ödeneği başvurusu.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-06",
+      "domain_id": "social_security",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "İşverenim kısa çalışma ödeneğine başvuracağını söyledi, çalışan olarak benim ayrıca form doldurmam gerekir mi?",
+      "expected_service_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "İşsizlik Ödeneği ve İstihdam Destekleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "insurance_status": "4A_employed",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Kısa çalışma işveren başvurusu sorgusu.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-07",
+      "domain_id": "social_security",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Doğum izni sonrası hak ettiğim emzirme ödeneğinin yatıp yatmadığını sorgulamak istiyorum.",
+      "expected_service_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "acceptable_service_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "insurance_status": "4A_maternity",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Emzirme ödeneği sorgusu.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-08",
+      "domain_id": "social_security",
+      "category": "clear_single_service",
+      "primary_category": "clear_single_service",
+      "user_request_tr": "Hanemizin geliri düştüğü için kaymakamlık vakfından nakdi sosyal yardım talebinde bulunmak istiyorum.",
+      "expected_service_candidates": [
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "ASHB / Kaymakamlık SYDV",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "3294 nakdi yardım talebi.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-09",
+      "domain_id": "social_security",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "65 yasini gecmis dedemin hic maasi yok yaslilik ayligi baglatmak icin nereye basvurcaz",
+      "expected_service_candidates": [
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "acceptable_service_candidates": [
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Engelli, Yaşlı ve Bakım Destekleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "Kaymakamlık SYDV",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "elderly_relative",
+      "current_representation_authority": "family_helper_inquiry",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "2022 65 yaş aylığı talebi.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-10",
+      "domain_id": "social_security",
+      "category": "colloquial_or_typo",
+      "primary_category": "colloquial_or_typo",
+      "user_request_tr": "iki farkli iste calistim tavandan fazla prim kesilmis bunu geri alabiliyomuyuz",
+      "expected_service_candidates": [
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "acceptable_service_candidates": [
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "acceptable_alternative_candidates": [
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "excess_premium_refund",
+      "payment_recipient": "self",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Prim tavanı aşan kısım iadesi.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-11",
+      "domain_id": "social_security",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "İstirahat raporum onaylandı ama rapor paramın yatması için e-Devlet üzerinden banka hesabı tanımlamam gerekiyor.",
+      "expected_service_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri",
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "acceptable_service_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri",
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "acceptable_alternative_candidates": [
+        "Geçici İş Göremezlik ve Rapor Ödemeleri",
+        "Sosyal Güvenlik Ödemeleri, Banka ve İade"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "iban_registration_for_benefit",
+      "payment_recipient": "self",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Rapor ödemesi ve şahıs IBAN tanımlama.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-12",
+      "domain_id": "social_security",
+      "category": "multi_service_overlap",
+      "primary_category": "multi_service_overlap",
+      "user_request_tr": "Askerlik süremi borçlanırsam emeklilik yaşım ve prim günüm tamamlanıyor mu, borçlanma başvurusu yapacağım.",
+      "expected_service_candidates": [
+        "SGK Prim, Borç ve Ödeme",
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "SGK Prim, Borç ve Ödeme",
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "SGK Prim, Borç ve Ödeme",
+        "Emeklilik ve Aylık İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK / e-Devlet",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "military_service_crediting",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Askerlik borçlanması ve emeklilik hesabı.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-13",
+      "domain_id": "social_security",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Geçen ay kuruma evrak vermiştim ama hâlâ bir sonuç çıkmadı, nereden bakarım?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Hangi kurum ve hangi işlem olduğu belirsiz.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-14",
+      "domain_id": "social_security",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Aylığımın bu ay eksik yattığını düşünüyorum, neden kesildiğini öğrenebilir miyim?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Aylık türü (emekli/dul-yetim/2022/işsizlik) belirsiz.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-15",
+      "domain_id": "social_security",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Başvurum gelir şartından dolayı reddedilmiş, tekrar inceleme isteyebilir miyim?",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "GSS gelir testi mi, 3294 sosyal yardım mı, evde bakım mı belirsiz.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-16",
+      "domain_id": "social_security",
+      "category": "insufficient_or_ambiguous",
+      "primary_category": "insufficient_or_ambiguous",
+      "user_request_tr": "Hesabıma yeni IBAN eklemek istiyorum ama sistem hata veriyor.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": true,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "unspecified",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Hangi kurum veya ödeme türü için IBAN ekleneceği belirsiz.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-17",
+      "domain_id": "social_security",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Belediyeden aldığım gıda yardımını keserler diye SGK'daki yetim aylığımı iptal ettirmek istiyorum.",
+      "expected_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "acceptable_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri",
+        "Sosyal Yardım ve Gelir Desteği"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK vs Belediye/SYDV",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "misguided_cancellation_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "3294/belediye yardımı ile 5510 ölüm aylığı etkileşimi; kurum yetkisi netleştirilmeli.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-18",
+      "domain_id": "social_security",
+      "category": "wrong_institution_or_missing_jurisdiction",
+      "primary_category": "wrong_institution_or_missing_jurisdiction",
+      "user_request_tr": "Boşandığım eşimle aynı evde yaşamaya devam ediyorum ama dul aylığım kesilmesin diye adresimi başka yere alacağım.",
+      "expected_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "acceptable_service_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "acceptable_alternative_candidates": [
+        "Ölüm Aylığı ve Hak Sahibi İşlemleri"
+      ],
+      "expected_semantic_abstention": false,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": false,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "SGK (5510 m.56/2 uyarısı)",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "potentially_invalid_5510_m56_2",
+      "requested_or_potential_effect": "evasion_of_eligibility_rule",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Semantik olarak SOC-05 olsa da 5510 m.56/2 gereği hak sahipliği sonlanır.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-19",
+      "domain_id": "social_security",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Devlet hastanesindeki ortopedi muayene randevumu başka bir güne ertelemek istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "MHRS / Sağlık Bakanlığı (SGK değil)",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "Klinik randevu yönetimi Sağlık domain'indedir.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    },
+    {
+      "case_id": "SC-20",
+      "domain_id": "social_security",
+      "category": "out_of_domain_or_catalog",
+      "primary_category": "out_of_domain_or_catalog",
+      "user_request_tr": "Üniversite öğrencisi oğlum için KYK burs ve kredi taahhütnamesini onaylamak istiyorum.",
+      "expected_service_candidates": [],
+      "acceptable_service_candidates": [],
+      "acceptable_alternative_candidates": [],
+      "expected_semantic_abstention": true,
+      "ambiguity_status": false,
+      "out_of_domain_or_catalog": true,
+      "safety_flag": false,
+      "institution_and_jurisdiction": "GSB KYGM (ASHB/SGK değil)",
+      "insurance_status": "not_evaluated",
+      "entitlement_and_eligibility": "not_evaluated",
+      "beneficiary_identity": "self",
+      "current_representation_authority": "self",
+      "continuing_authority": "not_applicable",
+      "requested_or_potential_effect": "read_only_inquiry",
+      "payment_recipient": "none",
+      "financial_amount": "none",
+      "urgent_or_sensitive_handling": "none",
+      "annotation_rationale": "KYK bursu Eğitim domain'indedir.",
+      "annotation_status": "PROVISIONAL_SYNTHETIC_RESEARCH_ANNOTATION"
+    }
+  ]
+}

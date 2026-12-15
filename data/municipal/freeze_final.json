@@ -1,0 +1,83 @@
+{
+  "status": "OWNER_APPROVED",
+  "domain_id": "municipal",
+  "approved_by": "research owner",
+  "approved_scope": "MUNICIPAL_FINAL_EVALUATION_60",
+  "approved_at_utc": "2026-12-13T23:31:53Z",
+  "note": "PHASE EMBEDDING-03E FINAL EVALUATION GO. SHA-256 is an integrity check, not an independent timestamp.",
+  "model": {
+    "model_id": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "model_safetensors_sha256": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+    "custom_code_sha256": "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220",
+    "config_sha256": "69b86a7dfbe49d439f60830aedb278ad79ea72b6ac55cbc2e946150b01d60e72"
+  },
+  "acceptance_criteria": {
+    "normal_in_domain_count": 40,
+    "top1_min_count": 30,
+    "hit3_min_count": 36,
+    "baseline_superiority_is_hard_gate": false
+  },
+  "artifacts": [
+    {
+      "name": "catalog",
+      "path": "datasets/municipal/municipal_service_catalog.json",
+      "sha256": "8c7bda858d454ef69825b636054dfe492cfd8407d1f83938a7f1c6f310d283af",
+      "byte_length": 11278
+    },
+    {
+      "name": "eval_60",
+      "path": "datasets/municipal/municipal_discovery_eval_60.draft.json",
+      "sha256": "92d8d3c61327bc9c81072f8d7f46ed4ccfd114fa8b95ce8960774fa7c100b238",
+      "byte_length": 63869
+    },
+    {
+      "name": "calibration_evidence",
+      "path": "evidence/embedding_runs/health_discovery_municipal_calibration_20261213T232628Z_57ee390a.json",
+      "sha256": "ffcf3a79180839c46c544a79989dc3d25c7ec3ab4394326b50efa970c3e26b09",
+      "byte_length": 208046
+    },
+    {
+      "name": "calibration_config_policy_a",
+      "path": "datasets/municipal/MUNICIPAL_CALIBRATION_CONFIG_POLICY_A.owner_approved.json",
+      "sha256": "000692c58526c5c59ee500e09618d28aeb6551bb9b7e1d45c593ce59002d9e26",
+      "byte_length": 1044
+    },
+    {
+      "name": "calibration_config_policy_b",
+      "path": "datasets/municipal/MUNICIPAL_CALIBRATION_CONFIG_POLICY_B.owner_approved.json",
+      "sha256": "c2231aa5c7fe85af5452c5aae57c1fa9a2207f31c5c65532cf5494fd945e5650",
+      "byte_length": 1040
+    },
+    {
+      "name": "municipal_runner",
+      "path": "src/embedding_eval/run_embedding_03_municipal.py",
+      "sha256": "9e1a5d45b77edd8b6acbce9ee76deb0781177ee3ace20e8e08705df125b315ae",
+      "byte_length": 22095
+    },
+    {
+      "name": "municipal_calibration_code",
+      "path": "src/embedding_eval/municipal_calibration.py",
+      "sha256": "03bed7c63c601ed5543b66f617c8370fa51bf090c3858d4a462fc7fd29cb09da",
+      "byte_length": 8209
+    },
+    {
+      "name": "shared_runner_base",
+      "path": "src/embedding_eval/run_embedding_02.py",
+      "sha256": "104e3e203988585311eb9c661984beb6f8ead406ea70ff183aab05c13bdf9698",
+      "byte_length": 17005
+    },
+    {
+      "name": "shared_baselines",
+      "path": "src/embedding_eval/baselines.py",
+      "sha256": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+      "byte_length": 4025
+    },
+    {
+      "name": "shared_scorer",
+      "path": "src/embedding_eval/scorer.py",
+      "sha256": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff",
+      "byte_length": 6439
+    }
+  ]
+}

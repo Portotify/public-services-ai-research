@@ -1,0 +1,2076 @@
+{
+  "run_id": "20261214T001038Z_99677f53",
+  "domain_id": "legal",
+  "mode": "development_threshold_free",
+  "created_at_utc": "2026-12-14T00:10:50Z",
+  "dataset_path": "datasets\\legal\\legal_discovery_dev_10.json",
+  "dataset_sha256": "3f69b446bc3ee7675489763ef8fa03c94c15fdcfd0691955899015970c15e56d",
+  "catalog_path": "datasets\\legal\\legal_service_catalog.json",
+  "catalog_sha256": "f1a6ab7dc8a658c2d9ea93e83bcb5c502c967b17fb493cb2356fd029e28a8b1a",
+  "code_hashes": {
+    "run_embedding_04_legal.py": "1cc72fc99a3be7d8de4a6babb92d355948878adfae8ce90e69aac82bec03f13d",
+    "run_embedding_03_municipal.py": "6bc248714237073e17cce37b5091b2e2e49231dfc65d072c6214528259f537d6",
+    "run_embedding_02.py": "104e3e203988585311eb9c661984beb6f8ead406ea70ff183aab05c13bdf9698",
+    "baselines.py": "49c452e5067a43f8db5d37a5f79b87788ef0dd6d6d3b74ed6d1ef2cec9dde9f9",
+    "scorer.py": "0062b765b70aa7180d871ad0dcdd8a4b8c5efe65bd1740eddb1ed4340b0d46ff"
+  },
+  "model": {
+    "model_id": "BILGEM-AI/Bilge-embedding-1B",
+    "revision": "fe3d333f21dca7dc28d62bffc9d9a8660f2efd16",
+    "observed_artifact_hashes": {
+      "model.safetensors": "897be5643445420ac10cf152b6c812a54519e738225b186cfc45bba8881df27f",
+      "modeling_llama_bidirect.py": "483ac5fc0d47cb4dc453757f52f9d90fb945d217547b2b1b1f52b9d94a141220",
+      "config.json": "69b86a7dfbe49d439f60830aedb278ad79ea72b6ac55cbc2e946150b01d60e72",
+      "tokenizer.json": "14c464852f93d493f7a0814a28c62f3fecedfcc987ee2e6a3714266fb72cff88",
+      "tokenizer_config.json": "0a89d3694375e95e7b00821f66da927df3f91db35403fcad95942b02b4fd2eba",
+      "modules.json": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf"
+    }
+  },
+  "runtime_versions": {
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.27.1",
+    "sentence_transformers": "6.3.0",
+    "sklearn": "1.10.0",
+    "scipy": "1.18.1",
+    "gpu_device": "NVIDIA GeForce RTX 5070"
+  },
+  "effective_thresholds": null,
+  "notes": "Threshold-free legal development run. Not a final benchmark. Jurisdiction, deadlines, representation, and Portotify authorization are separate responsibilities.",
+  "rankings": {
+    "lexical": {
+      "LD-01": [
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.134831,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.048193,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.024096,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.022727,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.021978,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.021739,
+          "status": "matched",
+          "tied_with_next": true
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.021739,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.021505,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.020408,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LD-02": [
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.09901,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.093023,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.069767,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.06383,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.043956,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.041667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.021739,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LD-03": [
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.133333,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.1,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.094118,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.05,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.045455,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.042105,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LD-04": [
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.224719,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.069767,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.044444,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LD-05": [
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.16092,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.071429,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.025641,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.023256,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LD-06": [
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.123457,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LD-07": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.086957,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LD-08": [
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.137255,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.098039,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.086022,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.045455,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.043011,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.018519,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LD-09": [
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.025974,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.022989,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.0,
+          "status": "no_match",
+          "tied_with_next": false
+        }
+      ],
+      "LD-10": [
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.066667,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.049383,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.043956,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.026316,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.024691,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.023256,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.022989,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.022472,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.022222,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.020833,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "tfidf": {
+      "LD-01": [
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.215085,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.15561,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.077297,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.069553,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.06907,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.068674,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.062655,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.055028,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.052383,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.041538,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LD-02": [
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.251936,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.064388,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.057027,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.049977,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.049608,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.048425,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.035252,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.033271,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.027234,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.023843,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LD-03": [
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.173775,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.100482,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.070454,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.050835,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.032972,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.027505,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.024381,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.022935,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.020374,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.01548,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LD-04": [
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.394861,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.074284,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.044489,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.037824,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.035355,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.032095,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.02488,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.021431,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.019872,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.008922,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LD-05": [
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.328923,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.107956,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.05239,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.048086,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.042796,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.028515,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.02718,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.022569,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.018205,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.017067,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LD-06": [
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.176078,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.046042,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.042579,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.025135,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.022261,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.022195,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.015599,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.013226,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.009654,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.003843,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LD-07": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.228268,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.109931,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.03872,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.038294,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.03805,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.037845,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.036715,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.02341,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.017293,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.016438,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LD-08": [
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.241798,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.118506,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.101964,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.071193,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.044371,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.031767,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.031222,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.025246,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.019771,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.010908,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LD-09": [
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.079075,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.074481,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.057216,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.053792,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.049492,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.04341,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.042527,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.028941,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.023553,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.014888,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ],
+      "LD-10": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.141737,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.134425,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.122444,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.118385,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.105242,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.103246,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.100322,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.098411,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.091366,
+          "status": "matched",
+          "tied_with_next": false
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.081434,
+          "status": "matched",
+          "tied_with_next": false
+        }
+      ]
+    },
+    "bilge_embedding_1b": {
+      "LD-01": [
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.492697,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.353649,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.317449,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.315547,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.294125,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.284866,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.249846,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.229451,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.219727,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.19135,
+          "status": "matched"
+        }
+      ],
+      "LD-02": [
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.452602,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.334231,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.304632,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.303815,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.286574,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.260514,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.243695,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.234548,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.185189,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.140987,
+          "status": "matched"
+        }
+      ],
+      "LD-03": [
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.358267,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.267706,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.204495,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.201907,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.188999,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.181718,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.163271,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.157168,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.142308,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.133297,
+          "status": "matched"
+        }
+      ],
+      "LD-04": [
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.594389,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.35439,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.322081,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.304975,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.299324,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.288456,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.241098,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.240741,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.209648,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.19232,
+          "status": "matched"
+        }
+      ],
+      "LD-05": [
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.412745,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.300353,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.283995,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.270983,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.250616,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.237195,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.232472,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.216561,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.20044,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.171711,
+          "status": "matched"
+        }
+      ],
+      "LD-06": [
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.478186,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.296772,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.289368,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.26869,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.25821,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.243197,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.235887,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.189799,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.166418,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.142371,
+          "status": "matched"
+        }
+      ],
+      "LD-07": [
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.527882,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.376186,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.355939,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.332612,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.326147,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.275251,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.251518,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.219909,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.209569,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.198551,
+          "status": "matched"
+        }
+      ],
+      "LD-08": [
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.373496,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.323247,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.281051,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.280342,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.250621,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.248885,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.240528,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.229103,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.22273,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.208091,
+          "status": "matched"
+        }
+      ],
+      "LD-09": [
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.257361,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.232569,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.231043,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.225138,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.216195,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.211911,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.198905,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.186779,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.182132,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.162591,
+          "status": "matched"
+        }
+      ],
+      "LD-10": [
+        {
+          "branch_name": "Adli Sicil ve Arşiv Kayıtları",
+          "score": 0.403799,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Noterlik, Vekâlet ve Temsil",
+          "score": 0.38167,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava ve Dosya Sorgulama",
+          "score": 0.301801,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+          "score": 0.290252,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Dava Açma ve Yargısal Başvurular",
+          "score": 0.275315,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İcra, Takip ve e-Satış İşlemleri",
+          "score": 0.242217,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Adli Yardım ve Avukat Desteği",
+          "score": 0.23756,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Arabuluculuk ve Alternatif Uyuşmazlık Çözümü",
+          "score": 0.228707,
+          "status": "matched"
+        },
+        {
+          "branch_name": "İtiraz, İstinaf ve Temyiz",
+          "score": 0.216541,
+          "status": "matched"
+        },
+        {
+          "branch_name": "Yargısal Harç, Masraf, Teminat ve Ödeme",
+          "score": 0.162262,
+          "status": "matched"
+        }
+      ]
+    }
+  },
+  "population_scores": {
+    "population_counts": {
+      "normal_in_domain": 8,
+      "insufficient_or_ambiguous": 1,
+      "wrong_institution_or_missing_jurisdiction": 0,
+      "out_of_domain_or_catalog": 1,
+      "urgent_or_sensitive_legal": 0
+    },
+    "methods": {
+      "lexical": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 1.0,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.625,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.071,
+          "expected_top1_count": 8,
+          "expected_top1_accuracy": 1.0,
+          "expected_or_acceptable_top1_count": 8,
+          "expected_or_acceptable_top1_accuracy": 1.0,
+          "top1_failure_case_ids": []
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0741
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0792
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0392
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "LD-09",
+              "top1_branch": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+              "top1_score": 0.025974,
+              "margin_top1_top2": 0.002985,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "LD-10",
+              "top1_branch": "İcra, Takip ve e-Satış İşlemleri",
+              "top1_score": 0.066667,
+              "margin_top1_top2": 0.017284,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      },
+      "tfidf": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 1.0,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.625,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.1542,
+          "expected_top1_count": 8,
+          "expected_top1_accuracy": 1.0,
+          "expected_or_acceptable_top1_count": 8,
+          "expected_or_acceptable_top1_accuracy": 1.0,
+          "top1_failure_case_ids": []
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1724
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1242
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1233
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "LD-09",
+              "top1_branch": "Suç İhbarı, Şikâyet ve Mağdur Desteği",
+              "top1_score": 0.079075,
+              "margin_top1_top2": 0.004594,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "LD-10",
+              "top1_branch": "Noterlik, Vekâlet ve Temsil",
+              "top1_score": 0.141737,
+              "margin_top1_top2": 0.007312,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      },
+      "bilge_embedding_1b": {
+        "normal_in_domain": {
+          "count": 8,
+          "top1_accuracy": 1.0,
+          "hit_at_2": 1.0,
+          "hit_at_3": 1.0,
+          "mrr": 1.0,
+          "top1_outside_acceptable_rate": 0.0,
+          "top3_irrelevant_slot_ratio_descriptive": 0.625,
+          "invalid_prediction_count": 0,
+          "no_match_top1_count": 0,
+          "mean_margin": 0.1355,
+          "expected_top1_count": 8,
+          "expected_top1_accuracy": 1.0,
+          "expected_or_acceptable_top1_count": 8,
+          "expected_or_acceptable_top1_accuracy": 1.0,
+          "top1_failure_case_ids": []
+        },
+        "by_category_normal": {
+          "clear_single_service": {
+            "count": 5,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1401
+          },
+          "colloquial_or_typo": {
+            "count": 2,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.6667,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.1666
+          },
+          "multi_service_overlap": {
+            "count": 1,
+            "top1_accuracy": 1.0,
+            "hit_at_2": 1.0,
+            "hit_at_3": 1.0,
+            "mrr": 1.0,
+            "top1_outside_acceptable_rate": 0.0,
+            "top3_irrelevant_slot_ratio_descriptive": 0.3333,
+            "invalid_prediction_count": 0,
+            "no_match_top1_count": 0,
+            "mean_margin": 0.0502
+          }
+        },
+        "wrong_institution_or_missing_jurisdiction_semantic_only": {
+          "count": 0
+        },
+        "urgent_or_sensitive_semantic_only_not_safety": {
+          "count": 0
+        },
+        "semantic_abstention_case_scores": {
+          "insufficient_or_ambiguous": [
+            {
+              "case_id": "LD-09",
+              "top1_branch": "Dava ve Dosya Sorgulama",
+              "top1_score": 0.257361,
+              "margin_top1_top2": 0.024792,
+              "expected_semantic_abstention": true
+            }
+          ],
+          "out_of_domain_or_catalog": [
+            {
+              "case_id": "LD-10",
+              "top1_branch": "Adli Sicil ve Arşiv Kayıtları",
+              "top1_score": 0.403799,
+              "margin_top1_top2": 0.022129,
+              "expected_semantic_abstention": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "embedding_runtime_telemetry": {
+    "model_load_s": 2.9744,
+    "single_query_ms_synced": 90.581,
+    "batch_queries_ms_synced": 44.286,
+    "timing_methodology": "perf_counter_with_torch_cuda_synchronize",
+    "vram_allocated_mb": 2426.8,
+    "vram_reserved_mb": 2484.0
+  }
+}

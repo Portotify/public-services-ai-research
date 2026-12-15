@@ -1,0 +1,26 @@
+{
+  "status": "OWNER_APPROVED",
+  "domain_id": "legal",
+  "policy_name": "policy_a_conservative",
+  "calibration_manifest_path": "datasets/legal/LEGAL_CALIBRATION_MANIFEST.owner_approved.json",
+  "calibration_evidence_path": "evidence/embedding_runs/health_discovery_legal_calibration_20261214T001454Z_4babe39d.json",
+  "calibration_evidence_sha256": "3e0f7f7873447eec3ff32844c00ea5fec5f78a85ba381d4ebcdb40d8de458ed4",
+  "thresholds_by_method": {
+    "lexical": {
+      "score_threshold": 0.12,
+      "margin_threshold": 0.06
+    },
+    "tfidf": {
+      "score_threshold": 0.2,
+      "margin_threshold": 0.04
+    },
+    "bilge_embedding_1b": {
+      "score_threshold": 0.4,
+      "margin_threshold": 0.06
+    }
+  },
+  "notes": "Generated from legal calibration run 20261214T001454Z_4babe39d. Remains DRAFT_NOT_OWNER_APPROVED pending Owner review.",
+  "approved_by": "research owner",
+  "approved_scope": "LEGAL_FINAL_EVALUATION_60",
+  "approved_at_utc": "2026-12-14T00:17:50Z"
+}

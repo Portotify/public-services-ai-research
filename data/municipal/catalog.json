@@ -1,0 +1,143 @@
+{
+  "catalog_id": "bilge_research_municipal_service_catalog_v1",
+  "domain_id": "municipal",
+  "status": "DRAFT_NOT_OWNER_APPROVED",
+  "purpose": "BİLGE Embedding 1B ile doğal Türkçe belediye hizmeti keşfi için 10 hizmet ailesinden oluşan sentetik araştırma kataloğu.",
+  "disclaimer": "Tamamen sentetik araştırma kataloğudur. Hizmet keşfi, yetkili kurum seçimi ve işlem yürütme yetkisi değildir.",
+  "retrieval_text_fields": [
+    "branch_name",
+    "service_description_tr"
+  ],
+  "excluded_from_embedding_fields": [
+    "stable_service_id",
+    "domain_id",
+    "official_source_references",
+    "institution_types",
+    "jurisdiction_requirements",
+    "related_or_conflicting_services",
+    "read_only_examples",
+    "effect_producing_examples"
+  ],
+  "branches": [
+    {
+      "stable_service_id": "MUN-01",
+      "domain_id": "municipal",
+      "branch_name": "Emlak Vergisi ve Belediye Tahsilat İşlemleri",
+      "service_description_tr": "Konut, arsa veya işyerine ait emlak vergisi, çevre temizlik vergisi ve ilan-reklam vergisi beyanlarını verme, mevcut belediye borçlarını sorgulama, hızlı ödeme yapma, tapu rayiç bedeli ve mükerrer ödeme bilgilerine erişme işlemleri.",
+      "official_source_references": ["SRC-05", "SRC-08", "SRC-09", "SRC-10", "SRC-12"],
+      "institution_types": ["İlçe Belediyesi", "Büyükşehir Belediyesi", "İl Belediyesi"],
+      "jurisdiction_requirements": "Taşınmazın veya mükellefiyetin bulunduğu ilçe/il belediyesi yetki alanı; bireysel vs kurumsal sicil ayrımı.",
+      "related_or_conflicting_services": ["MUN-02", "MUN-04", "MUN-05"],
+      "read_only_examples": ["Borç sorgulama", "Tapu rayiç bedeli öğrenme", "Tahsilat makbuzu doğrulama"],
+      "effect_producing_examples": ["Emlak vergisi ödeme", "İlan-reklam vergisi e-beyanname verme"]
+    },
+    {
+      "stable_service_id": "MUN-02",
+      "domain_id": "municipal",
+      "branch_name": "İmar Durumu ve Kent Bilgi İşlemleri",
+      "service_description_tr": "Ada ve parsel bilgisi üzerinden imar durumunu sorgulama, askıya çıkarılan imar planlarını inceleme, numarataj ve adres tespit belgesi başvuruları ile yapı ruhsatı ve yapı kontrol süreçlerine ilişkin bilgi edinme hizmetleri.",
+      "official_source_references": ["SRC-05", "SRC-09", "SRC-10", "SRC-11", "SRC-12"],
+      "institution_types": ["İlçe Belediyesi", "Büyükşehir Belediyesi", "İl Belediyesi"],
+      "jurisdiction_requirements": "Taşınmazın bulunduğu il, ilçe ve ada/parsel veya adres bilgisi.",
+      "related_or_conflicting_services": ["MUN-01", "MUN-03", "MUN-08"],
+      "read_only_examples": ["İmar durumu sorgulama", "Askıdaki imar planını görüntüleme"],
+      "effect_producing_examples": ["Online numarataj başvurusu", "Yapı kontrol/adres tespit belgesi talebi"]
+    },
+    {
+      "stable_service_id": "MUN-03",
+      "domain_id": "municipal",
+      "branch_name": "İşyeri Açma ve Çalışma Ruhsatı İşlemleri",
+      "service_description_tr": "Sıhhi ve gayrisıhhi müesseseler için işyeri açma ve çalışma ruhsatı başvurusu yapma, mevcut firma ruhsatını sorgulama, itfaiye uygunluk raporu alma ve ticari faaliyet izin süreçlerini yürütme hizmetleri.",
+      "official_source_references": ["SRC-09", "SRC-10"],
+      "institution_types": ["İlçe Belediyesi (sıhhi, 2./3. sınıf GSM)", "Büyükşehir Belediyesi (1. sınıf GSM, itfaiye uygunluk)"],
+      "jurisdiction_requirements": "İşyerinin açık adresi ve faaliyet sınıfı (sıhhi veya gayrisıhhi müessese derecesi).",
+      "related_or_conflicting_services": ["MUN-02", "MUN-04", "MUN-08"],
+      "read_only_examples": ["Firma ruhsatı sorgulama", "İtfaiye uygunluk belgesi doğrulama"],
+      "effect_producing_examples": ["İşyeri açma ruhsatı başvurusu", "İtfaiye uygunluk raporu başvurusu"]
+    },
+    {
+      "stable_service_id": "MUN-04",
+      "domain_id": "municipal",
+      "branch_name": "Su Aboneliği Tesisi ve Devir İşlemleri",
+      "service_description_tr": "Konut, işyeri, şantiye, geçici yapı, bahçe veya besihane için yeni su aboneliği sözleşmesi yapma, kiracı veya mal sahibi değişikliğinde mevcut su aboneliğini devralma ve indirimli/yardımlı su tarifesi başvuruları.",
+      "official_source_references": ["SRC-07", "SRC-10", "SRC-12", "SRC-13", "SRC-15"],
+      "institution_types": ["Büyükşehir Su ve Kanalizasyon İdaresi (ASAT, GASKİ, İSU, BASKİ, KOSKİ)", "İl Belediyesi Su Müdürlüğü (Bolu)"],
+      "jurisdiction_requirements": "Taşınmazın bulunduğu ildeki yetkili su idaresi veya il belediyesi mücavir alanı.",
+      "related_or_conflicting_services": ["MUN-05", "MUN-09", "MUN-01"],
+      "read_only_examples": ["Yeni abonelik için gerekli belgeleri öğrenme", "Abone/fatura bilgisi sorgulama"],
+      "effect_producing_examples": ["Yeni su aboneliği sözleşmesi açma", "Su aboneliği devir işlemi"]
+    },
+    {
+      "stable_service_id": "MUN-05",
+      "domain_id": "municipal",
+      "branch_name": "Su Aboneliği Feshi ve Güvence Bedeli İadesi",
+      "service_description_tr": "Taşınma, ev satışı, yıkım veya şantiye bitimi nedeniyle mevcut su aboneliği sözleşmesini iptal etme, son sayaç endeksi okuma ve borç mahsubu sonrasında kalan depozito veya güvence bedeli tutarının hak sahibine iadesi.",
+      "official_source_references": ["SRC-07", "SRC-13", "SRC-14"],
+      "institution_types": ["Büyükşehir Su ve Kanalizasyon İdaresi (ASAT, GASKİ, İSU)", "İl Belediyesi Su Müdürlüğü"],
+      "jurisdiction_requirements": "Aboneliğin kayıtlı olduğu yetkili su idaresi; abone sahibi, yıkımda tapu sahibi, noter vekili veya mirasçı yetkisi.",
+      "related_or_conflicting_services": ["MUN-04", "MUN-07", "MUN-01"],
+      "read_only_examples": ["Abonelik iptal şartlarını ve iade sürecini sorgulama"],
+      "effect_producing_examples": ["Su aboneliği geçici/kesin fesih başvurusu", "Borç mahsubu sonrası güvence bedeli IBAN iadesi"]
+    },
+    {
+      "stable_service_id": "MUN-06",
+      "domain_id": "municipal",
+      "branch_name": "Çöp, Geri Dönüşüm ve İri Hacimli Atık Toplama",
+      "service_description_tr": "Evsel çöp ve geri dönüşüm toplama günlerini öğrenme, eski mobilya, budama atığı veya tadilat molozlarının belediye tarafından alınması için Alo Moloz hattı ve konteyner talebi oluşturma ile temizlik hizmetleri.",
+      "official_source_references": ["SRC-10", "SRC-12"],
+      "institution_types": ["İlçe Belediyesi Temizlik İşleri", "Büyükşehir Belediyesi (Alo Moloz/Konteyner)", "İl Belediyesi"],
+      "jurisdiction_requirements": "Atığın bulunduğu ilçe/il belediyesi sınırları.",
+      "related_or_conflicting_services": ["MUN-08", "MUN-07"],
+      "read_only_examples": ["Mahalle çöp ve geri dönüşüm toplama günlerini öğrenme"],
+      "effect_producing_examples": ["İri hacimli atık veya moloz toplama randevusu oluşturma", "Konteyner talep başvurusu"]
+    },
+    {
+      "stable_service_id": "MUN-07",
+      "domain_id": "municipal",
+      "branch_name": "Yol, Kaldırım ve Su/Kanalizasyon Arıza Bildirimleri",
+      "service_description_tr": "Bozuk asfalt, yol çukuru, kırık kaldırım, yağmur suyu mazgalı, belediye park içi aydınlatma ile ana su borusu patlağı, su kesintisi ve kanalizasyon tıkanıklığı arıza bildirimleri ve bakım-onarım talepleri.",
+      "official_source_references": ["SRC-07", "SRC-09", "SRC-12", "SRC-14"],
+      "institution_types": ["İlçe Belediyesi Fen İşleri", "Büyükşehir Belediyesi Fen İşleri (ana arterler)", "Su İdaresi Alo 185 (su/kanalizasyon)"],
+      "jurisdiction_requirements": "Arızanın gerçekleştiği açık adres; ana arter vs ara sokak vs su şebekesi ayrımı (genel cadde sokak aydınlatması elektrik dağıtım şirketine aittir).",
+      "related_or_conflicting_services": ["MUN-06", "MUN-08", "MUN-05"],
+      "read_only_examples": ["Planlı su kesintisi sorgulama", "Sorumluluk alanındaki yol bilgisini görme"],
+      "effect_producing_examples": ["Su patlağı / kanalizasyon arızası ihbarı", "Yol çukuru ve kaldırım onarım talebi"]
+    },
+    {
+      "stable_service_id": "MUN-08",
+      "domain_id": "municipal",
+      "branch_name": "Zabıta Denetim ve Kent Düzeni Şikâyetleri",
+      "service_description_tr": "Kaldırım işgali, gece gürültüsü, ruhsatsız işyeri faaliyeti, pazar yeri denetimi, etiket ve fahiş fiyat şikâyetleri ile izinsiz moloz dökümü veya kaçak yapı ihbarlarına yönelik zabıta ve çözüm merkezi başvuruları.",
+      "official_source_references": ["SRC-08", "SRC-09", "SRC-12"],
+      "institution_types": ["İlçe Belediyesi Zabıta Müdürlüğü", "Büyükşehir Belediyesi Zabıta Dairesi / Çözüm Merkezi (153)"],
+      "jurisdiction_requirements": "İhlalin gerçekleştiği ilçe/adres ve denetim yetkisi sınırı.",
+      "related_or_conflicting_services": ["MUN-03", "MUN-06", "MUN-07", "MUN-10"],
+      "read_only_examples": ["Açık şikâyet/dilekçe başvuru takibi"],
+      "effect_producing_examples": ["Zabıta denetim şikâyeti oluşturma", "Kaçak/ruhsatsız faaliyet ihbarı"]
+    },
+    {
+      "stable_service_id": "MUN-09",
+      "domain_id": "municipal",
+      "branch_name": "Belediye Sosyal Yardım ve Öğrenci Destekleri",
+      "service_description_tr": "Üniversite öğrencilerine eğitim desteği, gıda ve nakdi sosyal yardım, engelli destek hizmetleri, tarımsal destekleme ve ihtiyaç sahipleri için indirimli su tarifesi gibi belediye sosyal destek programlarına başvuru işlemleri.",
+      "official_source_references": ["SRC-03", "SRC-07", "SRC-10", "SRC-11"],
+      "institution_types": ["Büyükşehir Belediyesi", "İlçe Belediyesi", "Su İdaresi (indirimli/yardımlı su tarifesi)"],
+      "jurisdiction_requirements": "İkamet/öğrencilik şartı, aktif başvuru tarih penceresi ve ilgili belediye program kriterleri.",
+      "related_or_conflicting_services": ["MUN-04", "MUN-01"],
+      "read_only_examples": ["Açık sosyal destek programlarını ve başvuru tarihlerini sorgulama"],
+      "effect_producing_examples": ["Eğitim desteği başvurusu gönderme", "Sosyal yardım / indirimli tarife başvurusu"]
+    },
+    {
+      "stable_service_id": "MUN-10",
+      "domain_id": "municipal",
+      "branch_name": "Belediye Veterinerlik ve Sahipsiz Hayvan Hizmetleri",
+      "service_description_tr": "Sahipsiz, hasta veya yaralı sokak hayvanlarının bildirimi, kısırlaştırma, aşılama, geçici bakımevi/barınak işlemleri ve belediye veteriner işleri müdürlüğü kapsamındaki hayvan sağlığı hizmetleri.",
+      "official_source_references": ["SRC-12"],
+      "institution_types": ["İlçe Belediyesi Veteriner İşleri Müdürlüğü", "Büyükşehir Belediyesi Veterinerlik Birimi", "İl Belediyesi"],
+      "jurisdiction_requirements": "Hayvanın bulunduğu ilçe/il belediyesi sınırları.",
+      "related_or_conflicting_services": ["MUN-08", "MUN-06"],
+      "read_only_examples": ["Barınak ziyaret saatleri ve sahiplendirme bilgisi sorgulama"],
+      "effect_producing_examples": ["Yaralı sokak hayvanı müdahale bildirimi", "Kısırlaştırma ve aşılama talebi"]
+    }
+  ]
+}

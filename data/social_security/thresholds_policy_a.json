@@ -1,0 +1,26 @@
+{
+  "status": "OWNER_APPROVED",
+  "domain_id": "social_security",
+  "policy_name": "policy_a_conservative",
+  "calibration_manifest_path": "datasets/social_security/SOCIAL_SECURITY_CALIBRATION_MANIFEST.owner_approved.json",
+  "calibration_evidence_path": "evidence/embedding_runs/health_discovery_social_security_calibration_20261214T011834Z_e20c20d0.json",
+  "calibration_evidence_sha256": "c8ee73e29101e0d9069c8d8c5314e865685048e2207b80f4fa602271740376c7",
+  "thresholds_by_method": {
+    "lexical": {
+      "score_threshold": 0.08,
+      "margin_threshold": 0.02
+    },
+    "tfidf": {
+      "score_threshold": 0.2,
+      "margin_threshold": 0.02
+    },
+    "bilge_embedding_1b": {
+      "score_threshold": 0.4,
+      "margin_threshold": 0.0
+    }
+  },
+  "notes": "Approved under PHASE EMBEDDING-06E FINAL EVALUATION GO from calibration run 20261214T011834Z_e20c20d0.",
+  "approved_by": "research owner",
+  "approved_at_utc": "2026-12-14T01:21:39Z",
+  "approved_scope": "SOCIAL_SECURITY_FINAL_EVALUATION_60"
+}
