@@ -173,6 +173,20 @@ Modeli yeniden çalıştırmak için: [docs/REPRODUCE.tr.md](docs/REPRODUCE.tr.m
 - Tıbbi, hukuki veya idari doğruluk, gerçek vatandaş kullanımı, güvenlik ve canlı hizmete hazırlık ölçülmedi. Katalog metinleri araştırma metnidir, resmî bilginin yerine geçmez.
 - Kod, belge ve çevirilerin hazırlanmasında da yapay zekâ araçları kullanıldı. İngilizce çeviriler okuma yardımıdır; bütün yöntemler Türkçe metni aldı.
 
+## Yazarlık, atıf ve fikri mülkiyet
+
+Telif hakkı © 2026 Mehmet Ayaz, Portotify.
+
+Bu araştırma, Mehmet Ayaz'ın yönetiminde yürütülmüş bağımsız bir çalışmadır; [yöntemde](docs/METHODOLOGY.tr.md) belirtildiği üzere yapay zekâ araçlarından destek alınmıştır.
+
+Yeniden kullanım, yeniden dağıtım ve uyarlama, geçerli lisanslar kapsamında serbesttir. Kullananlar gerekli telif ve atıf bildirimlerini korumalı, gerektiği yerde yaptıkları değişiklikleri belirtmelidir.
+
+Veri setlerine, yönteme, bulgulara veya görsellere atıf yaparken ya da bunların üzerine çalışma geliştirirken lütfen özgün araştırmaya atıf yapın.
+
+Portotify'ın kapalı bileşenleri ve üçüncü taraf markaları üzerinde hiçbir lisans veya mülkiyet hakkı verilmez.
+
+Bu araştırmanın kullanılması, Portotify veya TÜBİTAK tarafından onay, bağlılık ya da ortaklık anlamına gelmez.
+
 ## Lisans ve atıf
 
 | Bölüm | Lisans |

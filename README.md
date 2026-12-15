@@ -173,6 +173,20 @@ Running the model again is described in [docs/REPRODUCE.md](docs/REPRODUCE.md).
 - Medical, legal or administrative correctness, real citizen use, safety and readiness for live service were not measured. The catalogue texts are research texts and do not replace official information.
 - AI tools were also used in preparing code, documents and translations. The English translations are a reading aid; every method received the Turkish text.
 
+## Authorship, attribution and intellectual property
+
+Copyright © 2026 Mehmet Ayaz, Portotify.
+
+This research is an independent study conducted under the direction of Mehmet Ayaz, with assistance from AI tools as disclosed in the [methodology](docs/METHODOLOGY.md).
+
+Reuse, redistribution and adaptation are permitted under the applicable licenses. Users must preserve the required copyright and attribution notices and identify modifications where required.
+
+Please cite the original research when referencing or building upon its datasets, methodology, findings or figures.
+
+No license or ownership rights are granted over Portotify's proprietary components or third-party trademarks.
+
+Use of this research does not imply endorsement, affiliation or partnership with Portotify or TÜBİTAK.
+
 ## Licence and citation
 
 | Part | Licence |
