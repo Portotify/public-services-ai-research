@@ -87,7 +87,7 @@ def report(t):  # t = 0 Turkish, 1 English
     normal = [r for r in CASES if r["group"] == "normal"]
     h = [f"""<h1>{L("Yapay Zekâ ve Kamu Hizmetleri", "Artificial Intelligence and Public Services")}</h1>
 <p class="sub">{L("Bilge-embedding-1B ile Türkçe hizmet keşfi ve doğrulanabilir işlem yönetişimi", "Turkish service discovery with Bilge-embedding-1B, and verifiable action governance")}</p>
-<p class="meta">Mehmet Ayaz · Portotify · {L("Araştırma raporu, sürüm 1.0, 15 Aralık 2026", "Research report, version 1.0, 15 December 2026")} · github.com/Portotify/public-services-ai-research</p>
+<p class="meta">Mehmet Ayaz · ORCID 0009-0006-9177-8388 · Portotify · {L("Araştırma raporu, sürüm 1.0.0, 15 Aralık 2026", "Research report, version 1.0.0, 15 December 2026")}<br>DOI 10.5281/zenodo.25217673 ({L("Zenodo'da ayrıldı; kayıt yayımlandığında etkin olur", "reserved on Zenodo; active when the record is published")}) · <nobr>github.com/Portotify/public-services-ai-research</nobr></p>
 <div class="box"><p><b>Built with Bilge</b> · https://bilge.gov.tr/license<br>{L("Model: Bilge-embedding-1B, TÜBİTAK BİLGEM tarafından geliştirilmiştir. Bu bağımsız bir çalışmadır. TÜBİTAK veya TÜBİTAK BİLGEM ile ortaklığı, onayı veya desteği yoktur; sonuçlar onların görüşü değildir.",
  "Model: Bilge-embedding-1B, developed by TÜBİTAK BİLGEM. This is independent work. It has no partnership with, approval from or support from TÜBİTAK or TÜBİTAK BİLGEM, and the results are not their views.")}</p></div>
 <h2>{L("Özet", "Abstract")}</h2>

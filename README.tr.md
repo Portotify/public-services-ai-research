@@ -4,7 +4,9 @@
 
 Günlük Türkçe ile yazılmış bir talep hangi kamu hizmetine aittir? Model talebi anladığında işlem yapılabilir mi? Bu depo, birinci sorunun açık bir araştırmasını ve ikincisinin yerel bir gösterimini içerir.
 
-**Yazar:** Mehmet Ayaz, Portotify
+**Yazar:** Mehmet Ayaz ([ORCID 0009-0006-9177-8388](https://orcid.org/0009-0006-9177-8388)), Portotify
+
+**DOI:** [10.5281/zenodo.25217673](https://doi.org/10.5281/zenodo.25217673), Zenodo'da 1.0.0 sürümü için ayrıldı; Zenodo kaydı yayımlandığında etkin olur.
 
 **[Built with Bilge](https://bilge.gov.tr/license) (Bilge ile geliştirilmiştir).** Model, TÜBİTAK BİLGEM tarafından geliştirilen Bilge-embedding-1B'dir. Bu, Portotify'ın bağımsız çalışmasıdır. TÜBİTAK veya TÜBİTAK BİLGEM ile ortaklığı, onayı veya desteği yoktur; sonuçlar onların görüşü değildir.
 
@@ -198,4 +200,4 @@ Bu araştırmanın kullanılması, Portotify veya TÜBİTAK tarafından onay, ba
 | Bilge-embedding-1B ve çıktıları, üçüncü tarafların adları ve sayfaları | Kendi lisans ve şartları, [NOTICE](NOTICE) |
 | Portotify'ın kendisi (Core ve diğer kapalı bileşenler) | Bu depoda değildir; lisansı değişmez |
 
-Atıf için: [CITATION.cff](CITATION.cff).
+Atıf için: [CITATION.cff](CITATION.cff) veya DOI [10.5281/zenodo.25217673](https://doi.org/10.5281/zenodo.25217673).

@@ -4,7 +4,9 @@ English | [Türkçe](README.tr.md)
 
 Which public service does a request in everyday Turkish belong to? And when a model has understood the request, may the action be taken? This repository holds an open study of the first question and a local demonstration of the second.
 
-**Author:** Mehmet Ayaz, Portotify
+**Author:** Mehmet Ayaz ([ORCID 0009-0006-9177-8388](https://orcid.org/0009-0006-9177-8388)), Portotify
+
+**DOI:** [10.5281/zenodo.25217673](https://doi.org/10.5281/zenodo.25217673), reserved on Zenodo for version 1.0.0; it becomes active when the Zenodo record is published.
 
 **[Built with Bilge](https://bilge.gov.tr/license).** The model is Bilge-embedding-1B, developed by TÜBİTAK BİLGEM. This is independent work by Portotify. It has no partnership with, approval from or support from TÜBİTAK or TÜBİTAK BİLGEM, and the results are not their views.
 
@@ -198,4 +200,4 @@ Use of this research does not imply endorsement, affiliation or partnership with
 | Bilge-embedding-1B and its outputs, names and pages of third parties | Their own licences and terms, [NOTICE](NOTICE) |
 | Portotify itself (Core and other proprietary components) | Not in this repository; its licence is unchanged |
 
-To cite this work use [CITATION.cff](CITATION.cff).
+To cite this work use [CITATION.cff](CITATION.cff) or the DOI [10.5281/zenodo.25217673](https://doi.org/10.5281/zenodo.25217673).
